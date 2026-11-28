@@ -1,6 +1,18 @@
 {
- "maj": "2026-11-28T16:27:05+00:00",
+ "maj": "2026-11-28T17:24:56+00:00",
  "annonces": [
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiDyTAfKQPqjeNkdD6MskOasM3QLA1UZ0FrcGfc0MmygdGyN7UqE-Cc3SZNVC5JNgHNszKFQP-WTHog_VOBoSxpSIhq_uREjG1jQmmXYo2WvDiYQ",
+   "source": "SeLoger",
+   "titre": "F3 en très bon état avec balcon et parking sous-so...",
+   "prix": 179000,
+   "surface": 56.0,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "a18fc2a87e",
+   "premier_vu": "2026-11-28T17:24:56+00:00",
+   "vu": "2026-11-28"
+  },
   {
    "url": "https://www.bienici.com/annonce/laforet-immo-facile-53042344",
    "source": "Bien'ici",
@@ -4162,6 +4174,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFbZz6beyZGs7AO31vtpEfTfV6YmFCFjoyPVaGfVhVhgHZU8zyryGd3HzzBxQDWVFEagTdx5QOQvmOlv54z4th9Co-Ks-tTVIs5kMhKEoPLkSX2IQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiG176vtrdHhV9nF2cIR2XPy5swj_4oF9L2OIi26wFiZ4q93GoNSmNrx0tG-nc7AGoZNB3dfZ7k2TA51f6YxRS5GWRismwcrPnc_4uFg6gtJMKLg"
     }
    ]
   },
@@ -11182,6 +11198,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiFui2xA1KB5YhIcxUsnaVhvXr-vp9IA5qK0CyXHC4ps70w6TmGe5yuZPRlPiQ-JOX4KkiRTRa1Xer2NlbGDwO5LWh-F4HfOHDaq6HDpwvyzDK"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiDyTAgnT3BcSVYMH3fF5JsFPM-bPGGof_C-XUqlUnZavOZPT0C0LWBJAzJ-WWDGtw6_QQEzUhNnUa0QxOj63E0BmFYFLYbv1UHeHLvYmDlskiiA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiG176m9sp-vwQR65hVdDARTM-NT9qQU7wHwqaeCeJko6uU1DMHWP78Vj3tWHR9oORAMZXo_FlqSx-1-TvUHOgMESy9SFognoaRY8nVT17x7vZtA"
     }
    ]
   },
