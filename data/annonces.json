@@ -1,6 +1,18 @@
 {
- "maj": "2026-11-28T21:25:11+00:00",
+ "maj": "2026-11-28T23:20:01+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2168788",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 4 pièces",
+   "prix": 160000,
+   "surface": 77.0,
+   "commune": "Sarcelles",
+   "cp": "95200",
+   "id": "76faeb9337",
+   "premier_vu": "2026-11-28T23:20:01+00:00",
+   "vu": "2026-11-28"
+  },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiTQrtzU6teKjQHC8QkLD6wKCO4WgPs4oQbkUdtQN0lFVmdyXIVJKzVGfe5-sUBPTJM_b6Ld6E9t8vNS-XtTcFk5bIBZSYe4o1kTp3I4vmac7d",
    "source": "SeLoger",
