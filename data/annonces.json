@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T18:21:14+00:00",
+ "maj": "2026-11-28T19:31:25+00:00",
  "annonces": [
   {
    "url": "https://www.bienici.com/annonce/netty-hore-appt-2930",
@@ -5769,11 +5769,15 @@
    "cp": "95560",
    "id": "20b77d657a",
    "premier_vu": "2026-11-19T16:54:31+00:00",
-   "vu": "2026-11-25",
+   "vu": "2026-11-28",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFToLaYvJ20ujBZbjt9fDrnyEOk3QqV2A75wa3zfrevpzQGoVdWpp8EO-0jdOxrhSgKHPt9cHMzQs5MDWhhqg1Ud7bqtYSeVFzzWeSLE5TR94S4"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiSta3PAShP7wePBra9NdY_5eX_Rpc_Axp6w7mr306i2sjwi2lIfbM3gbrg-Vn4tea4A6xwxAep493f2_1xAoMMG7Q2A1YUBhNdqqo9rch9BrE"
     }
    ]
   },
@@ -11260,6 +11264,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFgs326xXYrGkH9qIWcVHMZq_GVXS9E5iDqZdhLlPQTP72_BpRAndT-qScxq9SpWRXX9hkVwpvr87p3IuN3Zxh1x7IlZQB0vMQrYDwHC6YuwJJ7"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiR6bmvN3j3DfJrNyXqIM_y2omxsb-Ew2nrDUw61-VYO1QnBEeZoiZo2R_CSpsOopN3_MT6q-Ir4Om8UfmTzb7jvodAzI4OFza0Xv3_XsemBsI"
     }
    ]
   },
@@ -12126,6 +12134,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFZTlSQo0dbRuECkCljYw6q4N1UYDUCOmVbx13wd2JUOSO0jW1BfCSfjD1VTaN3fK1GY8P0SHQTcymx_PxuUijTrdWd7XDj1lbagKA9vG37KGLCsw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiLr7j4cg8r6JHDBHEby3B3SDV6y8wjGQM1EjQ-Zh2ICNXFfk5DK3ybcYxXY23D1P79CZFqLsyFxP6zDM3cBCQUcIEJs34w-3HdqfUtmPn1XGS"
     }
    ]
   },
