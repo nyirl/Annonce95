@@ -1,6 +1,30 @@
 {
- "maj": "2026-11-28T17:24:56+00:00",
+ "maj": "2026-11-28T18:21:14+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/netty-hore-appt-2930",
+   "source": "Bien'ici",
+   "titre": "Spacieux Appartement 5 Pièces à Éragny (95610) - Emplacement",
+   "prix": 270000,
+   "surface": 102.7,
+   "commune": "Éragny",
+   "cp": "95610",
+   "id": "fea8902588",
+   "premier_vu": "2026-11-28T18:21:14+00:00",
+   "vu": "2026-11-28"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag933595-563461058",
+   "source": "Bien'ici",
+   "titre": "Appartement neuf T5 + 5 pièce(s) à Cormeilles-en-Parisis",
+   "prix": 694500,
+   "surface": 135.0,
+   "commune": "Cormeilles-en-Parisis",
+   "cp": "95240",
+   "id": "471d01e604",
+   "premier_vu": "2026-11-28T18:21:14+00:00",
+   "vu": "2026-11-28"
+  },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiDyTAfKQPqjeNkdD6MskOasM3QLA1UZ0FrcGfc0MmygdGyN7UqE-Cc3SZNVC5JNgHNszKFQP-WTHog_VOBoSxpSIhq_uREjG1jQmmXYo2WvDiYQ",
    "source": "SeLoger",
@@ -36984,6 +37008,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFdE04x6PaY4Bp1sF-5qRv2vvV0ofWPp378zymZBmmvBp6vj0aFg1ozX33toJqVVQLJIqs1VDGE9zxyDiqMzZtPQ3Xb1xajZDtPEKOYmoAdK5FwMA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiIweIOdRhPsRd0jnTsFTQa9eTM9wpPRpIFsPJvQUNXkhxcE23rVsEtZmiLn3JtvFoJX239XoM8D2G3H47iWxMa3ZRBjgJp9amrMNlTM1aPg9j"
     }
    ]
   },
