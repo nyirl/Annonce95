@@ -1,6 +1,30 @@
 {
- "maj": "2026-11-29T12:03:21+00:00",
+ "maj": "2026-11-29T13:22:12+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/safti-1-1745879",
+   "source": "Bien'ici",
+   "titre": "BEL APPARTEMENT",
+   "prix": 212000,
+   "surface": 42.0,
+   "commune": "Arnouville",
+   "cp": "95400",
+   "id": "f33b4e8d87",
+   "premier_vu": "2026-11-29T13:22:12+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjRWb8QzU5ldano9-FUuIgDxAq4hwWNgj3jlppaF9wxrpMPBzojZJn_31oYv9BIaiOEMxAsuOaDvm_7o6Sk0daXPTW1Ey32xky-shiG1tnbL0oUg",
+   "source": "SeLoger",
+   "titre": "Pontoise — Appartement 2 pièces",
+   "prix": 194000,
+   "surface": 40.0,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "a16953bbda",
+   "premier_vu": "2026-11-29T13:22:12+00:00",
+   "vu": "2026-11-29"
+  },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjCt2w8aWGmY15TkxAqian2NN_qjFLAnFVSLKMQ5fwIz0eJlzTnwkBBAO-z9jyDSCWrjNjxkUCN78QdbPLDeq1p0xy8prTHpwTIlXbzJ9HbwXncA",
    "source": "SeLoger",
@@ -10078,6 +10102,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjKoRbmfmPE5EiiWCeCsdMoWeZtwCoaV-Q0diRTXney52WQ8wS1eKcA-qn0zgSZG9mucjIuQhzZ8T_98BVkza9j7ynM2dwa5UyzAMi0G_xTUyO"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjRWb8Sfrl4ZHmmkY47t15Syt6ZMRI8MOif3iI8rEoc1WZMPDBLxkWBvaITo12IzvM5FzqiSLK7UJjBqtORS2fJjckcQF_NCgW1oS8CnFDmd0aCQ"
     }
    ]
   },
