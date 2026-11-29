@@ -1,6 +1,18 @@
 {
- "maj": "2026-11-29T13:22:12+00:00",
+ "maj": "2026-11-29T14:25:58+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2170245",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 146000,
+   "surface": 75.0,
+   "commune": "Villiers-le-Bel",
+   "cp": "95400",
+   "id": "afa5c5340a",
+   "premier_vu": "2026-11-29T14:25:58+00:00",
+   "vu": "2026-11-29"
+  },
   {
    "url": "https://www.bienici.com/annonce/safti-1-1745879",
    "source": "Bien'ici",
@@ -18542,6 +18554,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag133861-559233140"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag133861-563642090"
     }
    ]
   },
@@ -38497,7 +38513,13 @@
    "cp": "95610",
    "id": "e1b41fe980",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjTMvI7BNhLLT686QprWSsGbRKJT9-CywELJ4fjeDW3NmP2_8UAsy0N4Z53dQEQUSdr1o4IGi4PoLF1lenZAZbovAPSLPJB33aumsXLQblM-Ui"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-1978492",
