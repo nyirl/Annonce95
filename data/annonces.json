@@ -1,6 +1,54 @@
 {
- "maj": "2026-11-29T10:09:27+00:00",
+ "maj": "2026-11-29T11:06:51+00:00",
  "annonces": [
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjBbjg464dzWc4maseapEB9_PAyDgc9B1B0XDVer01rhT_pz1aYVitYVr1ERf7T54Fxsd2moLtJWvUZdrvwsF_fHlFcFQkMmJ6ex8gPsJrZz50",
+   "source": "SeLoger",
+   "titre": "Vends Appartement T2 47m2 avec Garage",
+   "prix": 175000,
+   "surface": 47.0,
+   "commune": "Méry-sur-Oise",
+   "cp": "95540",
+   "id": "8e597985a2",
+   "premier_vu": "2026-11-29T11:06:51+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjBIRCQmj074eS5gcxclMJ_cLcHGwQDlDQZCSb6JQAGR_6cJjIv85SNe2UmnFXPOfTtaNuOf-nvYJk1VBLm1Gusn97iczsPy22jQTf1kqudQ",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - T2...",
+   "prix": 154180,
+   "surface": 46.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "8ebee24073",
+   "premier_vu": "2026-11-29T11:06:51+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjBIRCSZOIi7_y2Tyoi-DFj3E57D0H2do0vx8X8Jqh_j40eI82xON4i4oEFjBisP4FATw14BrA-4_NWLQFxF1Kvcu3sgR_69uO6OaWVtpCHw",
+   "source": "SeLoger",
+   "titre": "Cergy – 4 pièces 2 chambres de 70 m2",
+   "prix": 179000,
+   "surface": 70.15,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "f78d3d89df",
+   "premier_vu": "2026-11-29T11:06:51+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjCNDhPqjiflFgGAObiefVxneo5I6eWAu8JNIsSZGx0I9Acgth9cpRMJcNhk4CXVszqbbiaYTXCguQFr91gtMY7fe6wj58kKgeCDOQaDpmEUYt",
+   "source": "SeLoger",
+   "titre": "Appartement Pontoise 2 pièce(s) 41,17 m²",
+   "prix": 187500,
+   "surface": 41.17,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "fad2e718d0",
+   "premier_vu": "2026-11-29T11:06:51+00:00",
+   "vu": "2026-11-29"
+  },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFisL1SDQFnD1eyjKNGOL7pri9sFp8-VZeqJgKLh0Nx38_rN1zk2dovj-X4rr38hCLBcO9s-JWEVxic0WOzsvG72Ox6lIEfD9nMsr8kq5n2P58",
    "source": "SeLoger",
@@ -460,6 +508,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFhuPJhsLNJI99Wq1WI-YS1qa7uvelwkSdoHNzwAy3nIAbn03DRXhh8HmbrlGHrf497Pvb4Ddc8Ytk1hbsladXnc-ejaHyFZGb5cmMVmckwtPf3"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjCNDhRJb7ZCrfIFeykgftOSdLi1h9y8nRAZZAT6Vn4GJKSvWTAFboFJjTpr4e49HAFdqzz9KMOpBdESm-9WdSNsOTBQ04a4TvJLYCkDR9YetM"
     }
    ]
   },
@@ -473,7 +525,13 @@
    "cp": "95300",
    "id": "64d71c588c",
    "premier_vu": "2026-11-28T04:51:18+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjCNDhSo_QI56IE2GK1rDx4SIdOgjBMNldTdd60wqAC9Tqiu6sx6-iSj7yzIzOvLxJOn-nTN5d2AH0Y5DrZd1IRQfni8Tr4C3Y3vwf7PxaG7Nl"
+    }
+   ]
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFg1Ywbr_IMMODyqaTJFXCIfsRYOmx3qD_JJHquNYOPKWy0OEA_u6cQizPVp7VYmViBXLJnzcisur1x1n961KJO0pBn_X7Ae8A2JxkVdi6xb75tPw",
@@ -490,6 +548,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFhvoDEqY8cUCWjq9CEmZFhKQ5qo3Z5R8wo7Ao3W2Dv6kj0LSHBRQwM77IRf3IJVedUa29hk5iPS01ZXsORX9oaGbIr2rE273Jp4BgSgYsbkriO"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjCMYhH7tThVaLTH_RyBFyfyOZh2ua4Tklc3HxqjnhYlGzh7hnjeW1Foj5rTfQm-K6oGUKLUqfA307AfEcyafp_nKPVKpUzccJydnrjPcM8USV"
     }
    ]
   },
@@ -10564,6 +10626,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFh0PdY7lXIylFx-2OumTY-Ti-rbnSZWlJOyNdgJGeokNyIWIkDP1IPpX1ntJ43268OMjx9MbDmYvaqIb_TpzFoBacdc9AgFhxg9YLTopZ8HdKl"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjBbjg3UzdqP9SCwpduvgjqPXqJNEHJwk9nKIfcBHnj0DPgtfbL40LDEiyPDE7i1Y1gNxAgkA_1pjwJopCGo1IX1bp_YJUIAV72NsPbPshqRNx"
     }
    ]
   },
@@ -31483,7 +31549,13 @@
    "cp": "95310",
    "id": "907b8a3ede",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFi6uvMElavJvhzevWCkzayvHqoEasd0TvHcg7UDEKtPAUisi9VHScofqN0Oq_c-NPt9lA3AZnKxzkDZXEyKAot-9nJPM7KsSIn7Gu1x8BUEgs"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/century-21-202_2837_20461",
