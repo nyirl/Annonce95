@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T04:21:13+00:00",
+ "maj": "2026-11-29T05:49:54+00:00",
  "annonces": [
   {
    "url": "https://www.bienici.com/annonce/iad-france-1997469",
@@ -35,7 +35,13 @@
    "cp": "95000",
    "id": "b69502778c",
    "premier_vu": "2026-11-29T01:33:47+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiccN3lAqpfeREhUys-gttX5zOUkd68dZdGfLCPCGciVBKwfs3uPxkGVPExRajZD9ae9f8diGLF10NrpqJsfj6Q8afrvN591MQCFbRUejcxshe"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/century-21-202_811_677842",
