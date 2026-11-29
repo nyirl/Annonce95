@@ -1,6 +1,300 @@
 {
- "maj": "2026-11-29T21:27:24+00:00",
+ "maj": "2026-11-29T23:24:02+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287916",
+   "source": "Bien'ici",
+   "titre": "Marly-la-Ville – 3 pièces 61,7 m² – Livraison immédiate",
+   "prix": 277400,
+   "surface": 62.0,
+   "commune": "Marly-la-Ville",
+   "cp": "95670",
+   "id": "c86b5c3907",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287939",
+   "source": "Bien'ici",
+   "titre": "La Frette-sur-Seine – 2 pièces 47,15 m² – Livraison immédiate",
+   "prix": 278000,
+   "surface": 47.0,
+   "commune": "La Frette-sur-Seine",
+   "cp": "95530",
+   "id": "f9d7a927a8",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287915",
+   "source": "Bien'ici",
+   "titre": "Marly-la-Ville – 3 pièces 61,7 m² – Livraison immédiate",
+   "prix": 279900,
+   "surface": 62.0,
+   "commune": "Marly-la-Ville",
+   "cp": "95670",
+   "id": "6770b11217",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287895",
+   "source": "Bien'ici",
+   "titre": "Louvres – 4 pièces 79,28 m² – Livraison immédiate",
+   "prix": 312400,
+   "surface": 79.0,
+   "commune": "Louvres",
+   "cp": "95380",
+   "id": "d5fa4cd0b0",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287913",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 3 pièces 61,6 m² – Livraison immédiate",
+   "prix": 318000,
+   "surface": 62.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "e37b67c396",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287901",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 3 pièces 70,1 m² – Livraison immédiate",
+   "prix": 348000,
+   "surface": 70.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "67fbea488e",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287907",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 3 pièces 62,1 m² – Livraison immédiate",
+   "prix": 348000,
+   "surface": 62.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "b1b9f5e639",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287928",
+   "source": "Bien'ici",
+   "titre": "Deuil-la-Barre – 3 pièces 64,33 m² – Livraison T1 2027",
+   "prix": 358100,
+   "surface": 64.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "id": "0bb4f1a928",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287919",
+   "source": "Bien'ici",
+   "titre": "Deuil-la-Barre – 4 pièces 80,79 m² – Livraison T1 2027",
+   "prix": 388000,
+   "surface": 81.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "id": "51934f8497",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287920",
+   "source": "Bien'ici",
+   "titre": "Deuil-la-Barre – 4 pièces 81,73 m² – Livraison T1 2027",
+   "prix": 392000,
+   "surface": 82.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "id": "eafb78f2e0",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287923",
+   "source": "Bien'ici",
+   "titre": "Deuil-la-Barre – 4 pièces 81,75 m² – Livraison T1 2027",
+   "prix": 396000,
+   "surface": 82.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "id": "b35f3b08c6",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287929",
+   "source": "Bien'ici",
+   "titre": "Deuil-la-Barre – 4 pièces 80,96 m² – Livraison T1 2027",
+   "prix": 400000,
+   "surface": 81.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "id": "07a71b1ec6",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287922",
+   "source": "Bien'ici",
+   "titre": "Deuil-la-Barre – 4 pièces 82,43 m² – Livraison T1 2027",
+   "prix": 404000,
+   "surface": 82.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "id": "dc75912b00",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287926",
+   "source": "Bien'ici",
+   "titre": "Deuil-la-Barre – 4 pièces 80,75 m² – Livraison T1 2027",
+   "prix": 406000,
+   "surface": 81.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "id": "ab4561684f",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287932",
+   "source": "Bien'ici",
+   "titre": "Deuil-la-Barre – 4 pièces 80,54 m² – Livraison T1 2027",
+   "prix": 407000,
+   "surface": 81.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "id": "07f20c3642",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287910",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 4 pièces 89 m² – Livraison immédiate",
+   "prix": 410000,
+   "surface": 89.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "f8a6fda75a",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287911",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 4 pièces 79,4 m² – Livraison immédiate",
+   "prix": 425000,
+   "surface": 79.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "f37b60856a",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287903",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 4 pièces 89,7 m² – Livraison immédiate",
+   "prix": 440000,
+   "surface": 90.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "44d78852a4",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287899",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 4 pièces 88,8 m² – Livraison immédiate",
+   "prix": 455000,
+   "surface": 89.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "ede99aca7d",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/gedeon-34287906"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287896",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 4 pièces 98,25 m² – Livraison immédiate",
+   "prix": 485000,
+   "surface": 98.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "698934ec75",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287905",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 5 pièces 125 m² – Livraison immédiate",
+   "prix": 545000,
+   "surface": 125.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "e801ea353d",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287908",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 5 pièces 122,45 m² – Livraison immédiate",
+   "prix": 545000,
+   "surface": 122.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "d08ab71a7e",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34287904",
+   "source": "Bien'ici",
+   "titre": "Saint-Leu-la-Forêt – 5 pièces 119,5 m² – Livraison immédiate",
+   "prix": 570000,
+   "surface": 120.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "acbe75230a",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2170481",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 189900,
+   "surface": 61.95,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "8ce6bd2a1c",
+   "premier_vu": "2026-11-29T23:24:02+00:00",
+   "vu": "2026-11-29"
+  },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjt3rTseb8QoHSnZyFBHSybU6PzH3cQqwh6g_5Lt3L5zrYCvxlTsCiXKq2-i0qq2NEv62RmJ7OymHgThPrJBx-O8UOWV7A2MNW_IvT7VLEwKw",
    "source": "SeLoger",
@@ -6203,7 +6497,13 @@
    "cp": "95530",
    "id": "61d16a57d5",
    "premier_vu": "2026-11-19T18:48:53+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/gedeon-34287934"
+    }
+   ]
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFQTWWzRPMrDtfz43HxgOev6wsviB-gvQMVqK2YlvAil9DgZwjt8AWTWM9V23sPy3txSF9Vtnjr7KPoPMooe9xc8JQzj663hFjhPC30MH5F1ape",
@@ -54630,6 +54930,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/nexity-3-0038__35051"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/gedeon-34287936"
     }
    ]
   },
