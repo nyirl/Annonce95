@@ -1,6 +1,18 @@
 {
- "maj": "2026-11-29T18:21:33+00:00",
+ "maj": "2026-11-29T19:33:49+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2043025",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 2 pièces",
+   "prix": 95000,
+   "surface": 26.0,
+   "commune": "Persan",
+   "cp": "95340",
+   "id": "51da6e7634",
+   "premier_vu": "2026-11-29T19:33:49+00:00",
+   "vu": "2026-11-29"
+  },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjexrUo1Ih5v-BusrqoZC5TggG0qn4d4bG1HoUDNNpNpjGPOaq9kANrK4G9cA4ES7xmdXl9sJvKiygUrrseW3TiafCVJgB12JGQQ0bNMAu4ehK",
    "source": "SeLoger",
@@ -24131,7 +24143,13 @@
    "cp": "95760",
    "id": "c171afb163",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjmDHQwVMcvR0N8K63egH9KsFCsptWwOGMrqAm5xPgiEZDttFnHyNxJcQHxloSXeTdzHEBaERSyk7MDN81-onCbvLJZnFmpgs6qjpRyLkWD6JL"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/hektor-agenceterminus-5493",
@@ -38049,7 +38067,13 @@
    "cp": "95310",
    "id": "52c236cbaf",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjhofhuy7fIOp_C4ktvNBW-Tb_SxVsRZfV5WBYlJkkeU_92lbvitxSc3fL3H2Xum4zGM8X1rugp6mNjpj3ANiroHoFORsFWuHIyx4fbqmeu5f2"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag951007-514564229",
@@ -57796,6 +57820,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/gedeon-34286676"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/apimo-87666484"
     }
    ]
   },
