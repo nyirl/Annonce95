@@ -1,6 +1,18 @@
 {
- "maj": "2026-11-29T19:33:49+00:00",
+ "maj": "2026-11-29T21:27:24+00:00",
  "annonces": [
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjt3rTseb8QoHSnZyFBHSybU6PzH3cQqwh6g_5Lt3L5zrYCvxlTsCiXKq2-i0qq2NEv62RmJ7OymHgThPrJBx-O8UOWV7A2MNW_IvT7VLEwKw",
+   "source": "SeLoger",
+   "titre": "À VENDRE – Appartement 2 pièces avec parking privé...",
+   "prix": 169000,
+   "surface": 44.95,
+   "commune": "Osny",
+   "cp": "95520",
+   "id": "fb0401aaa7",
+   "premier_vu": "2026-11-29T21:27:24+00:00",
+   "vu": "2026-11-29"
+  },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2043025",
    "source": "Bien'ici",
@@ -533,7 +545,13 @@
    "cp": "95560",
    "id": "7b2f2222a2",
    "premier_vu": "2026-11-28T12:02:03+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjuWQjs9me3Wa4dtWJGEUiG3ibUjOGVR2P094rltJd-_m9kbRLMeHzv9sjuHKATeTCF4HPkke0Y43rjowKlKpqTRFdkkMjyKHsVayXO_rbXmSL"
+    }
+   ]
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFhk52-6dF4aVrUNsWtp660a_cxdbOe0WBjKY2fE8c6V5ZgRQI4hEGGXKTwXc0NvRQpcLLRr4njiAR4IsK0S05f0dg3LXd5pTZ9-js40JcifpsK",
@@ -710,6 +728,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjCNDhSo_QI56IE2GK1rDx4SIdOgjBMNldTdd60wqAC9Tqiu6sx6-iSj7yzIzOvLxJOn-nTN5d2AH0Y5DrZd1IRQfni8Tr4C3Y3vwf7PxaG7Nl"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjm4YjV6qeSG-Oh4uluCSQbu3duS1LN03XeqKnAZq0bnS4iVJ8VSIAzbWAgCoOvvYGAvQYX_wNnjGK3vHuc-5EFwahYulS9MXB1qZ6aMP4TCdkDA"
     }
    ]
   },
@@ -2076,6 +2098,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFi9Pp0R6NV41cVI7mjAZj8utR3gYstmmXMN8jTJd93q8AkhBn-7YNQ_HpBIxWTvXAh5XmRoGF4Hf94p90f_ebPEb2OEEu3dwNJ8ANvoIdsbUV67Q"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjm4YjXRDmsECa_3yO_r4DEzKKd-eOeAOMgxT4_FqDiWlEG8AHG-NohUfZOLUgQLIFlgP59Qq5rpl5h9-w55MUnhRRd8UoNdB4lvNlPNp9S67lJw"
     }
    ]
   },
@@ -10894,6 +10920,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFi9Pp0TrBK0umzD1igZ76S-Kq-0T811IV0HANEjK-sKZ0eVksttig5KVHs6Vkm__Ay5pSnsHQZbnOyCG6uinkpUL_98uTMBnNw_RMS_6yNgA66ag"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjuFhLZIM7KR5J8RqDMGLulUHwQN09FX-NOnlnSteAvUU66sRdK_x3Q6DiCCNz9UH3QfJn90okONr3kgnb6EGVmwC0fbs3oUfYOZw-Rp8fK7O8"
     }
    ]
   },
@@ -53527,11 +53557,15 @@
    "cp": "95520",
    "id": "42620a4880",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-19",
+   "vu": "2026-11-29",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/apimo-87571088"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/apimo-87666519"
     }
    ]
   },
