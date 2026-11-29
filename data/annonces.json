@@ -1,6 +1,54 @@
 {
- "maj": "2026-11-29T15:21:17+00:00",
+ "maj": "2026-11-29T16:25:42+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34286672",
+   "source": "Bien'ici",
+   "titre": "Montigny-lès-Cormeilles – Studio 29,61 m² – Livraison T4 2026",
+   "prix": 176600,
+   "surface": 30.0,
+   "commune": "Montigny-lès-Cormeilles",
+   "cp": "95370",
+   "id": "e861cb5109",
+   "premier_vu": "2026-11-29T16:25:42+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34286668",
+   "source": "Bien'ici",
+   "titre": "Bezons – 3 pièces 61,38 m² – Livraison T4 2026",
+   "prix": 307000,
+   "surface": 61.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "8d2c559cc1",
+   "premier_vu": "2026-11-29T16:25:42+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34286669",
+   "source": "Bien'ici",
+   "titre": "Bezons – 3 pièces 68,59 m² – Livraison T4 2026",
+   "prix": 327000,
+   "surface": 69.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "1d21c77f5a",
+   "premier_vu": "2026-11-29T16:25:42+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34286670",
+   "source": "Bien'ici",
+   "titre": "Cergy – 5 pièces 150,8 m² – Livraison T1 2027",
+   "prix": 438704,
+   "surface": 151.0,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "a8d287625b",
+   "premier_vu": "2026-11-29T16:25:42+00:00",
+   "vu": "2026-11-29"
+  },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2170245",
    "source": "Bien'ici",
@@ -10118,6 +10166,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjRWb8Sfrl4ZHmmkY47t15Syt6ZMRI8MOif3iI8rEoc1WZMPDBLxkWBvaITo12IzvM5FzqiSLK7UJjBqtORS2fJjckcQF_NCgW1oS8CnFDmd0aCQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjd4Cubz0-nyhszyyot8t4v8I3v_q5dndWYtqb7Joc0875RQQISlHTqnnXful-vK38cgVpWNskh_zzCJG2qVS4KUBArWUm_U5VY4-hmvju_IQJ"
     }
    ]
   },
@@ -11678,6 +11730,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjXSgQ02JB7o_GxWxt9eJI9htUbAZLnu1j63WQoPyw8dVYs1Yslgy9xvove7YVVRI6m5EEWppkQEDW_P446wN-AZpGAnOX4FdkRWAMnb4sCp-f"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjd4CudXEb0LGmyBKp1Y5q261McDhVLIiKurL3rOhLlPa7AKMSkqDKap5zQaisTwmuxfd6caPHU3cDimqYzpB9BA6adL5Yi2CK-7P4eEOVmZUs"
     }
    ]
   },
@@ -50965,7 +51021,13 @@
    "cp": "95150",
    "id": "5446419ea0",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/gedeon-34286674"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/mgc-193869918",
@@ -57706,6 +57768,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag762216-559201568"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/gedeon-34286676"
     }
    ]
   },
