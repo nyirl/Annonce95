@@ -1,6 +1,18 @@
 {
- "maj": "2026-11-29T17:25:35+00:00",
+ "maj": "2026-11-29T18:21:33+00:00",
  "annonces": [
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjexrUo1Ih5v-BusrqoZC5TggG0qn4d4bG1HoUDNNpNpjGPOaq9kANrK4G9cA4ES7xmdXl9sJvKiygUrrseW3TiafCVJgB12JGQQ0bNMAu4ehK",
+   "source": "SeLoger",
+   "titre": "Appartement - 51m ²",
+   "prix": 184000,
+   "surface": 51.0,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "b0487b718f",
+   "premier_vu": "2026-11-29T18:21:33+00:00",
+   "vu": "2026-11-29"
+  },
   {
    "url": "https://www.bienici.com/annonce/gedeon-34286672",
    "source": "Bien'ici",
