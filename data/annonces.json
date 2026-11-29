@@ -1,6 +1,30 @@
 {
- "maj": "2026-11-29T05:49:54+00:00",
+ "maj": "2026-11-29T06:52:55+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ifsp6a-5503091",
+   "source": "Bien'ici",
+   "titre": "COUP DE COEUR À SANNOIS - F2 ENTIÈREMENT RÉNOVÉ !",
+   "prix": 144900,
+   "surface": 47.5,
+   "commune": "Sannois",
+   "cp": "95110",
+   "id": "02b138b5de",
+   "premier_vu": "2026-11-29T06:52:55+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag743447-563559404",
+   "source": "Bien'ici",
+   "titre": "Appartement 2 pièces",
+   "prix": 185000,
+   "surface": 53.0,
+   "commune": "Gonesse",
+   "cp": "95500",
+   "id": "7fd614a547",
+   "premier_vu": "2026-11-29T06:52:55+00:00",
+   "vu": "2026-11-29"
+  },
   {
    "url": "https://www.bienici.com/annonce/iad-france-1997469",
    "source": "Bien'ici",
@@ -3685,11 +3709,15 @@
    "cp": "95280",
    "id": "0f0be327cd",
    "premier_vu": "2026-11-22T19:13:38+00:00",
-   "vu": "2026-11-28",
+   "vu": "2026-11-29",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFZEvO2e8g0YI7G4vN0-f6266HlK3KlSXV3NBpSbsuDGNq1qhoHxVI2UvNpCWXwt_Mzmlpc2fV1OM1OaXfK9Ivbete1z_sJr_zbJieJ9nNomgFN"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiW0VJojLUcFhej6PJnfFsIdQ6fX19pzYupejZj_pcXQodlLwz8omEgb6yf579ZmsRHZt2YFFSztE5I0clBekH7wz8fBaSFHN4bPBoTd1UgFi4"
     }
    ]
   },
@@ -3703,11 +3731,15 @@
    "cp": "95000",
    "id": "606bbd0d82",
    "premier_vu": "2026-11-22T19:13:38+00:00",
-   "vu": "2026-11-28",
+   "vu": "2026-11-29",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFZd8vQzauiGcKDnyna6N_qg84Ur6IsEbzbDVwZ9JLx2Rpgy1Nnovl89vyBMlZWR7IPy2U22tKN9vlyGYy90OEUYRhyscXs98vxkqUMvuk9ct02jQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiYkMzPLTQr8sX0FWB-_PJ41F68hADmhrrEUtyu3cis81QoPMb9B8w5U_HOcaZdOekLu77PmcEAl3fqcaCm18Gx7h5mwSF79iN0h45YTMgvLIe"
     }
    ]
   },
@@ -3721,11 +3753,15 @@
    "cp": "95300",
    "id": "a45efbb779",
    "premier_vu": "2026-11-22T18:17:24+00:00",
-   "vu": "2026-11-28",
+   "vu": "2026-11-29",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFZI2Q_ZvVt4-XhlaK885LgFItI44AXdTPbpyWJ_rCy18lzWcLRG28L31_c1p8hTUks5WVxCheOSxoKu7IWMS0bDTrJGXC_OIGa8rCENxgRbkUP"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFifhEDwZ8LFORT0VXXmT7t-JAr2ncQUF_XBuTgFrPTr_Uh-AzFKglDlnMqKinYaEFSLJoF_Ca-gcwWsVL-d9Xcdk5HPLR2tdU6PETHKyUnZmtd"
     }
    ]
   },
@@ -11316,6 +11352,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiG176m9sp-vwQR65hVdDARTM-NT9qQU7wHwqaeCeJko6uU1DMHWP78Vj3tWHR9oORAMZXo_FlqSx-1-TvUHOgMESy9SFognoaRY8nVT17x7vZtA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFifhEDmsU_-H9GWjvzM3tyyshODuaDSgy1djRmV-UrmsxntOwdseEKH2pcCbhC9_qXJW_11QtLZTcmKQlXKSoNwjgDFzrfKhlCKqS1HjpGUKkd"
     }
    ]
   },
