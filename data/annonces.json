@@ -1,6 +1,78 @@
 {
- "maj": "2026-11-29T11:06:51+00:00",
+ "maj": "2026-11-29T12:03:21+00:00",
  "annonces": [
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjCt2w8aWGmY15TkxAqian2NN_qjFLAnFVSLKMQ5fwIz0eJlzTnwkBBAO-z9jyDSCWrjNjxkUCN78QdbPLDeq1p0xy8prTHpwTIlXbzJ9HbwXncA",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - T2...",
+   "prix": 154130,
+   "surface": 46.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "a2104af9d2",
+   "premier_vu": "2026-11-29T12:03:21+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjCt2w-CAO95WIZHq7cT60RlECvHLoErKGMXYdpLSZTLiZYuqklDsBwyEd1cWpM8lVpf4w-JpMr2iHoM7IM3MHFNDqfEacaKex50ceIoxqL_T_Lw",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - T2...",
+   "prix": 154600,
+   "surface": 45.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "5a97abcbee",
+   "premier_vu": "2026-11-29T12:03:21+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjG4hnnxoxDJgtK4GKkQJkhkkbsKKUt0a8zYx_bvjwM_N_JIloQPUdULNN6gueKQJ9dt2ubDKV3ZLvgj2AEgagbQ3c-0CaiKvi752dFpDzhuw",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - T2...",
+   "prix": 154650,
+   "surface": 45.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "4f99ef7725",
+   "premier_vu": "2026-11-29T12:03:21+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjG4hnphc7cHZYtY79htrbisYBkPGaNGydAe3yW2cUdbdhvJnVj-rQpAVfMKoKhbBPYwG_Xc-MWHYpxG5FN6GWYeqhmmGv4Fld89ifVSXg13Q",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - T2...",
+   "prix": 154300,
+   "surface": 45.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "5b344a2d4f",
+   "premier_vu": "2026-11-29T12:03:21+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjG51D-XVCW8xHoS_vBbuHmYaKy-jfVchuhVkAnlzObV0kypZM8T965ZFB1Qr-uflX95Ih-08GXtIW36wmSbgtA9hfJTrAl_V4lw-FBdRzzQ",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - Ap...",
+   "prix": 167650,
+   "surface": 45.0,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "df66b66a66",
+   "premier_vu": "2026-11-29T12:03:21+00:00",
+   "vu": "2026-11-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjG51EAA27i0u0I2r1KHW2oNjh5M5G4YnWwgkbQgRWUMxZbhb-2SQgo5CM9rjQZmDBUDYoV3-Nj4WPtZv0BWlsiYiSAYwlBbK1w1LpTYgLvg",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - T2...",
+   "prix": 154350,
+   "surface": 45.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "e80b99762d",
+   "premier_vu": "2026-11-29T12:03:21+00:00",
+   "vu": "2026-11-29"
+  },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjBbjg464dzWc4maseapEB9_PAyDgc9B1B0XDVer01rhT_pz1aYVitYVr1ERf7T54Fxsd2moLtJWvUZdrvwsF_fHlFcFQkMmJ6ex8gPsJrZz50",
    "source": "SeLoger",
@@ -7095,7 +7167,13 @@
    "cp": "95480",
    "id": "1fb52201a1",
    "premier_vu": "2026-11-18T17:32:43+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-11-29",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/apimo-87666322"
+    }
+   ]
   },
   {
    "prix": 193500,
@@ -9996,6 +10074,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFiQKV_BJnfeCe6o57kWWQzi4ydwZ69I8tK9v99zJGq3hEkjj-pLxehHFrmb_yynbxY0n9W3lwHsu2ttQbNqm0bXbsZtO9Qpqk1tFovrM6yur0eOw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjKoRbmfmPE5EiiWCeCsdMoWeZtwCoaV-Q0diRTXney52WQ8wS1eKcA-qn0zgSZG9mucjIuQhzZ8T_98BVkza9j7ynM2dwa5UyzAMi0G_xTUyO"
     }
    ]
   },
@@ -38932,6 +39014,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag060811-563577830"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjG4hnrGR2-YP5SnjB4OAq4Ysc1MIcP6ebi2CXfFqW8rOCYdr8AACHyFrYB82zDvyNeDMILPpnm6hddVGTLufFohh27uYVlLsjQSoU31rC1Ok"
     }
    ]
   },
