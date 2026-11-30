@@ -1,6 +1,66 @@
 {
- "maj": "2026-11-30T10:51:17+00:00",
+ "maj": "2026-11-30T11:52:18+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2166076",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 153000,
+   "surface": 57.0,
+   "commune": "Franconville",
+   "cp": "95130",
+   "id": "d4a7f57e72",
+   "premier_vu": "2026-11-30T11:52:18+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2170224",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 5 pièces",
+   "prix": 194000,
+   "surface": 94.25,
+   "commune": "Saint-Ouen-l'Aumône",
+   "cp": "95310",
+   "id": "b3bf85a645",
+   "premier_vu": "2026-11-30T11:52:18+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2165985",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 200000,
+   "surface": 85.0,
+   "commune": "Bruyères-sur-Oise",
+   "cp": "95820",
+   "id": "a7ebf961af",
+   "premier_vu": "2026-11-30T11:52:18+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2170623",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 6 pièces",
+   "prix": 305000,
+   "surface": 110.0,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "60bbb71ece",
+   "premier_vu": "2026-11-30T11:52:18+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFk2dWGXN9JdG9h5y6AvmYGP__aoYYaDwoN_3Dbf1bImTiRtKKJYFRt5ZvCVLLffLZBVHpqX-nZaEKr0KKIZ86H6Y_gQUdHC6uyrn2mLWcy5zRU",
+   "source": "SeLoger",
+   "titre": "Appartement de 3 pièces principales",
+   "prix": 169700,
+   "surface": 62.0,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "c40ba27374",
+   "premier_vu": "2026-11-30T11:52:18+00:00",
+   "vu": "2026-11-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/ifsp6a-5504271",
    "source": "Bien'ici",
@@ -12282,6 +12342,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkFnMkC709ymKvpuLJbT1Gy3N0wf6KaSw6iRyBtft-VjEpm_fo2kyKwrqFwZS098hXcpnRXQkeQ3hrdtxErwvaevkcqeb7PJZUdB8CLnUtvs7w"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFk2dWGQuyOqpHQn9VeQyXBS9dRzDyU2coV_9GnWfe-JrR6dl_7sAauajawyIBSEQUqJiruhN0333Z4fZzRwjxplqpjb-GaK_Y3FTl_rDhasN4r"
     }
    ]
   },
