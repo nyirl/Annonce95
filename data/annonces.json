@@ -1,6 +1,78 @@
 {
- "maj": "2026-11-30T04:40:15+00:00",
+ "maj": "2026-11-30T06:01:53+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-563744615",
+   "source": "Bien'ici",
+   "titre": "T2 - Ermont",
+   "prix": 183000,
+   "surface": 36.0,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "64bf4eefad",
+   "premier_vu": "2026-11-30T06:01:53+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-563327576",
+   "source": "Bien'ici",
+   "titre": "T2 - La Frette-sur-Seine",
+   "prix": 233000,
+   "surface": 42.0,
+   "commune": "La Frette-sur-Seine",
+   "cp": "95530",
+   "id": "741c7edfc3",
+   "premier_vu": "2026-11-30T06:01:53+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-562569980",
+   "source": "Bien'ici",
+   "titre": "T3 - Bezons",
+   "prix": 258000,
+   "surface": 58.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "f5a1e48284",
+   "premier_vu": "2026-11-30T06:01:53+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-562566287",
+   "source": "Bien'ici",
+   "titre": "T4 - Ermont",
+   "prix": 333000,
+   "surface": 76.0,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "ba3d2f40be",
+   "premier_vu": "2026-11-30T06:01:53+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-562573859",
+   "source": "Bien'ici",
+   "titre": "T5 - Pontoise",
+   "prix": 415000,
+   "surface": 99.0,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "55831b8a56",
+   "premier_vu": "2026-11-30T06:01:53+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjso3CTmK4SwiVk6SaILGqcIyTuhrGDW8G3kGXV1YkJJrQ2WCMEx-x7Bsf0AGJpyjpVVnCBb1kYvPZLP3qxF6NKuMywNB0vsW8DYWUMiqetm6n",
+   "source": "SeLoger",
+   "titre": "VENTE SQUARIMO : Duplex, faibles charges, 5 min ga...",
+   "prix": 135000,
+   "surface": 36.7,
+   "commune": "Taverny",
+   "cp": "95150",
+   "id": "a46c2894a4",
+   "premier_vu": "2026-11-30T06:01:53+00:00",
+   "vu": "2026-11-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/safti-1-1588452",
    "source": "Bien'ici",
@@ -1016,6 +1088,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjCNDhRJb7ZCrfIFeykgftOSdLi1h9y8nRAZZAT6Vn4GJKSvWTAFboFJjTpr4e49HAFdqzz9KMOpBdESm-9WdSNsOTBQ04a4TvJLYCkDR9YetM"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFj34y0h7Fp2miHqkNintL0g1KkKINk0XzJKMS-_e7IK_1tOUMifLLmDZ9iXyPGIjhBKYRKv5JJQ68yTRiDUIDgDTUUXdmccJ0Pm75EcnolCKWkkA"
     }
    ]
   },
@@ -1060,6 +1136,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjCMYhH7tThVaLTH_RyBFyfyOZh2ua4Tklc3HxqjnhYlGzh7hnjeW1Foj5rTfQm-K6oGUKLUqfA307AfEcyafp_nKPVKpUzccJydnrjPcM8USV"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFj34y0jagfLXGDJDfNhem1rNx3qgy7UerP9BZbE_MZALoSZnrELizzIjEQywNnReHXOX-zNOTe7cQPTFmQVQi2rknMc2nPI4A8eYzHR66XnWQ1vg"
     }
    ]
   },
@@ -5269,7 +5349,13 @@
    "cp": "95270",
    "id": "589ff0e55b",
    "premier_vu": "2026-11-21T05:47:36+00:00",
-   "vu": "2026-11-23"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-562573457"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag773658-560841377",
@@ -8109,7 +8195,13 @@
    "cp": "95320",
    "id": "efabe555d0",
    "premier_vu": "2026-11-18T08:38:20+00:00",
-   "vu": "2026-11-21"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-562569776"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag773658-560840453",
@@ -11176,6 +11268,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjBbjg3UzdqP9SCwpduvgjqPXqJNEHJwk9nKIfcBHnj0DPgtfbL40LDEiyPDE7i1Y1gNxAgkA_1pjwJopCGo1IX1bp_YJUIAV72NsPbPshqRNx"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFj34y0kxd8Gg6wC3V30fS2gWNUkb2BVTNTqTY2ihOgid_7s6Wb9cxLLU1WahNCJ5UjTi_uXDU3bqcRx0acrfhAO5_ssg-MlWkVCux2ylMhdEZheA"
     }
    ]
   },
