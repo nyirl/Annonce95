@@ -1,6 +1,30 @@
 {
- "maj": "2026-11-30T06:01:53+00:00",
+ "maj": "2026-11-30T07:57:22+00:00",
  "annonces": [
+  {
+   "prix": 199000,
+   "surface": 44.0,
+   "commune": "Ermont",
+   "cp": "95120",
+   "url": "https://www.pap.fr/annonces/-r465300447",
+   "source": "PAP",
+   "titre": "Ermont (95120) Vente appartement 2 pièces 44 m² 199.000 € Voir l'annonce",
+   "id": "bf6083c0bd",
+   "premier_vu": "2026-11-30T07:57:22+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFj40LHUoO00-HRrJd40FxHAr2k3PE_1FAGrsLl4lrp_rYKTxzoS1P1-TRcf-qW75prmQ-p9vgbzIfUb2EdfbYRaPkCnk1vkulhNuLcpcGVqlt9",
+   "source": "SeLoger",
+   "titre": "Appartement à vendre Presles",
+   "prix": 159000,
+   "surface": 49.08,
+   "commune": "Presles",
+   "cp": "95590",
+   "id": "d47bcce335",
+   "premier_vu": "2026-11-30T07:57:22+00:00",
+   "vu": "2026-11-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/ag773658-563744615",
    "source": "Bien'ici",
@@ -83,7 +107,13 @@
    "cp": "95610",
    "id": "423e14fd13",
    "premier_vu": "2026-11-30T04:40:15+00:00",
-   "vu": "2026-11-30"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "Leboncoin",
+     "url": "https://www.leboncoin.fr/vi/3320572630.htm"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/gedeon-34287916",
@@ -12210,6 +12240,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjfxAeiYGGFThjlZvui90IqodEEWxk4PK_TtrrMTehj-yvBkoiRiE72mnkGcSSF-yr2OfWlMcoHYtD2_Zn62sJxyZuw3Ozmk3QzImMZ_CRgoGW"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkFnMkC709ymKvpuLJbT1Gy3N0wf6KaSw6iRyBtft-VjEpm_fo2kyKwrqFwZS098hXcpnRXQkeQ3hrdtxErwvaevkcqeb7PJZUdB8CLnUtvs7w"
     }
    ]
   },
@@ -26322,6 +26356,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFZFK5zzUbJ29A8ptvLZ90jRAZAFvum1hb6uyVBki2HI_vcHjOB5jGrHWuTRG5QgGPMNS7B-ey5fp2ovTmw6u-ETtYXnMbfO9v94VAVyc8E7JXP"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFj4roPFEZij3jzSqPYmugAf51PJ7t_iGZ2lG1zlupherwksAh3AEUDqoeFuX3g2J5zJbcg0zi3TUE5cV8KbnYBqCptnv41_qC9inRAVsZPBcs7"
     }
    ]
   },
@@ -30876,6 +30914,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFLRHhqLj-COxb5komm94TmGMrxVW5gexSWyPKywlOF9DdCVAX2YgNMMjyJvAJsQGrYQSnTLlTZh38Ox-zt4UwPKJhVhhtfj9SZPDxLZnvXYWE"
+    },
+    {
+     "source": "Leboncoin",
+     "url": "https://www.leboncoin.fr/vi/3320572595.htm"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkGTPsYMK0tPKOyQW_NXmZkiI0BBDnAac5GtJHxams6N07YtXzHRGoD2FNXJJ_mpmwzBkXY3SenwsJ2MxVUlqJob7sIAVwZCrMUWGrQ_sqO9FsWw"
     }
    ]
   },
@@ -34725,7 +34771,13 @@
    "cp": "95430",
    "id": "bc7140238b",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-30"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkGm9dFt0v-iYYrK-fcnGJwoqjlcS1wQOocVLXhuh-d-nsQ1shRohoNroWiL_BvevhTHD4jJPVydY2SHUThlEP7nLxOxG9-tzNpfqm6A12F1Vg"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/netty-company53474tds-appt-9771",
@@ -36840,6 +36892,10 @@
     {
      "source": "Leboncoin",
      "url": "https://www.leboncoin.fr/vi/3210607908.htm"
+    },
+    {
+     "source": "Leboncoin",
+     "url": "https://www.leboncoin.fr/vi/3320572645.htm"
     }
    ]
   },
@@ -37001,7 +37057,13 @@
    "cp": "95610",
    "id": "5444686abe",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-30"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkGTPsbSqjH5keIsbUJrzj9E2R6Mo-KgNAUGO1KPBT9HusgtGNZ5G_V6kAGZplvtoOYSCYP7FG0AqShbvmFFBS0I_1O1Xsk8IF8yWltBkTTDZtpQ"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/hektor-35_macles-93380-4891",
@@ -37634,6 +37696,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFUbBs6Szb3Pu1uodBs6oympSNUeBv5ro3floJoBIfTdcZ9kRmT5GdJ-RlyDlcUC9gwFZZ5SpodNqrOVG_b-AKMtRbsBdZOARCOuMhQOgH9TS16"
+    },
+    {
+     "source": "Leboncoin",
+     "url": "https://www.leboncoin.fr/vi/3320572646.htm"
     }
    ]
   },
@@ -37929,7 +37995,13 @@
    "cp": "95220",
    "id": "b91804d652",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-30"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkGm9dI3KNzd2b8vKwYRGDjpqR6epqssXXVG1LflGQuqjubmTP1oU4T1bL_0NnJ4QI0etMTrUtTZBiG7dlH5Znjfd8q9AjIRcogL_ivO6I54bj"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag952031-519891833",
