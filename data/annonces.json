@@ -1,6 +1,30 @@
 {
- "maj": "2026-11-30T09:25:53+00:00",
+ "maj": "2026-11-30T10:51:17+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ifsp6a-5504271",
+   "source": "Bien'ici",
+   "titre": "Appartement Bezons 1 pièce(s) 30 m2",
+   "prix": 167000,
+   "surface": 30.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "7b3d63b486",
+   "premier_vu": "2026-11-30T10:51:17+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ifsp6a-4755273",
+   "source": "Bien'ici",
+   "titre": "Appartement Bezons 3 pièce(s) 58.04 m2",
+   "prix": 283500,
+   "surface": 58.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "636a92fd15",
+   "premier_vu": "2026-11-30T10:51:17+00:00",
+   "vu": "2026-11-30"
+  },
   {
    "prix": 199000,
    "surface": 44.0,
@@ -13220,6 +13244,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTmCUrlOtyoGv8YZFN5KPSxl4B3qZM6LlriF7EonD4LzfJB5A0pInO6lF6en2svNEHEkCbwH6PFRzo5_a1i5rJk6INDxzLxH8GKd03cU8fbA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkrcCfrQYsOPQ3JSxGk6ByYntkmHpT-cZtTna6GwkYRpmBmUj8gIBsdsO8fZzd38wPWSDeHj2Qpyy1uiQnDUcPq0aJf9DDimU0Fslfn1XCX3Lf"
     }
    ]
   },
