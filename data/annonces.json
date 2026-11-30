@@ -1,6 +1,30 @@
 {
- "maj": "2026-11-30T14:26:31+00:00",
+ "maj": "2026-11-30T15:41:43+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/nestenn-1-99939825987",
+   "source": "Bien'ici",
+   "titre": "Appartement Franconville 1 pièce 40 m² Résidence Cadet de Vaux 3, proche de toutes commodités",
+   "prix": 139900,
+   "surface": 40.0,
+   "commune": "Franconville",
+   "cp": "95130",
+   "id": "2e0072fb1b",
+   "premier_vu": "2026-11-30T15:41:43+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2170855",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 4 pièces",
+   "prix": 191000,
+   "surface": 85.81,
+   "commune": "Saint-Ouen-l'Aumône",
+   "cp": "95310",
+   "id": "8e78d313f5",
+   "premier_vu": "2026-11-30T15:41:43+00:00",
+   "vu": "2026-11-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/apimo-87667098",
    "source": "Bien'ici",
@@ -33212,6 +33236,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFIvukCgRNFn2ir3pI6CEv8EjhtkVeEBY3U7QB4j4naVRx1SY46JPR7XpEnwwfIZfelBWCcRClWOjMANthzFLyMcn_bhgNfyZg7MLGhnGG7gBS7"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFlpOwN3nwiZo15evdq55RZoMDae9TWsYdZHpLDX-_-HD5bA2nmuc8JFuT6LfJFixQTD6-7ueVB1yA6vnshFlYTWgyabyuXbx_uQfpUa5AxASfy"
     }
    ]
   },
@@ -61954,6 +61982,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61761271"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61818003"
     }
    ]
   },
