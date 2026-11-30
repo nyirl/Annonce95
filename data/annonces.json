@@ -1,6 +1,54 @@
 {
- "maj": "2026-11-30T11:52:18+00:00",
+ "maj": "2026-11-30T12:58:03+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/apimo-87667417",
+   "source": "Bien'ici",
+   "titre": "T3 SUD EST OUEST EN ETAGE TERRASSE ET PARKING",
+   "prix": 219900,
+   "surface": 67.0,
+   "commune": "Goussainville",
+   "cp": "95190",
+   "id": "565398b3b0",
+   "premier_vu": "2026-11-30T12:58:03+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/netty-praedium92-appt-2320",
+   "source": "Bien'ici",
+   "titre": "Appartement 3 pièces rénové en étage avec balcon",
+   "prix": 228800,
+   "surface": 61.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "8dabb3931e",
+   "premier_vu": "2026-11-30T12:58:03+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/apimo-87667386",
+   "source": "Bien'ici",
+   "titre": "T4 SUD OUEST DERNIER ETAGE TERRASSE ET PARKINGS",
+   "prix": 269000,
+   "surface": 83.0,
+   "commune": "Goussainville",
+   "cp": "95190",
+   "id": "6e54b20847",
+   "premier_vu": "2026-11-30T12:58:03+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFlGFGFjCwBww_nsLhNyrzoWy5_z2obGOKaFfq6ab9BOcZQw0DLTS1m3eT19RkZ7DG_FbyumR9hyCVxp4xMwh0gMp9rh-2wk9N__ZNWmPY5qDpcEA",
+   "source": "SeLoger",
+   "titre": "Appartement T2 de 44m² avec 45m² d’extérieur et pa...",
+   "prix": 199857,
+   "surface": 44.0,
+   "commune": "Baillet-en-France",
+   "cp": "95560",
+   "id": "57c211c8f3",
+   "premier_vu": "2026-11-30T12:58:03+00:00",
+   "vu": "2026-11-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2166076",
    "source": "Bien'ici",
@@ -8933,11 +8981,15 @@
    "cp": "95320",
    "id": "5120146887",
    "premier_vu": "2026-11-17T18:38:52+00:00",
-   "vu": "2026-11-22",
+   "vu": "2026-11-30",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-561688685"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-563836280"
     }
    ]
   },
@@ -32205,7 +32257,13 @@
    "cp": "95220",
    "id": "335a0a64a5",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-30"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFlGFGFkgA5JI48FIdd5ALH3FwVKiVgf-yKTk0M7A6i2edNsGQIr5Dk6bsRQQc-lrY5_yYVzdbO18sViDNSSak0RqRlR2OVX1WinTec1TTe76HnWw"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag743447-553563767",
@@ -61708,6 +61766,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977585407"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-563832620"
     }
    ]
   },
