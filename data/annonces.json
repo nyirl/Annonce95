@@ -1,6 +1,30 @@
 {
- "maj": "2026-11-30T17:56:36+00:00",
+ "maj": "2026-11-30T18:57:51+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag133861-563913734",
+   "source": "Bien'ici",
+   "titre": "Appartement T3 de 67 m² à Cergy 95000, Rue de la Justice Orange",
+   "prix": 199000,
+   "surface": 67.0,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "d6e5b51359",
+   "premier_vu": "2026-11-30T18:57:51+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmRgNr9-SDmSYgOYU81CzzqXqKKEwUAXYJc-0L5jM1be3pcD8yhs8lk7pGx1xJh5G2XXbHIvk1uyqfSLixgmwlXi1F-77Tb26I0z576PIzuhuI",
+   "source": "SeLoger",
+   "titre": "Charmant F4 lumineux au dernier étage ! Proche gar...",
+   "prix": 140000,
+   "surface": 68.0,
+   "commune": "Montigny-lès-Cormeilles",
+   "cp": "95370",
+   "id": "b7cef6a093",
+   "premier_vu": "2026-11-30T18:57:51+00:00",
+   "vu": "2026-11-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/hektor-36_macles-93380-5257",
    "source": "Bien'ici",
@@ -10934,6 +10958,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkYVLuNyX3aT_CikPBZoQ2SdZteSWJSKIEINBn-rjUKVgFDDEaKqlfswA0hFXME8fIeZzCX-QPSZ7J0oiomU1DD95xwJDgf7Nb1tpBYUY9Wb0F"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmNR6gLqUOW9aJU8Chtf084JxXHJg1pSAhaRIb6ubQhJ90jhGa4D8EQY1ZFJ8XwCOclydPkYmSr6kX8SO6uBTuajLLW3HiUA_kMejp8U9o-OGF0A"
     }
    ]
   },
@@ -29480,6 +29508,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNKHOU281474977583663"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmKkLccHAX-WVNj9NHp5AiOHzcsGOIYzd9XlIdzNwzfkmvA-0CP3lHm7QFYjba9qsAithq9cBLzFcjh3HP7kEDTEpZLAPLoR1Z2DaebKhDcK2O"
     }
    ]
   },
@@ -29866,6 +29898,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNKHOU281474977583700"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmNR6gKDk3j53_2U71gxMHpaKPIDdlGi31v9vviL7tKI7W7im2AFL21rh-GDiAIiSNxt6Os4SiJIokUVH0xp3zVCU-GQAuuHprwXM7HOUdo2kTvQ"
     }
    ]
   },
