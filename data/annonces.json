@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T07:57:22+00:00",
+ "maj": "2026-11-30T09:25:53+00:00",
  "annonces": [
   {
    "prix": 199000,
@@ -112,6 +112,10 @@
     {
      "source": "Leboncoin",
      "url": "https://www.leboncoin.fr/vi/3320572630.htm"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkTJAc_xQVY21qZQuDnzl5Cc99HuBqihjj-IJ6ZffjECDXZHvsbKq0vTxHY-rDqSflKZLHAN5cu7Wc328WaSVp4uNW0WpAAFuzyRmoGQTJxQ"
     }
    ]
   },
@@ -1435,7 +1439,13 @@
    "cp": "95250",
    "id": "ab8172385f",
    "premier_vu": "2026-11-27T16:26:13+00:00",
-   "vu": "2026-11-30"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkcUCS9H-_6Kh4CroTxUn3qh_Kq1eaMIhxWdOGmDRordpSGpocinQYBEvxkrB6vNEGjx27Ahze4_rQ4MgqlQZEp-FxM9-F3mLAgrzDGiUDe4I_Mw"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2168593",
@@ -10660,6 +10670,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFjd4Cubz0-nyhszyyot8t4v8I3v_q5dndWYtqb7Joc0875RQQISlHTqnnXful-vK38cgVpWNskh_zzCJG2qVS4KUBArWUm_U5VY4-hmvju_IQJ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkYVLuNyX3aT_CikPBZoQ2SdZteSWJSKIEINBn-rjUKVgFDDEaKqlfswA0hFXME8fIeZzCX-QPSZ7J0oiomU1DD95xwJDgf7Nb1tpBYUY9Wb0F"
     }
    ]
   },
@@ -21696,6 +21710,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/safti-1-1739966"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkHI2REP9ZvmDtylFJKKsQO3aBnr06nTzHAyeiKqqhtgRVfr1SAm8rCRhUGXH6Dub54O-XRfy4kZCugcyhCLrNX5CxrAlKepu0PrBLpCUvhNcj"
     }
    ]
   },
@@ -31194,6 +31212,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFhScTBuBHot_9xpmXM1LvCu4XBwipbW8gnyBUolS6sxXdqoZqqyDld0yaLnkznpXRCA7UAk1Ta9FB_JTPdlSW-bMWWeBLNGgDu0C0hUl3sKLae4Q"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkYVLuMTQ0IzYM7dQugCxfF30czgF-jnl9uP0VlxbB-g6qBQElTnVXiG8450pZEFjr-Hs-UuTag7KiFmcA1WFIWtOz5hluGMuChsnWMYVRhJwE"
     }
    ]
   },
@@ -37495,7 +37517,13 @@
    "cp": "95610",
    "id": "5dbea5d145",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-30"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkcUCSxSA_m0idj-okLJd-wXQWKt1GJqwL162aQJAPXvxiBFgd_LicA9XSdamPyDFUG2ZDnTbm75BMWxEsOfWruOquwQ3X6K9YHm8_iQqmocHm9w"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag952031-525894803",
@@ -37700,6 +37728,10 @@
     {
      "source": "Leboncoin",
      "url": "https://www.leboncoin.fr/vi/3320572646.htm"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkHI2RCjwI0IVB3uwMGGesPzmvgv-PwR23LeSIPW1QeN8sazRH8GtdmxsHt7hhRzB-O84-u2tVoHqhWIvmKSCLgI3PBULRPMaF3eoSfQj8kYDm"
     }
    ]
   },
