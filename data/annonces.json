@@ -1,6 +1,42 @@
 {
- "maj": "2026-11-30T15:41:43+00:00",
+ "maj": "2026-11-30T16:54:02+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag762216-561483827",
+   "source": "Bien'ici",
+   "titre": "Studio étudiant – investissement LMNP géré – idéal investisseur",
+   "prix": 76580,
+   "surface": 19.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "eaf0cfe016",
+   "premier_vu": "2026-11-30T16:54:02+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFlp__fbctJcge5t3cB2YoXNt0RKw-OzE04e_En1vG12D12goXHjIqfZrBESur-T9Eko08-dSBCzp9ThkoDB69SuZHdZ0g7si5FDyyhuicJsHueJg",
+   "source": "SeLoger",
+   "titre": "EXCLUSIVITE",
+   "prix": 159500,
+   "surface": 60.0,
+   "commune": "Taverny",
+   "cp": "95150",
+   "id": "6721bfa1a2",
+   "premier_vu": "2026-11-30T16:54:02+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFluzYWV4RVlM4g3ynOgIEi-e4ltWh5yoF_MPbcgCJJs7rwQs3VgIKqnci5R_KTlAXYKxD5Jbz4UwV6b8lGtlFS_TybZ1SzymzJdXEIp5LwMe40",
+   "source": "SeLoger",
+   "titre": "Appartement 3 pièces 0886 0016",
+   "prix": 180657,
+   "surface": 66.91,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "1d52a6e500",
+   "premier_vu": "2026-11-30T16:54:02+00:00",
+   "vu": "2026-11-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/nestenn-1-99939825987",
    "source": "Bien'ici",
@@ -12098,6 +12134,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFgLvTV4wh4pFT55y67y7TB-lZPVViU95LnkmArwY93zEmCst3UhYl1MDQb-mOhg1mnMrGCYnHoAGmqyRDZKDQL4UsficMJeS1M1BE8-fV2I06L"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFlp__fZ4svPR97g9A19XX4_HcdowKAQoUQOJz4gMFhtbuwXgwmrszGWZ5uqeoVHqfNvkVazoywLvLy0uJ883q9oGEIHcS4wu1Fr6_t6nUfKMFHQQ"
     }
    ]
   },
@@ -18927,7 +18967,13 @@
    "cp": "95000",
    "id": "e059268d3e",
    "premier_vu": "2026-11-05T12:55:25+00:00",
-   "vu": "2026-11-30"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFlpqcBaPN7ew6tyrlz6rw_5f8hV7LE5gjonLvg8tPEjaMOZ2x4OYze2odEWFQAKz9R3ulU7Y3EZ954HC-5KfAzmOkAB_pW4cAzGeegc4h8VzP6"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2135967",
@@ -30244,6 +30290,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFhftHwB48MyfZ1rdCsAFo6paU5ZG_rjVjNDus0Yb5urGPB4Yz5mO1SYxYjkgjVQraEXZFd-8net1VpI3IGttGa0MMcPgknAVjnAzWKwyuN71V7"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFluzYWUdzRLMWSsTTN8aXFiiy2ZniqUUoonv3ioK1SqveZZrMv2Ltbtt1lOQFgOAFlyMis2LR8GdqLL2P5zEA9qhMtlbYpdSfFoSrM3aQmywrw"
     }
    ]
   },
