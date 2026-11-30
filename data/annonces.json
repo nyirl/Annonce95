@@ -1,6 +1,42 @@
 {
- "maj": "2026-11-30T12:58:03+00:00",
+ "maj": "2026-11-30T14:26:31+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/apimo-87667098",
+   "source": "Bien'ici",
+   "titre": "ARGENTEUIL - Appartement avec Vue tour Eiffel",
+   "prix": 160000,
+   "surface": 78.5,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "97718d4529",
+   "premier_vu": "2026-11-30T14:26:31+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/safti-1-1746858",
+   "source": "Bien'ici",
+   "titre": "Appartement 4 pièces 80 m² à Argenteuil",
+   "prix": 238000,
+   "surface": 80.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "300b705ecf",
+   "premier_vu": "2026-11-30T14:26:31+00:00",
+   "vu": "2026-11-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFlTPsFGa4QWe91Ub-Oi-bGtYggiYu3kgQ6PCE_HMo8xgxd1W3crjcsSJCvEWRVHTJX4Ss_10VfP9mc0ajkKAytX6CJEoomZ8JPXxW0oZGfIRnN",
+   "source": "SeLoger",
+   "titre": "Appartement 2 pièces PONTOISE 0886 0017",
+   "prix": 134325,
+   "surface": 53.73,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "1a40e6af6e",
+   "premier_vu": "2026-11-30T14:26:31+00:00",
+   "vu": "2026-11-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/apimo-87667417",
    "source": "Bien'ici",
@@ -8805,7 +8841,7 @@
    "cp": "95320",
    "id": "30b6725a07",
    "premier_vu": "2026-11-17T18:38:52+00:00",
-   "vu": "2026-11-24",
+   "vu": "2026-11-30",
    "autres": [
     {
      "source": "Bien'ici",
@@ -8814,6 +8850,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-562114310"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-563844065"
     }
    ]
   },
@@ -8827,7 +8867,7 @@
    "cp": "95320",
    "id": "7ac7616924",
    "premier_vu": "2026-11-17T18:38:52+00:00",
-   "vu": "2026-11-28",
+   "vu": "2026-11-30",
    "autres": [
     {
      "source": "Bien'ici",
@@ -8852,6 +8892,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-563189969"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-563846738"
     }
    ]
   },
@@ -8865,7 +8909,7 @@
    "cp": "95320",
    "id": "863e4206b3",
    "premier_vu": "2026-11-17T18:38:52+00:00",
-   "vu": "2026-11-28",
+   "vu": "2026-11-30",
    "autres": [
     {
      "source": "Bien'ici",
@@ -8890,6 +8934,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-563183393"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-563846810"
     }
    ]
   },
@@ -12398,6 +12446,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFk2dWGQuyOqpHQn9VeQyXBS9dRzDyU2coV_9GnWfe-JrR6dl_7sAauajawyIBSEQUqJiruhN0333Z4fZzRwjxplqpjb-GaK_Y3FTl_rDhasN4r"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFlUwwnCJu3t8teeVXQcEeD7znj4C20mwn9iK0ueAJlTo2teIyMYEoz21_7sHQybf5ka-DmbtY6FVMAPxjfTgjGs0VddKNv3AKVtox_ZmBMSGqz"
     }
    ]
   },
@@ -12551,7 +12603,7 @@
    "cp": "95320",
    "id": "b00a390dd7",
    "premier_vu": "2026-11-14T17:13:12+00:00",
-   "vu": "2026-11-28",
+   "vu": "2026-11-30",
    "autres": [
     {
      "source": "SeLoger",
@@ -12588,6 +12640,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-563183732"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-563846669"
     }
    ]
   },
@@ -24921,7 +24977,13 @@
    "cp": "95520",
    "id": "77617f5640",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-30"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFlPdQAoVaMJ9KdJ88k2BJHFWzvsKKK8Fs88VMxUqr5IjZAd138K5cU2A2Izw32AjlYGN_CHryI1VRRJ70BFquNKMOe0yqBAYeQm408IwXbnK0"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2035305",
