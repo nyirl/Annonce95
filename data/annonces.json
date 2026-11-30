@@ -1,6 +1,18 @@
 {
- "maj": "2026-11-30T16:54:02+00:00",
+ "maj": "2026-11-30T17:56:36+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/hektor-36_macles-93380-5257",
+   "source": "Bien'ici",
+   "titre": "Appartement 4 pièces 79,68m2",
+   "prix": 115000,
+   "surface": 79.68,
+   "commune": "Sarcelles",
+   "cp": "95200",
+   "id": "15c03edcf9",
+   "premier_vu": "2026-11-30T17:56:36+00:00",
+   "vu": "2026-11-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/ag762216-561483827",
    "source": "Bien'ici",
@@ -8412,6 +8424,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNWABE281474977580859"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmHosy_G1q-OOHbUP6xubASmqhVeU48k63_DVFGnLKuTXzQVvlTYIg9Ju4Qi-VsjlkUItFElo2J2ak1lbXpH5XmedkIpnKNNvMJblux_zVvuol"
     }
    ]
   },
@@ -21413,7 +21429,13 @@
    "cp": "95300",
    "id": "c8e31f451f",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-11-30"
+   "vu": "2026-11-30",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFl6YuJcGkppRkmbg00x2fq3VXsWVwaBBmgcVszmgtroiVRhIkt1clDvUqlIQ1szgR4DWGeOYOe32E1PADpNfKIVFJ8-yLjWTcdjaKYgE_nbEPX"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2110168",
@@ -30050,6 +30072,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977585398"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFl08LJBW2BkzY_sRXzPyZBfxN_zcjfpANe6g0CclL7IChyAgSvz0cSZtAm_1a0wu_u4hEafuRZZQHFzH43_ey_ELy_3mtLaL0FeoTQZx22vQ_x"
     }
    ]
   },
@@ -30428,6 +30454,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNKHOU281474977583674"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFl6YuHc0th_rsd20AQV9QUwNRI5t_qwiZqzRk4rO-M4bwtYMeyS-85eI6Bh6gmnqcGkykjKkbPk2dZLV5wca9qDGyvBJ8pPN7X_DwcaEqDE5Ou"
     }
    ]
   },
