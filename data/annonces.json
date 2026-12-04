@@ -1,6 +1,66 @@
 {
- "maj": "2026-12-04T04:31:54+00:00",
+ "maj": "2026-12-04T06:51:38+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34313330",
+   "source": "Bien'ici",
+   "titre": "Cergy Les Linandes – T3 neuf avec balcon de 16 m² et parking",
+   "prix": 306000,
+   "surface": 68.0,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "2ca826bffd",
+   "premier_vu": "2026-12-04T06:51:38+00:00",
+   "vu": "2026-12-04"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/gedeon-34313323",
+   "source": "Bien'ici",
+   "titre": "Cergy Les Linandes – T3 neuf avec balcon de 20 m² et parking",
+   "prix": 309500,
+   "surface": 68.0,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "39a7255798",
+   "premier_vu": "2026-12-04T06:51:38+00:00",
+   "vu": "2026-12-04"
+  },
+  {
+   "prix": 175000,
+   "surface": 71.0,
+   "commune": "Montigny-lès-Cormeilles",
+   "cp": "95370",
+   "url": "https://www.pap.fr/annonces/-r465102623",
+   "source": "PAP",
+   "titre": "Seulement sur PAP Vente appartement · Montigny-lès-Cormeilles (95370) 175.000 € ",
+   "id": "03d2574961",
+   "premier_vu": "2026-12-04T06:51:38+00:00",
+   "vu": "2026-12-04"
+  },
+  {
+   "prix": 180000,
+   "surface": 71.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "url": "https://www.pap.fr/annonces/-r462901110",
+   "source": "PAP",
+   "titre": "Seulement sur PAP Vente appartement · Saint-Leu-la-Forêt (95320) 180.000 € 3 piè",
+   "id": "012982e02e",
+   "premier_vu": "2026-12-04T06:51:38+00:00",
+   "vu": "2026-12-04"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtoJNwgWwyFE1YmJgmc_GzTM3zSbRzZHqS5uHbgwa7qOZiG1-CF83g00z9g3Hgv1HFtoHvZ2lqGqRvv1B1Tv-Z3SlpEMEIxZGzQoIUkloVYNgH3w",
+   "source": "SeLoger",
+   "titre": "3 pièces",
+   "prix": 169000,
+   "surface": 55.03,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "65a3ed8bbb",
+   "premier_vu": "2026-12-04T06:51:38+00:00",
+   "vu": "2026-12-04"
+  },
   {
    "url": "https://www.bienici.com/annonce/gedeon-31595815",
    "source": "Bien'ici",
@@ -798,6 +858,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFq4NMAHBiPhP1-tUHheumi0k4ikz6KURAkL8tltsgnCbLc7uu9P5-rNrXF1xXQBXHlbmWJ9t38EZTB7tbx43vdheTUf0TIaLHuKKAhATJojY3Ehg"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtoUoDRPlO4dlSkxg_tv3iL-jjMuS5zTW_ZF3VlvDM6YmrEwO87kOEZv1ugCkHK_jb8b2ox47D3xpmaYb6vB5XH0rrX_hEkvW1JEzQ9hqeP3GR2g"
     }
    ]
   },
@@ -6341,7 +6405,7 @@
    "titre": "Champagne-sur-Oise (95660) Vente appartement 2 pièces 32 m² 155.000 € Voir l'ann",
    "id": "b15e277864",
    "premier_vu": "2026-11-24T06:30:51+00:00",
-   "vu": "2026-11-27"
+   "vu": "2026-12-04"
   },
   {
    "prix": 150000,
@@ -6353,7 +6417,7 @@
    "titre": "Champagne-sur-Oise (95660) Vente appartement 2 pièces 25 m² 150.000 € Voir l'ann",
    "id": "04a35f28ab",
    "premier_vu": "2026-11-24T06:30:51+00:00",
-   "vu": "2026-11-27"
+   "vu": "2026-12-04"
   },
   {
    "prix": 165000,
@@ -8440,6 +8504,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFq4NMAJ9HQbR-Y-7YXHU7rz8UcyGJO5Nr0y7OxqtgZYDqfSra5t6bQ7tQkk0nf1SBqvui28RrWuVPRJlrLuoT1iKWkEb4uKbYMWsRwSxduva3b1A"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtoJNwe-GxNDZ6RoILU5UjYBUDsu7OGc6N6uYDZ557CFX1Na3N51T0RwMgemfvImj288Qx47YxU4dcaoJjBYMvMZ48GY4Q3M0BfrGgvFRPMoxHdQ"
     }
    ]
   },
@@ -30186,6 +30254,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977585394"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtpkZ7Y-0xuhPEWk3kgsEze_qBTbrgqjWJRLFLZ48Al6DKInlFeUjepRPRAoqtOJlLqbbeHVeNFPr_oS3UIvVKMdMmFfVZgxJEPQpnUzRmcx5p"
     }
    ]
   },
@@ -30374,6 +30446,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNWABE281474977590496"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtoUoDVveiVIhVLIadMvnVFLBlC-fz9YPUINilUbV2y_NTNWn4DYfr-ONL_9S2uYas2JEkMmAa-VDxhh38hqrI4JTDEIuaJrIZhf8RPoHcsZE2qg"
     }
    ]
   },
@@ -30502,6 +30578,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFrKGhKHUOtaGtkuFHs95ioAyxNgRjrUUWm7n1BDgjZ_lnZGDJq6gYeCey6ABC9dARpowPpxNFJ3R0fXkjhSCqBhTbZxAhl4O2cyuXFuFQRlD8"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFteFK99HJj8UZDhQ6WVqBqGVZNfYvWS8tLBg2ThScbiT0rDuU21xLFb4RCgv1dfRlxcIy-OFyr8I2a3ZW3aUBbCp1xu0Ehdwx988oQndrtCGgE"
     }
    ]
   },
@@ -30544,6 +30624,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977585393"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtb6gz9iCTAw2n4KgjBIFlsNBK86oJ69AiCWxtpgocbFZynOwo4u-aC8UyNDDxn17JehEiTJ03IOygIGFHI6nRfwelUwKaMXL0HiRDODmOsQ_Y"
     }
    ]
   },
@@ -30894,6 +30978,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFrKbZQFluaiBNnZD5bBo6MGIIwJxR8w-uD-q5VSNM1anx-uLJsN4Z-e61Zhu6j37Y7OKB1pX1nNTr05QxvYLW7GIT9695sCPLcvc-dIMALiaMz"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtoUoDUI4XEkv0SkglZIvCDucAGmRSRmUNQA11tw5LiSyNT7xmx8J9eBNBBmOIgkemy9OtT4BUWmgs9P8ic38Xpt7_8Kd-zjIPgfR7wdNrPtyy6w"
     }
    ]
   },
@@ -31098,6 +31186,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFrHIOHGEYNWJzkb9va9gxHsZ-bvcV-BiOeYf0VYSSqVSRSb_-Odip5YAF8iGzVed7re6Z6uiOif8Ot6ojQa2C-lz6Vet5QzIIE3AQ2VLRxeZtS"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFthjY3iv8aSFZIzfvhLd73-zqGa2Kj4cDrpiI5x5XOmSRZxVWwNFIz9lzMnOJOjutjm-QbyeUvNaCet-haS1Npjvm7PWNtiOu1F54Dszj0o8pE"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtoUoDSgzM2HeNz6Z-OZkWrlaWwC4Ce-XIdV3HY4PN4o9PBhYJLck5eec9J-FBwZNRTIvvDoS2dDdri1O4DQPR7xGcym3C0-h27yBBtChY5SoqLA"
     }
    ]
   },
