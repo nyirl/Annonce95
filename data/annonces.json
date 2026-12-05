@@ -1,6 +1,30 @@
 {
- "maj": "2026-12-05T12:14:01+00:00",
+ "maj": "2026-12-05T13:26:37+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag752647-565158005",
+   "source": "Bien'ici",
+   "titre": "Bezons – Colombier T3 de 63 m² à rénover, garage fermé et cave",
+   "prix": 195000,
+   "surface": 63.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "d21aa6dbe3",
+   "premier_vu": "2026-12-05T13:26:37+00:00",
+   "vu": "2026-12-05"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/immo-facile-61846415",
+   "source": "Bien'ici",
+   "titre": "Appartement Argenteuil 4 pièces 77.60 m2",
+   "prix": 390000,
+   "surface": 77.6,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "e64c6f0cec",
+   "premier_vu": "2026-12-05T13:26:37+00:00",
+   "vu": "2026-12-05"
+  },
   {
    "url": "https://www.bienici.com/annonce/ag773658-565090232",
    "source": "Bien'ici",
@@ -14888,6 +14912,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwPV5ob-GjsWINlCAdMZNHzO-V-ZQjDTzbyrJa0RZeljB_Y541Jz-DGhqNjmeT6ctizIwlJ___ShGSKzs0MlcosVGIcpv7Esg5m-iLmk1kLsDZBw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwVzfpkA_dJCM5qBTl4TV45GS2KBB6meEpc4yjZVGN-2KxQYrEqxbASkcGWelKCwlxiuPiv7prTff7gX71l0fF4F1FKcqBOZOjIb1whe1x6uVd"
     }
    ]
   },
@@ -58846,6 +58874,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61820054"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61846352"
     }
    ]
   },
@@ -58908,6 +58940,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61820060"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61846359"
     }
    ]
   },
