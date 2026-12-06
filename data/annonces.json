@@ -1,6 +1,90 @@
 {
- "maj": "2026-12-06T02:42:18+00:00",
+ "maj": "2026-12-06T11:19:54+00:00",
  "annonces": [
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFw0-4fysSA6W-cLHSuj9OWywwcLpMeJRV6mLIWR7jh5asvhpNQiclBMtVa68K_KmuIqmzj7bLZ_R6hML-qWoO6YOQCKY0UKZ2fEhtN40trLHS_",
+   "source": "SeLoger",
+   "titre": "appartement",
+   "prix": 179000,
+   "surface": 65.0,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "c46179305d",
+   "premier_vu": "2026-12-06T11:19:54+00:00",
+   "vu": "2026-12-06"
+  },
+  {
+   "prix": 148500,
+   "surface": 42.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "url": "https://www.pap.fr/annonces/-r465902676",
+   "source": "PAP",
+   "titre": "Seulement sur PAP Vente appartement · Deuil-la-Barre (95170) 148.500 € 2 pièces ",
+   "id": "410832fd16",
+   "premier_vu": "2026-12-06T11:19:54+00:00",
+   "vu": "2026-12-06"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFw73w3r9RChAdxDfHNIJG8eI7mWTfWGc_PP60mZiM6dUUu3tcwqqH2UIFFM9X-HDhAsrvZUgbNEW68vfEYcQ1TMJ8EzPbNcuSHZ3ZT9N-TzOks",
+   "source": "SeLoger",
+   "titre": "3 pièces",
+   "prix": 160000,
+   "surface": 74.06,
+   "commune": "Frépillon",
+   "cp": "95740",
+   "id": "6236492b34",
+   "premier_vu": "2026-12-06T11:19:54+00:00",
+   "vu": "2026-12-06"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFw73w3tUU4ET5aPVTjkeitY5OuUi_OJLnK7hGO4mjxMj9CutjR4orToYU7HByojMB7gbW9573cL1E-Mg0a5fDMXXRQjCfRwEkMsFwJI8I8dRL_",
+   "source": "SeLoger",
+   "titre": "4 pièces",
+   "prix": 184000,
+   "surface": 82.26,
+   "commune": "Taverny",
+   "cp": "95150",
+   "id": "b98be8cfe1",
+   "premier_vu": "2026-12-06T11:19:54+00:00",
+   "vu": "2026-12-06"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxCuzptisHar4d1nhsJjNpi0ehvML23IZ4ZEaMX8Q24w3vR7UPiNQ6fciLFRxmC3lkcrONaL39qcRIxFcW50grPQrNMyo1n3zNu1CpTx2Bp-j6zA",
+   "source": "SeLoger",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 179000,
+   "surface": 82.5,
+   "commune": "Saint-Ouen-l'Aumône",
+   "cp": "95310",
+   "id": "3037075ebb",
+   "premier_vu": "2026-12-06T11:19:54+00:00",
+   "vu": "2026-12-06"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxWLbmqRGOgoBVUdzHMTZbKyh2Y09TTSpxrbnh2APKy9rk9yaVDW-puXbAdRtNwHk7NRfURmSddAD4mc8rAOF4vuV8sjsVS4yJytgCNnZYPH22",
+   "source": "SeLoger",
+   "titre": "Appartement 2 pièces à Herblay",
+   "prix": 180500,
+   "surface": 42.0,
+   "commune": "Herblay-sur-Seine",
+   "cp": "95220",
+   "id": "53c11ff8ae",
+   "premier_vu": "2026-12-06T11:19:54+00:00",
+   "vu": "2026-12-06"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxWii6Cj8uuR1Gr8xamqbg54AEmWXmQAj1V2f9PMbXTcehvnssXFKd2ePoDDLdV_Zx4l_aWyj6y3V2FN1hRMqZK3vx4-FHlTh5KUZ00xczTEuV",
+   "source": "SeLoger",
+   "titre": "Appartement 2 pièces de 44 m2 Beauchamp",
+   "prix": 159000,
+   "surface": 44.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "d1a027520e",
+   "premier_vu": "2026-12-06T11:19:54+00:00",
+   "vu": "2026-12-06"
+  },
   {
    "url": "https://www.bienici.com/annonce/century-21-202_811_677851",
    "source": "Bien'ici",
@@ -5110,6 +5194,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFvnEOm347ayBov1n9aw1QPJgIyOw97iCnyIuXRPKYK9LgUjzIq8y5V650OKnTLmGIjiuZzPMubOw2Ba0uh8ik-SLLKNmjeyPmEMRoa9k7MZYjz9A"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxZGKEjvqgZBBWavpwoj7AcGcQQfeG0PUet0r8DJAbcLerDGLXre0jDjnvpaAli4VG3rpts28wBj7q2ERMctQ26QiHRABLth5hAAreK71p9QSq"
     }
    ]
   },
@@ -6091,7 +6179,7 @@
    "titre": "Vauréal (95490) Vente appartement 3 pièces 53 m² 182.000 € Voir l'annonce",
    "id": "968dea43d6",
    "premier_vu": "2026-11-26T10:35:51+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-12-06"
   },
   {
    "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977583082",
@@ -6236,6 +6324,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwIK8pjyQtgHuFswvsMMoI1vS9MP8QgjSwogTOyyrWYhtZw80NP2_ZP1A5jQfbT_vVnSYpHbRC9f2oDn_uK6dqRHFTY_l2cmmMGhTOnhgOfUTT"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxYIX_p_24M3fiMfz3ck8fhcx9JR4OL2EY-UB0BwdIyver7a-5a5o3arHpi7xQFH70lSel8xmEakcq3U15Jwpgp9k1ZrbgPCeqUAISblYWToIM"
     }
    ]
   },
@@ -6261,7 +6353,7 @@
    "titre": "Champagne-sur-Oise (95660) Vente appartement 2 pièces 29 m² 140.000 € Voir l'ann",
    "id": "fa644bdaee",
    "premier_vu": "2026-11-26T06:34:40+00:00",
-   "vu": "2026-11-29"
+   "vu": "2026-12-06"
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2168077",
@@ -8298,6 +8390,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFtKm17iANGfuNl6LvjqbBDT2LYGbHE1OQBpJayP2e4TgnjobPz6xSa6r-L0hUrySjlEwufhgZzfdBLTEXoEf0LN74m8_apD1j8Thz4a3Gdrpj2gw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxZHBEiQ-IyCf7eZ9kbCndu350RZQLi_kclx2mMMNMv4wqHnqvgDEQFEjCiD3y8Fcg-coJdsUyBj6o5J8OSqgZ8j9LPHL0ux-rCmW1X0KcmX2Q"
     }
    ]
   },
@@ -14226,6 +14322,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwusjetfCTATv0K5ghbGbTXqGFzlxj2oog_aEco9grRlTUv0qrZIC11h2x_7Kb-MtUj8OH040diQEf_G7WT4vd7QAtuCwZ7DYnjAff1H28SaJz"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxZGKEiCd2Q2dIMBdR3B0_8XZ4tOetKFpudQEEActXouGJzu5GE5MSk8hqxY4pzZRxteLmo3VbtMdJVa7gZG1W__jzZPfIm-wH_X2clUsPmEAB"
     }
    ]
   },
@@ -14702,6 +14802,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwKP3gpN2mspyBRXhSGh4bJ7PAQ6DrmFMchW-nE83BJCvauEB3f2a8QtSvxD4dtqSBa7oMrdjDnVQrhsSQvz7Gwx9YUkdQSdAWhct6dVHewA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxWLbmr3KZiL0mzHRu1ZEFXZPCSVS2SEmDIHrQiaU3QbnBd6NeeRLplEfYmNhV3okndxvbUIzKkYNyl1aVroBmne2EUYQACPMd_EVxbWXNsFUy"
     }
    ]
   },
@@ -14844,6 +14948,18 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwyoCGvvCDdx19jhAAFi-rrRBLWfJF2m43fl2_0o3cMHRbR787YG0IfOkGHlzm9p9bPFYXdgHLUZMsf9Wh9B3RRTdjQH-rwlUYSci3zD0MNlmi"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFw_YjFm1xIa6VoahVXmvtw7TeDDSRenOcOPd2oG8b38PyhhA0MGcxX9QOICDpBPlQytrj9Qw8qRfTS2yco7yHMz9VpXAufnombKNXtpcLU9r2OrQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFw_YjFoaiXf5GVQ1etwvFZshynv4ihPj00ogiqsBp8ZhhPoyFKQ91LSvGtZdKIYr_EZLxXZVjqadw0oqQ374GKnjcZn9yUyBRHghKMk6LvnAc9gQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxZHBEgzlAyfKuonl76MfJML3Vkwzbn9cVOEr94XLIxDVNiv71f_jsUciXQognwyN6h5nQQByFDnUJbzisTHh_JZc-ThoOTkab1cFzZWFyCWGu"
     }
    ]
   },
@@ -36357,7 +36473,13 @@
    "cp": "95150",
    "id": "4ca2bd3c41",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-05"
+   "vu": "2026-12-06",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFxCuzpsEtYQAyZHninffIY8hbDsCB9G10d7a-SXjmLVxws334MpR_BG4MP8FCAiYD4HpalserNTmpYpMARU4rhPgz43LXuTKkV0FwgbF1oOaUbbw"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/visiteonline-p_6299566",
