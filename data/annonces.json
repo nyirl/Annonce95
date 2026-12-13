@@ -1,6 +1,66 @@
 {
- "maj": "2026-12-13T02:16:28+00:00",
+ "maj": "2026-12-13T16:11:11+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/safti-1-1709138",
+   "source": "Bien'ici",
+   "titre": "Superbe appartement presque neuf (2023) vendu loué",
+   "prix": 264000,
+   "surface": 72.0,
+   "commune": "Sarcelles",
+   "cp": "95200",
+   "id": "4974bcc068",
+   "premier_vu": "2026-12-13T16:11:11+00:00",
+   "vu": "2026-12-13"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_B_-54F8jxVkGrjOBeY4jRd48ldH2SfIcEct_GF9Jyvju_ahvEvU2AaeAR2MgFsUcio5YTxtDUjFMlS9kb4sHxsSTiqP6E1eLxjok9y2c9xuu",
+   "source": "SeLoger",
+   "titre": "Appartement de 3 pièces",
+   "prix": 159000,
+   "surface": 67.0,
+   "commune": "Montigny-lès-Cormeilles",
+   "cp": "95370",
+   "id": "35c4f7b818",
+   "premier_vu": "2026-12-13T16:11:11+00:00",
+   "vu": "2026-12-13"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_Q9zj3Y4ezv25s55Mifmq18RigNJ1zzfR5qgHXX802OynKoUQhAbG4ptVBmc3pt3-kJaJf0xWd3996xsz_EPbQLWM4rCgntFQuXerMVd_lmDYug",
+   "source": "SeLoger",
+   "titre": "Appartement de 2 pièces principales",
+   "prix": 160000,
+   "surface": 51.0,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "98611e7083",
+   "premier_vu": "2026-12-13T16:11:11+00:00",
+   "vu": "2026-12-13"
+  },
+  {
+   "prix": 193500,
+   "surface": 61.0,
+   "commune": "Saint-Ouen-l'Aumône",
+   "cp": "95310",
+   "url": "https://www.pap.fr/annonces/-r466200427",
+   "source": "PAP",
+   "titre": "Moins cher sur PAP Vente appartement · Saint-Ouen-l'Aumône (95310) 193.500 € 3 p",
+   "id": "fb7992c8e3",
+   "premier_vu": "2026-12-13T16:11:11+00:00",
+   "vu": "2026-12-13"
+  },
+  {
+   "prix": 187000,
+   "surface": 76.0,
+   "commune": "Seraincourt",
+   "cp": "95450",
+   "url": "https://www.pap.fr/annonces/-r464101110",
+   "source": "PAP",
+   "titre": "Vente appartement · Seraincourt (95450) 187.000 € 3 pièces · 76 m² Voir l'annonc",
+   "id": "7aca933016",
+   "premier_vu": "2026-12-13T16:11:11+00:00",
+   "vu": "2026-12-13"
+  },
   {
    "url": "https://www.bienici.com/annonce/century-21-202_3891_17825",
    "source": "Bien'ici",
@@ -5380,6 +5440,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606439"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607048"
     }
    ]
   },
@@ -5422,6 +5486,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606436"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607051"
     }
    ]
   },
@@ -5492,6 +5560,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF9cunV1r5a-Q4okBB2wF7ylNDU1MTORMeB24hwmc6rAhKP8LcOoS0t5XcF98ockB2Dr8lByocdg_j1Fy24RE_0v5sm4TB3f5I6pmjdlI1SGA7hbg"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607050"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_B7ePWNlAMPIbJGLfSoibFMO4jRbyToD5EuFHjUXnooiQVoNRU3hKamvJIp-i0MHXxC6bduIvsVR8wiXooio61o93FDKFrJEobN6csmLz2y4a"
     }
    ]
   },
@@ -5666,6 +5742,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606434"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607053"
     }
    ]
   },
@@ -5708,6 +5788,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606435"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607052"
     }
    ]
   },
@@ -5762,6 +5846,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606441"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607046"
     }
    ]
   },
@@ -5919,7 +6007,7 @@
    "cp": "95130",
    "id": "98bdf1588c",
    "premier_vu": "2026-12-03T02:37:50+00:00",
-   "vu": "2026-12-06",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "PAP",
@@ -6696,6 +6784,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606433"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607054"
     }
    ]
   },
@@ -7052,6 +7144,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF7h6FBH4pukzHkuLLuPArU0ZLFX5-xj2-89eyaqs6Bl6f4pT6u60N9YZ_Du8Qu8K_4BBqdwrkcb00caa0ihrVuIKcCEPtWger5bQH0UThq5Hld"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_IUL7V45BmFCcJLbEnDoGbp6X3_UfXMA70YjMUbWPNv8PrpBdn_feTr4IVMDKSG1y2US6YuYnS6F9U54AGZjWIJQIPnrb9WF4nXSogrRmVsE8"
     }
    ]
   },
@@ -8206,6 +8302,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF98EfReLb8a9SXjpSUG8e5e1kpbKMNm6P4OsbTZITipfijjF3_OqY4wnRkevp-x6u32ozZlW2An3K0aXPRI8VTBcxY2yu29mYWE7BWtIxI5001"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_VxqNYdxGKiJcO15mVkrkDzBkOE-zY-V74bGdtdkFYiJEScTSqVlEbq8Ltt5yt7lBHgYAdwtlmsqjnTOh08duNFkyclavqjw6hqUjh-urEA"
     }
    ]
   },
@@ -8413,7 +8513,7 @@
    "cp": "95300",
    "id": "64d71c588c",
    "premier_vu": "2026-11-28T04:51:18+00:00",
-   "vu": "2026-12-08",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "SeLoger",
@@ -8434,6 +8534,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwLKRtAGlVd9577bR48rTiO3U2hQBSntI-4WgkYukp6Q-mAZK17Vx2A6JyO6GKtDPuYlqhHwVif7I_FvEXS8F8HtMcdDbN5qowHNqYCKObEKhm"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_Wi9dZCForrRvSzxmuKuDORfe1eDwb3mc-gVyGdV2BZIKxCAGhomjApnWlTdMbzOWSCsNmSlvh5HjasQMnrFtOciRVMd9dTQNh-N6QqNLl9A7"
     }
    ]
   },
@@ -8480,6 +8584,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF-BI43oIHzlK9mxg-N5LCG2RegLBUKjryG1xcAf9hgcEbL9qLNfWOMWdROkE3uPCtbaqVU1E8RmjVQTnVVlUDC67sp8kJXgsvNmHWBMytY5dV0"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_WiA2_jtDTPR8oKWTipKByDq1GWnHp_Of8lpmkJEWg4k6OqVRt2akTXYqNWclMmcPPMtnA9_7D9PorDRx-5Vi9CRLwQaCNKaTuSxDPsbIqyV_"
     }
    ]
   },
@@ -8818,6 +8926,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF-jMGUpeWfezNtZQEd6E5RgwjjrY-CmH8I5MO4yrYMIJKKjoQCkc72MlokRsUxJ_R1o2Vpz7vqMgJ8RUm2Ux5PtXYuHUMsQ6975khtLFHjdbxF"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_avMIPaqN2Mk0PFqSBO-P-3Ady1D6inETqXe5oC8coShdoHJVk5oWERjmwalEU7L1YW_0IqL6eQN0onbNTEB3EPyY44xz3dZ5ax3GNV_IvW-9"
     }
    ]
   },
@@ -10126,6 +10238,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF-BI43rA23uabqAMn0hng_p9jFEf-NLiki_eR1y-zEivNhNrmKjQG1VqsLrHl3H5x77tj3RSJVBYBODC5fzO_3JJy6u4L0CDPg2-IOLeh4VKzA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_efu_jctTuIPLfNPiZ2pamdkR7C2xUQYgpwQP6XQK56sYWRH0b556kurizlFnCxYAHreVPIpZNWrBy1qw-3Jf0aiS2Ybw7RmQWv4CCW3low"
     }
    ]
   },
@@ -10629,7 +10745,7 @@
    "cp": "95320",
    "id": "493c0bb24b",
    "premier_vu": "2026-11-25T12:41:21+00:00",
-   "vu": "2026-12-12",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "Bien'ici",
@@ -10658,6 +10774,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-566498480"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-566859017"
     }
    ]
   },
@@ -12008,6 +12128,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606451"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607036"
     }
    ]
   },
@@ -12078,6 +12202,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606452"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607035"
     }
    ]
   },
@@ -12148,6 +12276,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606463"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607024"
     }
    ]
   },
@@ -12400,6 +12532,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606440"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607047"
     }
    ]
   },
@@ -12474,6 +12610,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606453"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607034"
     }
    ]
   },
@@ -12548,6 +12688,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606457"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607030"
     }
    ]
   },
@@ -12668,6 +12812,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606466"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607021"
     }
    ]
   },
@@ -13164,6 +13312,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF9eN77rLU9NGdnCrX9vS8QfTKqfax1CszaGXxiyfNNJvCNi1HLcJzYpwBIxogTQaZmRAri7YIVzRlfvDgJT8CoNRYRb2ueMYuJeqy3oUuZcGj8"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607049"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_B_-52p6s1fCvPjLcwmecCo7Ofn2r_WQsWVbVUE_NQ0IHPelFYmjwRYoJr0OSa327xPYa9hpJLBRVUVcCTGUXnuMdtBzC6c3wpveLlDUCwdeZ"
     }
    ]
   },
@@ -13276,6 +13432,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606456"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607031"
     }
    ]
   },
@@ -13350,6 +13510,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606459"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607028"
     }
    ]
   },
@@ -13424,6 +13588,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606461"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607026"
     }
    ]
   },
@@ -13498,6 +13666,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606465"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607022"
     }
    ]
   },
@@ -13572,6 +13744,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606468"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607019"
     }
    ]
   },
@@ -13646,6 +13822,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606467"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607020"
     }
    ]
   },
@@ -13716,6 +13896,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606446"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607041"
     }
    ]
   },
@@ -14382,6 +14566,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606460"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607027"
     }
    ]
   },
@@ -14460,6 +14648,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606464"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607023"
     }
    ]
   },
@@ -14618,6 +14810,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977606471"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977607016"
     }
    ]
   },
@@ -14935,7 +15131,7 @@
    "cp": "95130",
    "id": "e18820ff16",
    "premier_vu": "2026-11-18T11:54:51+00:00",
-   "vu": "2026-12-12",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "Bien'ici",
@@ -14944,6 +15140,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFSsYqqKLfzm1pLGC54JSlYUUDvwUYlPyMzNKBJof0bXCX-bn2e1pmovepkhdPOXM7ocK7WJg_NXVTRryOAfTT9Nn5wNf9c5slEWecQrUHj5CGT"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_WiA3BNeHJFpjOSNy_5JbDhn47eonSurHJDX4X3cMyXkOSj5lPFLutSASTV60YnxokyudMVqqc7a0OFTgTQnoiWkVXSdMlVrbM2m_GblfHglT"
     }
    ]
   },
@@ -15129,11 +15329,15 @@
    "cp": "95310",
    "id": "4eafa3f1a3",
    "premier_vu": "2026-11-18T08:38:20+00:00",
-   "vu": "2026-12-12",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFLs-babwBvOVeYEWBF_gMmlWr5TCzY4YoDGQBfCfkPvSe9BFoXiXgj9CDZyQe7uiCM1JxQdF6B7HXIupVUfV8T6dnEYNsriDXsyBzIJpcG6nJihg"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_B7ePZN9mypanaYzs6zVipm14CtOoyo8tsV8r_yTMsX_Ga4kzQDEk4_ispqWXdo25cwIgmN4fAIvwJ6dn66UVRWjTjo1E7fLlr_IpNHlcLOCt"
     }
    ]
   },
@@ -15469,7 +15673,7 @@
    "cp": "95320",
    "id": "7ac7616924",
    "premier_vu": "2026-11-17T18:38:52+00:00",
-   "vu": "2026-12-12",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "Bien'ici",
@@ -15522,6 +15726,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-566497670"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-566859446"
     }
    ]
   },
@@ -16573,7 +16781,13 @@
    "cp": "95220",
    "id": "bf49ecf49e",
    "premier_vu": "2026-11-16T11:41:20+00:00",
-   "vu": "2026-12-12"
+   "vu": "2026-12-13",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_dElWipG6Bcew3FyDOvfWMbIhfmMSCLWgZzozgtkscrtC0NCBpDBU0b71lr0QR_5KykBIMHmEXpMoWT71jdY-w4fhohQGsOb_A5Hn1tuDugAO"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/la-residence-1-2404_44",
@@ -17042,6 +17256,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF-jK7LN_zxGtGqcD-wDonQL1mnmi2ITXT95-4WNCK6OR494igXpLn-ahFTUhhId4M0i1d01Txelitm_e_b-M1UISpw_h7Qc-KOc7oammV7wz6C"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_g1pco8ib0aE1CNqwswZQvXU6CpUtLj2PTXmFo1kn41drdEMsHjodYlLCwCmMVtkHtqKsQjqZQPSHOlRkLr2eBSSjSFgoOTTagdNUFbC5AYe1"
     }
    ]
   },
@@ -17370,6 +17588,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF98EfRcgFNX6sNoVV1pkOIcz9EVEgOykwXDyNYVdpAinDkWOsHu1pCmS8AoPjANtaGrpNlfmpe2-Yw-mNvvPEkU8oFCSldz8Jv-yrQ6VFhBI9e"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_WiA2-G-Snn0jZ5cKKoCAmC3CPQjZVb2F9Mw2snKbU5CkDm18AmhXJwNJ4TeH1VcEwfIIyasUsrJp84B750tXXkMq0jAnJNNEfEC2TGszCiL1"
     }
    ]
   },
@@ -17484,6 +17706,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF-BBfdOS9-kPP8QLGFTBzcyUwvQIxpOQiVQKz9II9hWxleOaejYQ0YM8JQEls_WkGYy3EAnWJgY8J_jL-iGHgvmkFxepZ50XhX_OKs8bTOq5I"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_cMis_mzHRlRXjVooPzCrA-73G8JL9UYbci6672qBujg-BRgTLtSo95LOZwsTqpRDtlUAbz1aJV2c7WKZmIXH5OUiXMxX9_kO-fK6hAKPIFQq"
     }
    ]
   },
@@ -17818,6 +18044,22 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF-vvTU54b0UWi4PP4as_SYCL1royVb27n2_j8R-Ou9L389dqlA1wJqH9KpGTQNOH27yRUaJYpr1w7aJxnBQmWVS_RnqElfMGYZvI2WYw6NFhgX7w"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_Q9zj48Gpzhz3doeHiMftgvKIzoK4DzP1Yy7HkdlHVG8BHKpn_FgGXec5Dloa9sZWsTwe-lcuyitPHvxyeJO1G0Tc8-ISuFNA5ROHnUUR7rdV2Q"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_TbZnl0CSU0NV-ECfH0FZzqtOjJlXm4LMfRqA57ItW6sag-LKlEQr6KFnh9ECW3HD2UhCBxs4f7WAQfPhUqFu7cSQQYk_HIx1JZsza01bEQT8"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_kjyEDWxp8Dhgktoe5AE-WcPhu-CUzuLxp4mP9deMgQnlk7RtTwT6AmOCQxidEF3u_ADtU00R8fT6niZ48Sv0PYSOlJSSZPPwAvsdgeVXl_cAEA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_kjyEGdDP0knau91erY4KEdDTul3mtfZKMiTk7l-Y6336ok9FU1lOWdTzXwkiy4sbnMxN9TsfWTDHBE4KoCZGQ-AX36DBY2YE17zUu7Fjrf2P-g"
     }
    ]
   },
@@ -17860,6 +18102,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF-BI43poiXzF_8NxrfOFGb4YV2GNuWvh6BRe0GvRp-USilzhhm-uJ5oYsjfsfeELxK7ZFDNxtYTK7agAzWjK31VmC3GC-qf5o5GXBpyxRjQg71"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_cSoWao9ekDtNl6RGHXMJ_sj4Yyh6GmGfFJ-Qwq12DQRSIwlw_98wPl1jVinaFcjG1hOlxs-WOrUz7iMguP7RAYCWY3Dx3aNPKyX0zwEPh9F1"
     }
    ]
   },
@@ -18564,6 +18810,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF-PtL2wIWZxkeQhVcu1XVC0tG47VJCrcSC5XL6xM1QsF7kHXMHswNEuq45tXjo4EhAdhLEB3AROpapoP6AyTls_myeFqa1v3Gx4x47WX4QBssd"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_B7ePXmVnhrHOrzqEx0mP0ouHiqnTOHaaVUUDwSf_asZowuNPuAxLoAQ5DIR6eig1DkHXc4BhC_W3gpgFCzzfUUja7EiustABIokyZXsoL7sx"
     }
    ]
   },
@@ -28997,7 +29247,7 @@
    "cp": "95800",
    "id": "db5282fa24",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-12",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "SeLoger",
@@ -29006,6 +29256,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFx7Q3vSY9L5-5CJD30lUL0vMUEwPDX_j4Gmh-v_7fsC230DYFH2JRO2M-35YUG0B9-34ixv33ooCjAP94j9oqqQJwg_JJ9vGiBMSoObXQYQ3DZ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_DZjdm_09B5Ytz0HgN--fTFSi6CsLwm-7DMuPwxOm5w13YbDCr2gA-94Xwa_UeIx9HptbzzmaKTaZGfP2F79BmsweF3j8WFI1i7Eo1UwPxHab"
     }
    ]
   },
@@ -34833,11 +35087,15 @@
    "cp": "95300",
    "id": "7a6008b8eb",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-12",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFMej4E72pC5yxkphQDyQYOALLRtEEAySdcr0mTK1mQRvCyN5mpf6c2S-ip62jPEcgJjka_nZ-cZGoNM_Krg6yGg0RELjgVcoFD15iqqOntKmCXOw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_ccXj2FJQ2JEZ_8EwUpW5MJVquLUrWcUCFRpOwL2Iw-cZ42sAxgfcaLfpMy3_AqyGVAuTndElbPLEnZShiGREv_qr_L7WAjuNtISuQJYYpbUj"
     }
    ]
   },
@@ -39863,11 +40121,15 @@
    "cp": "95300",
    "id": "fa61b9a0ff",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-12",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFNIPZWmtd9CGUAamJY_mpce2OqL0gmeNXwCvH5iVZQzGiI2BBKRG5E0_NhQXUtBBC-J2eBvf3nOfXxY7W_5JLvxSdZHW6eHKfYiOyr0wODwws"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODksInQiOjYwMzAsInMiOjUxfQAzAAAAAAF_wHEIZsuqWtuXCks4GZD_xhJjPs_Rq1tpNJ6GM-SqOW35QksW8tLG4CTNHhDtFVH6gUGoPpy6hFGN6e3bHLFH1QTu03Ib67pne9abGnlhWdU"
     }
    ]
   },
@@ -47385,7 +47647,7 @@
    "cp": "95100",
    "id": "32c5248c1e",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-12",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "Bien'ici",
@@ -47398,6 +47660,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag133861-564109337"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag133861-566853686"
     }
    ]
   },
@@ -47411,7 +47677,7 @@
    "cp": "95170",
    "id": "51d000792c",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-12",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "Bien'ici",
@@ -47424,6 +47690,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag133861-564109400"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag133861-566853809"
     }
    ]
   },
@@ -60315,7 +60585,7 @@
    "cp": "95150",
    "id": "43acfbd59c",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-12",
+   "vu": "2026-12-13",
    "autres": [
     {
      "source": "Bien'ici",
@@ -60340,6 +60610,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/apimo-87666484"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/apimo-87715518"
     }
    ]
   },
