@@ -1,6 +1,252 @@
 {
- "maj": "2026-12-16T14:34:45+00:00",
+ "maj": "2026-12-16T19:45:36+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2181596",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 2 pièces",
+   "prix": 85000,
+   "surface": 26.0,
+   "commune": "Persan",
+   "cp": "95340",
+   "id": "d7ed925142",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2103019",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 189000,
+   "surface": 52.0,
+   "commune": "Franconville",
+   "cp": "95130",
+   "id": "4c7e29154e",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ifsp6a-4889167",
+   "source": "Bien'ici",
+   "titre": "Appartement Argenteuil 2 pièces 44 m2",
+   "prix": 123000,
+   "surface": 44.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "ef86ee525a",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/immo-facile-61737177",
+   "source": "Bien'ici",
+   "titre": "Appartement Montmorency 2 pièce(s)",
+   "prix": 140000,
+   "surface": 35.31,
+   "commune": "Montmorency",
+   "cp": "95160",
+   "id": "1c0d886c34",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-567596936",
+   "source": "Bien'ici",
+   "titre": "3 pièces neuf de 59 m² avec balcon à Montmorency, frais de notaire réduits",
+   "prix": 408000,
+   "surface": 59.0,
+   "commune": "Montmorency",
+   "cp": "95160",
+   "id": "b421aea08d",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-567597032"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bienici.com/annonce/netty-company54396zsr-appt-47539",
+   "source": "Bien'ici",
+   "titre": "Appartement à vendre Pontoise",
+   "prix": 125000,
+   "surface": 39.19,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "0ff6be3172",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ifsp6a-5518471",
+   "source": "Bien'ici",
+   "titre": "Appartement rénové au coeur de Pontoise / Emplacement recherché",
+   "prix": 108000,
+   "surface": 16.0,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "5e6488179b",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/netty-alibi-appt-2411",
+   "source": "Bien'ici",
+   "titre": "5 pièces lumineux",
+   "prix": 219000,
+   "surface": 90.0,
+   "commune": "Éragny",
+   "cp": "95610",
+   "id": "ecab512213",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-567583898",
+   "source": "Bien'ici",
+   "titre": "5 pièces neuf de 98 m² avec terrasse : 0 € de frais d'agence",
+   "prix": 515000,
+   "surface": 98.0,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "1d7bbfb1e7",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-567583967"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT1152-2675",
+   "source": "Bien'ici",
+   "titre": "Appartement à vendre de 2 pièces de 47.21 m²",
+   "prix": 185000,
+   "surface": 47.21,
+   "commune": "Eaubonne",
+   "cp": "95600",
+   "id": "3a145b6e7d",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-567578921",
+   "source": "Bien'ici",
+   "titre": "Devenez propriétaire : 5 pièces neuf de 113 m² avec terrasse à Ermont",
+   "prix": 542000,
+   "surface": 112.0,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "ae938e4a12",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-567579005"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bienici.com/annonce/immo-facile-61878015",
+   "source": "Bien'ici",
+   "titre": "Investissement Studio LMNP, Taverny, Loyer GARANTI,ZERO TRAVAUX",
+   "prix": 67000,
+   "surface": 28.02,
+   "commune": "Taverny",
+   "cp": "95150",
+   "id": "80d68bba58",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-567568136",
+   "source": "Bien'ici",
+   "titre": "4 pièces neuf de 71 m² : 0 € de frais d'agence",
+   "prix": 343900,
+   "surface": 71.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "e05318c700",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-567560036",
+   "source": "Bien'ici",
+   "titre": "Cormeilles-en-Parisis : 5 pièces neuf de 120 m²",
+   "prix": 610000,
+   "surface": 119.0,
+   "commune": "Cormeilles-en-Parisis",
+   "cp": "95240",
+   "id": "a110f99381",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGFRKx4tQSPQcLt2tObWbGTkO6nZ2qGL1FS3vsh_mCz5I4S5VBiaWrDg79xSmshI9gcihFzeTeeU0p_AgrrdMjrnlfwJqrMGMSZ1qMyME5HIYPN",
+   "source": "SeLoger",
+   "titre": "Appartement à vendre Montigny-lès-Cormeilles",
+   "prix": 149000,
+   "surface": 54.1,
+   "commune": "Montigny-lès-Cormeilles",
+   "cp": "95370",
+   "id": "f19b62f7ee",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGF2iEpc3Ebg8A3oA3A6XON9Wa_vZD56HEBgPUqBXoNc529I8-sIWfEsEGvci1AQFaeTmTHz46HYV7drXe33YeZKNDP8fTy8oWxLAXZ-XnRE82l",
+   "source": "SeLoger",
+   "titre": "Spacieux F3 avec 2 balcons et parking !",
+   "prix": 144900,
+   "surface": 73.23,
+   "commune": "Éragny",
+   "cp": "95610",
+   "id": "66060ecf2a",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGFrfFCTaKVzUYir__WpFEULFZm5VnWJ8W6yOO-CvvEkmpL5VQT1GCIRw6mup_aCKicrQuIFyrwmHjKe6pTVvvgEWGwIwXX6LlDN5vc-PxugGo",
+   "source": "SeLoger",
+   "titre": "CERGY SAINT-CHRISTOPHE - Appartement F2 avec terra...",
+   "prix": 185000,
+   "surface": 43.47,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "f6bee58def",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGGCSGfQok-dSe7rK46hRpntJzuO3SmeQ6jx8_KUvw3d-GVtDf53MWUEAjRbIeOw7K1dZd52lUczhdLTosILerjH76ADChM_GlFV5G-OPUohXyB",
+   "source": "SeLoger",
+   "titre": "Appartement T2 de 44m² à Baillet-en-France + 5m² d...",
+   "prix": 200547,
+   "surface": 44.0,
+   "commune": "Baillet-en-France",
+   "cp": "95560",
+   "id": "271b61155b",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGGCSGfSNENdqdn-hxdaDIycwosnPf_vzN3EKYI5oW6f4Ly6K34dXXTQtUsJAUXPk8XrjdC-EFdgAHdx44x3wj9HwYHL-v-YRfCc32uRtawe7ZD",
+   "source": "SeLoger",
+   "titre": "L2S IMMOBILIER F2 AVEC BALCON",
+   "prix": 179500,
+   "surface": 41.7,
+   "commune": "Maffliers",
+   "cp": "95560",
+   "id": "dea840c5c2",
+   "premier_vu": "2026-12-16T19:45:36+00:00",
+   "vu": "2026-12-16"
+  },
   {
    "url": "https://www.bienici.com/annonce/apimo-87726296",
    "source": "Bien'ici",
@@ -299,7 +545,13 @@
    "cp": "95130",
    "id": "b549ea756b",
    "premier_vu": "2026-12-15T22:06:44+00:00",
-   "vu": "2026-12-16"
+   "vu": "2026-12-16",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ifsp6a-5268729"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/hektor-IMMODEUX2020-708",
@@ -6512,6 +6764,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGBweMhi8nFTVkPkmeRqnpjvgCQ4P6yaQzRlorEG41-GpIke327Md57HlBEEHoJQtU9EUjuYl9plYKRpPx-GprAjlaJcoZn4Rx2Y_bAxYFBURai"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGF66mIXcAPJ0xU3qd_nTN9CQErAOtvLt-AiXsnboM1_f243IppSpAAGMYl21ymBzN1CycZeCw6Q3JoQc0TSBqVeU_PdXX7aozxr9J07uASMgWa3Q"
     }
    ]
   },
@@ -18460,6 +18716,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGFSIgcrYjG5Y70uAff3rj5dNwuGgjtHifWPBw6rTvJnz_X6RVogQKh50d1d1s8Z8n0QyIxvcX25AG7DuSErbR9xb3b1HuGi46eHAFUzUSa6QfO"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGFyDw1dSuY4JqUKTirS038sZtkQFQRPZsgCVC0E6p5p0NjwzW9cGc8xB9C1DcsbmnVIm1aRUCc1BOFhvFbk0rNDJ_AiD8tpUmZp2gsHXFcxX3SRw"
     }
    ]
   },
@@ -19460,6 +19720,18 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGFFlcP44bWtG2YSZX1MGO1GiyDNN-58iZCWnVkDEW4NssSK7bcchNQbN2NHc41HRI_VOAkKOTZc39kvuf8iKwjq9UJmz9FZceyQyV-cxH3jcp9"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGF66mIV1NxEtqfY3RpbRJvVyEe8iBuqzDZnF2pPMWW_KzOkM-F4B_vJpRBMvhujapeb_PrkTRDh0NHGjTc_kktblYMW8UaCwOfbcrIe9fAuGSD3w"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGGGbv3L3VcAt5G4WQ8yFOKHNmnzET4KWHaUMJiJ1pD_9E-zprPhpbEdO3cuRu1vaVhZTHkiKUh-3iNKOqFglaZrXjR-IW-O0mv4gpUddiuB_pwjQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGGGbv3Nf80jHNxQihOJWIzGGGS_Q4oUbh4SHauvucT1OXIxIH0Ez8PkrDqKvny_HhqQzKJkh0vp2qHLSVuhmdAw6UC05PEe6QCf4mcDawdquaJTw"
     }
    ]
   },
@@ -19530,6 +19802,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGEX40Sc3ZuZr9ymreainfERiANo8VSLEDXKwF3GhuI8_vOmw3OE9wP4k2adGyAVyqP_9w0oIkzREaG7w5SfhEN0AqbBN10BuWHje5eQvHjU8aZ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGFWpnv7nQ_0q05w1p1zC62sJKj5j0pI2GwiJHAtvSGaTTSilTgSWlwDAle6JMnibw1yRJADZaAmPFHgeXAVbxK89CkDOO82JTeHKYkQLVTrj5R"
     }
    ]
   },
@@ -20461,7 +20737,7 @@
    "cp": "95280",
    "id": "fd8ae140cc",
    "premier_vu": "2026-11-14T17:13:12+00:00",
-   "vu": "2026-12-11",
+   "vu": "2026-12-16",
    "autres": [
     {
      "source": "SeLoger",
@@ -20486,6 +20762,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF07RyryWPBvj6B-eQZAD-jWgsaSsy_NAvLBRfrtA4muny9VRbHJSS_5iOAos-ZUX3fDJbxr7-NLjqWSxOrtJYRbvoyNjrAUEBjBNpzakVIXd-y"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGFyDw1e3ioZ6Op289RrXTbNqcjhaYVp-5YG076hS-RBopOELZTJCC-WmoBaYoHh1I-EaOeyP4mGC6rW2l9DS-_il1vmJpYar5RGU4EefsvHrAtCw"
     }
    ]
   },
@@ -32297,11 +32577,15 @@
    "cp": "95370",
    "id": "e59e9195b5",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-09",
+   "vu": "2026-12-16",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFTZSiFoFlJS2w5cZHMaDxoUpbEI5CCs2xrtTY9aSWHH1wGgR8u-PKXbmbwKc0tMi1xazNVIHiTfA68_x1L0-4MdvRvq-znhXq5sSRYP2u1pPHO"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGFqyCBnYKP94HGwENxHDwSSTOWzUJiqcZ6UnbGcBcDw3QKx7KFoEWloQ1RT58c1ZupLT93sFZBDWC3_bJSn1yupXWyP-8txtKslwBbmydX8E9j"
     }
    ]
   },
@@ -57364,6 +57648,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag757613-559821848"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag757613-567576413"
     }
    ]
   },
@@ -61640,6 +61928,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag757613-559590707"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag757613-567578144"
     }
    ]
   },
