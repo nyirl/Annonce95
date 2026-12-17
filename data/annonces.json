@@ -1,6 +1,114 @@
 {
- "maj": "2026-12-17T10:03:31+00:00",
+ "maj": "2026-12-17T14:35:44+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-567778394",
+   "source": "Bien'ici",
+   "titre": "Devenez propriétaire : 5 pièces neuf de 93 m² à Méry-Sur-Oise",
+   "prix": 389000,
+   "surface": 93.0,
+   "commune": "Méry-sur-Oise",
+   "cp": "95540",
+   "id": "74457cfe8a",
+   "premier_vu": "2026-12-17T14:35:44+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-567779804",
+   "source": "Bien'ici",
+   "titre": "4 pièces neuf de 78 m² à Sannois, frais de notaire réduits",
+   "prix": 403000,
+   "surface": 78.0,
+   "commune": "Sannois",
+   "cp": "95110",
+   "id": "f5d1093ed8",
+   "premier_vu": "2026-12-17T14:35:44+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-567778379",
+   "source": "Bien'ici",
+   "titre": "Enghien-les-Bains : 5 pièces neuf de 106 m²",
+   "prix": 679000,
+   "surface": 105.0,
+   "commune": "Enghien-les-Bains",
+   "cp": "95880",
+   "id": "3706ae6ac6",
+   "premier_vu": "2026-12-17T14:35:44+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-567768725",
+   "source": "Bien'ici",
+   "titre": "4 pièces neuf de 84 m² avec terrasse à Saint-Leu-la-Forêt",
+   "prix": 364000,
+   "surface": 83.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "eb5a09ec82",
+   "premier_vu": "2026-12-17T14:35:44+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-567754187",
+   "source": "Bien'ici",
+   "titre": "Eaubonne : 4 pièces neuf de 82 m²",
+   "prix": 454000,
+   "surface": 82.0,
+   "commune": "Eaubonne",
+   "cp": "95600",
+   "id": "650c8c7a06",
+   "premier_vu": "2026-12-17T14:35:44+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/nestenn-1-99937565181",
+   "source": "Bien'ici",
+   "titre": "Appartement Ermont 4 pièces 89m²  rez-de-jardin / parking",
+   "prix": 420000,
+   "surface": 89.2,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "951a2aff63",
+   "premier_vu": "2026-12-17T14:35:44+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2172339",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 224900,
+   "surface": 64.0,
+   "commune": "Herblay",
+   "cp": "95220",
+   "id": "3bb3314fc7",
+   "premier_vu": "2026-12-17T14:35:44+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHMnFEOtmdE3OgXzJ38M1-yz0dCBREgHYYqwVCX6kP9-aWwBhh1oNYyQX5m9_ZTEdj3OxqBRVAvOTL-Pwdsn-6vNQPSZhV9juGMPqQvCuhuQ",
+   "source": "SeLoger",
+   "titre": "Appartement 2 pièces de 49 m2 Beauchamp",
+   "prix": 180000,
+   "surface": 49.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "d6cc6e594c",
+   "premier_vu": "2026-12-17T14:35:44+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHc-skLpIasEjuaU33UrOmS9ntNF0mI45QP4qRsm7otXpi2aarupZH3d7magLbX2zEDjHDlQUAvkhs8-UfBmu0Ph0xEqANlteuZ5TCUeTXC9uCwg",
+   "source": "SeLoger",
+   "titre": "Appartement 2 pièces avec terrasse à Baillet-en-Fr...",
+   "prix": 197000,
+   "surface": 41.0,
+   "commune": "Baillet-en-France",
+   "cp": "95560",
+   "id": "53014ecc6a",
+   "premier_vu": "2026-12-17T14:35:44+00:00",
+   "vu": "2026-12-17"
+  },
   {
    "url": "https://www.bienici.com/annonce/hektor-immoducentreplailly-14063",
    "source": "Bien'ici",
@@ -659,7 +767,17 @@
    "cp": "95560",
    "id": "ba1d7903a4",
    "premier_vu": "2026-12-16T09:51:51+00:00",
-   "vu": "2026-12-17"
+   "vu": "2026-12-17",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHEyqkLU-0GW0ZgRu_3faw7Q1geB_6o4fWkOr8mE18FZ6Qrkrq2lLGBK4AiW4hE96wVoKwEjD_u48dHR5xK3smvFHmO-PmT9sBHiM0I42zg4td"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHEyqkM58ubmMsMP39OraB28dyNrCw3NB3wvIxWug6h0sapoYAW4lBA40kEg-Y4SPa7OhNolLx1LwMdohfb3r6C-Am8TpEsgrn-PfXYyAmKCfb"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/era-2-61153157",
@@ -4664,6 +4782,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGCw8SG3rdNFVWM1QS4paQx7Ulpp-9O6D497T0SFH5rWQlgqTBYH33dSe3jC0lVeg8aK3AAFReEQyRY7E5Fxpaai4DYmewr5e4YgJwX1BWxHs5-"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHN9r14VU02jJ0TMh4Z8OnIj7i2OuCp3uyUKJtwFWY6YS4uYSWD714EFj-8SNl4keNWkFcPEfTXiNxmHji2W1qpBR2L7EzfSkMnlnXfZAUQlVm"
     }
    ]
   },
@@ -4833,7 +4955,7 @@
    "titre": "Seulement sur PAP Vente appartement · Puiseux-en-France (95380) 177.000 € 2 pièc",
    "id": "37c5f0b928",
    "premier_vu": "2026-12-07T13:48:10+00:00",
-   "vu": "2026-12-10"
+   "vu": "2026-12-17"
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFzPQo3yp43fZoxJ48RmVH1eYRz5U8Y2JB9OEb5IHLnt84juJb-rnS8cY3dxf6n_fYJf6Zhu30nnU5hbS19cfWP21Al23SQtE2coMFTo1b0qA",
@@ -8645,7 +8767,13 @@
    "cp": "95130",
    "id": "64421f2ee4",
    "premier_vu": "2026-12-02T06:30:06+00:00",
-   "vu": "2026-12-04"
+   "vu": "2026-12-17",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHMl-BCubOCIqOI843Z2f491fIqlrXDElFCnHzEu4-kv6p1GsnJ5FmyEIy5apBuuos--7btj01AM1Jh6gByXoD5-Ap--BURVxn5i_yq6yN6qHk"
+    }
+   ]
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFothjXl7orsBCsxnaZHRa3P8KCuhUYGf3zuR7MpCnCq1EXTtePNQnKlt2GyyqXBTH0P9Lk7HhJpJsevQ6kq6SVNcq3FI8Cgi49Vws0AOmiVE5uzg",
@@ -10120,6 +10248,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGCmaXW5NhTPIjxWzqEi8WkCX9NUNsrp1BoJ-3kIQY0weu4ZZe9fiJzCtbqI3_zR3S8sJvcd5-YCsFi69UKC4nBYw7ibgWoyysYQSG8J04ukQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHY2O3RG1aHEtbAPp3R_8EgGo6smj4gm1DVo9jZYB6rZ5-2PIjMCR27MrWTg_5B_2yHAqQONCk50q0FlApLM0TiO1beKtjsBHDOTn2j1Y8oA"
     }
    ]
   },
@@ -11706,6 +11838,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGEvMrOa6zYDVedkQFCb7KVZYNu2ICw2Di62DkJMdRP11i-zJkAj54FB65wHK4yPagWcZyJeO9MdxtqqmMecUFY4UI2VBEOdLvF_w1Z4caRUnZv"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHVTn8mZbEYfOWonozfEMKkLR3ajEqoFHJrPa-RjkInRJ01BYsGGB26kHiJZH3JfBoqjfUXlf5hB-nAJcEVIh1ORdqgX-_6nKvEOAnSm3zNwr7"
     }
    ]
   },
@@ -17350,6 +17486,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGC6CXaXl85-zKddTE3gnwu0L8SJ-PA3OaQHIwU4BPLSnaTm_fIOs_vjrK-wrJKNqgkxTmrZyu51sVtlzz-6XXqiOkVby-D3uIJXIlVXGaSYni0dw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHEIU3_luNM0PRGSEhv33ZNs4Ffs3XMHaT7P3WfFLzdJo33sMJksvQR6FfosvFuqUVgI_Vj2QsIPcYuMnc199eZ5ARKYsmnPb2Y1wO1xh330oJ"
     }
    ]
   },
@@ -18604,6 +18744,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGFyDw1dSuY4JqUKTirS038sZtkQFQRPZsgCVC0E6p5p0NjwzW9cGc8xB9C1DcsbmnVIm1aRUCc1BOFhvFbk0rNDJ_AiD8tpUmZp2gsHXFcxX3SRw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHc-skGORIjOJgLk4QGGtArUecVD7w5YniSA2WOgcIVXpAXY2hWcqkIovXIPKtg-JucYanwk5nPQPY7PoJpbVi4hKPZjN3XrsC4LSZfoPc9rQxhA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHjQYx-iq_joS2KQdoRK1WwhV3BsCr6TS73Y-O3uaUri4bpYj29Nqsf3j8_kSREdi_5FQlZdjpvJ2fa1pcWnx_Mz6XGqHcTL9hPPfJkr3F0chZ"
     }
    ]
   },
@@ -19090,6 +19238,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGE6PEo2cInG-kS0uHwVQCTd-Xt-rmy3VeBN5uibAmoxc5QxkQzk6835i9uSV-QiL7DubJCsB83KEdhkZq2Kkd_AV1t89al5QyV7WZxdOzxSjbzUg"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHbVSilS1dGAfNg2juwZkUIhtLCbxBi16jNkNHU_l2hmzhaUq5j6Qycim99xoYd7mLKviE93RnSGP8XZgrz1s9hEIe29hzWnn_MLKg9iilWq18"
     }
    ]
   },
@@ -19628,6 +19780,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGG8tkgBR2GqMrOj43c6KqrJ6xpxRWKF37mQr4t6FJQ-bl48Wf8f1VWkylwwNw1w-uCCDxF1iVs3pkjuVxwVjZ_IfL7P_fUKe43797IYi9_8xt8"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHTPF8S9ITqb69Ann5ltSqoI6mSQawcfSq-6mg-NZ2-_zeqBCqCXCslf8TbCgxi1SotzPXfrxy8RiRttwX5KZRj5MLWUVT0z29WsIJH8jDf537"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHbzFGEFpeSqDEuMG9-T4aiOEs6fo7d5VRot6yHKQZsqo_JhWUDQZLaX3a717fYHOit61EBlU2TXZwVoWBtTLOukBtxPcRe19mgXldPRxtYelO"
     }
    ]
   },
@@ -19706,6 +19866,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGF2y6SOozDjiygvwe04-0wvoKX2f-7SQJWDq1bRxKyJxz2OmRk8DS-TQgQb9VQzzVeVS1LtSiUrDIVtaRzz0ucbdlW_dm1iRrbz47AkVCwL3E5"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHd6LaRuwa9XuvBsSt2oE252d1zyL44HhxIWbHlNQ0JqRzVj2csvKNzW0Q0FxN0bWEveqe7rqBg7AwJvknp4WudB34hVhbyr-zufN5FnVWQOc3"
     }
    ]
   },
@@ -20716,6 +20880,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF-ei8ugl8xceACJzyjBxqOESUWxB5CdeTePjvgwqyJXlek-y7dfUatKKT81GqxeLuJ9NxKWTJsdEftVIIzu79BaLFbfz0amqmM9TQtY-RBioRo"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHdds9kQxhx-OmieqbekSzYSlIq3bqA_5dVozVjZV90aINhFdEO5XJn1ur6v504NcqxGbvpEDa9MVStxQf37uS9CcmEpDVT38C9E_cSnf57DM"
     }
    ]
   },
@@ -50745,7 +50913,13 @@
    "cp": "95240",
    "id": "3fb61ba4ff",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-17"
+   "vu": "2026-12-17",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/la-residence-1-2441_87"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/era-2-61190849",
