@@ -1,6 +1,54 @@
 {
- "maj": "2026-12-17T19:17:13+00:00",
+ "maj": "2026-12-17T22:53:15+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2182416",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 162900,
+   "surface": 67.61,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "3eca267d6e",
+   "premier_vu": "2026-12-17T22:53:15+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/safti-1-1753945",
+   "source": "Bien'ici",
+   "titre": "À Montmagny, découvrez ce bel appartement de 76 m² aux 3 chambres, idéal pour accueillir votre famille et profiter d'un ",
+   "prix": 190000,
+   "surface": 76.0,
+   "commune": "Montmagny",
+   "cp": "95360",
+   "id": "77213bb9c2",
+   "premier_vu": "2026-12-17T22:53:15+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2180994",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 4 pièces",
+   "prix": 180000,
+   "surface": 86.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "1aa875eaee",
+   "premier_vu": "2026-12-17T22:53:15+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/adapt-immo-3011445821",
+   "source": "Bien'ici",
+   "titre": "Appartement",
+   "prix": 218300,
+   "surface": 71.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "bca027482f",
+   "premier_vu": "2026-12-17T22:53:15+00:00",
+   "vu": "2026-12-17"
+  },
   {
    "url": "https://www.bienici.com/annonce/netty-company56766aku-appt-1930",
    "source": "Bien'ici",
@@ -305,7 +353,13 @@
    "cp": "95560",
    "id": "25e08c5eaf",
    "premier_vu": "2026-12-17T10:03:31+00:00",
-   "vu": "2026-12-17"
+   "vu": "2026-12-17",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIQAugpJgbWjjZs0KnndU8FyLqvkBQjbuooYvTfIMD1qdzyoqPJ3pUDzZsPtKY9-9J7Qu9GbkgXRP3Qh9fc_9F9Tt7ZVFs9XBhKRkGtLUrZ_-X7w"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ifsp6a-5518489",
@@ -8857,7 +8911,13 @@
    "cp": "95310",
    "id": "f7623bbf6e",
    "premier_vu": "2026-12-02T06:30:06+00:00",
-   "vu": "2026-12-04"
+   "vu": "2026-12-17",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIK5DHRIjwsxsA4uQr0ik8hCI25c4t8Ii7z_7Z7xKHYGH8Jd68OqOOGIiEsz8bDqf9LLUx3oV15HsT6svb5buaRwZhUFHDelhkDse_2Iw7Lf_i"
+    }
+   ]
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFoNMxFqsrqaFiO26JIIH5ux4sDoZUm83xKCEjG_XyiDfyIo53tEMEEWWd1QI49n7Bh3LzpHRb3sBAu0pPRxOVS3g-T41jL5Nyw67IZdV5vUQcf",
@@ -19972,6 +20032,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIBMnmXoUaHWjjasTvfXS4JfOChizrnx0YB9l6XIYACl4YFjmVb7vVyJhjrGk7ejk04kYdhpPvnBrkG3tdniRXVMShr7mt4oqniNiTqwtNFUUB"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGINn4YGxiE_LHsMcusTV-M2ROQTDqENrvlN6TCBnSGg8-bol2UyEYiacApo6IwdhT06iU4bIN02c8tpRGqYiTCL5FyFrqVfMmw0wIzXr1ElEWzjg"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIQAugqiOY-WTvsWCdVolgj20BhuXyfi6Ks862kq-pltCLQMZE8477JkJdo70xymNW6WV5ETBihs0YN4-5gvmtaCuQihtIaBmPu2TpCHXZmsHX6g"
     }
    ]
   },
@@ -20786,6 +20854,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGDSIApZeRTgFCybfYTPe5r0idYLHRnValeMJRxYqlGBJ1DeMQvn0Kl78nNKXoXjPkt0ZhMwiYFbJAsqY4ApuEoBNqD4LyOae_39xNinxYwEgOW"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIPbAnlg2kIpzUpydre27xwgLJDoZsEaT6Im2eTNByhUvgyMYnx4oLsW6He6kEMFRauEWBOzGZzZwnirtNvEsaeU5njYz4gblLGWtvx71Jd0-o"
     }
    ]
   },
@@ -44752,6 +44824,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFUvRrZ5bCOUZ497FhTII35s4Egc2Q-jS5XtjYLToHMG77PsRAkiPQa52szJ2Ut_B7RPOH64t15OsaQHP1y3XBLmezcNuQDDou5pJLjzuRiEFxj"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGINn4YIadjzdz6iw7jsUgKKAI6xkyJehgVAwQ_G7dZtyu_IUMPfFZ9MUcCkQVAgH3tFaeZH0DY0bMvqGFQo3lG5EgTV56O7NUZOsPPOvHXBzuXbw"
     }
    ]
   },
