@@ -1,6 +1,168 @@
 {
- "maj": "2026-12-17T14:35:44+00:00",
+ "maj": "2026-12-17T19:17:13+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/netty-company56766aku-appt-1930",
+   "source": "Bien'ici",
+   "titre": "Appartement à vendre Ennery",
+   "prix": 210000,
+   "surface": 73.19,
+   "commune": "Ennery",
+   "cp": "95300",
+   "id": "b9a6f46628",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/nestenn-1-99939849798",
+   "source": "Bien'ici",
+   "titre": "Appartement Ermont 3 pièce(s) 66.09 m² - 2 chambres -  placards - Centre ville - Box - Gare Cernay",
+   "prix": 267000,
+   "surface": 66.09,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "9a350b427e",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923789-567826310",
+   "source": "Bien'ici",
+   "titre": "4 pièces résidence de 2025 avec balcon et parking, Louvres",
+   "prix": 299900,
+   "surface": 79.0,
+   "commune": "Louvres",
+   "cp": "95380",
+   "id": "796332ca11",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923789-567826091",
+   "source": "Bien'ici",
+   "titre": "4 pièces résidence de 2026 avec terrasse et parking, Saint-Leu-la-Forêt",
+   "prix": 415000,
+   "surface": 89.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "79ae8839c7",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923789-567826406",
+   "source": "Bien'ici",
+   "titre": "4 pièces résidence de 2025 avec jardin et parking, Cormeilles-en-Parisis",
+   "prix": 599000,
+   "surface": 128.0,
+   "commune": "Cormeilles-en-Parisis",
+   "cp": "95240",
+   "id": "edffb852b8",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923789-567820424",
+   "source": "Bien'ici",
+   "titre": "5 pièces résidence de 2025 avec terrasse et parking, Cormeilles-en-Parisis",
+   "prix": 611999,
+   "surface": 125.0,
+   "commune": "Cormeilles-en-Parisis",
+   "cp": "95240",
+   "id": "7a263ea1b2",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923789-567823400",
+   "source": "Bien'ici",
+   "titre": "5 pièces résidence de 2025 avec terrasse et parking, Cormeilles-en-Parisis",
+   "prix": 668000,
+   "surface": 135.0,
+   "commune": "Cormeilles-en-Parisis",
+   "cp": "95240",
+   "id": "485397f4aa",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ifsp6a-5415776",
+   "source": "Bien'ici",
+   "titre": "Appartement Eaubonne 3 pièces 53 m2",
+   "prix": 169000,
+   "surface": 53.0,
+   "commune": "Eaubonne",
+   "cp": "95600",
+   "id": "bb527c3df7",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/apimo-87730896",
+   "source": "Bien'ici",
+   "titre": "T4 TRAVERSANT TERRASSE ET 2 PARKINGS",
+   "prix": 454000,
+   "surface": 89.0,
+   "commune": "Eaubonne",
+   "cp": "95600",
+   "id": "1672867f1c",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/laforet-immo-facile-53042586",
+   "source": "Bien'ici",
+   "titre": "Trois pièces traversant avec vue panoramique en centre ville",
+   "prix": 275000,
+   "surface": 73.49,
+   "commune": "Montmorency",
+   "cp": "95160",
+   "id": "407e46e06f",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/laforet-immo-facile-53070540",
+   "source": "Bien'ici",
+   "titre": "Appartement Pontoise 5 pièce(s)",
+   "prix": 367500,
+   "surface": 100.0,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "e630e221cc",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2181817",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 4 pièces",
+   "prix": 169000,
+   "surface": 69.0,
+   "commune": "Taverny",
+   "cp": "95150",
+   "id": "a4e4521652",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHxAXbctVv41gZA0fowATcVsXtrldXdnigCuLA1FnIC5bwC7GIDOhmkHo6JyEGJEnXpKs3DkiWblDIXP3msSfO8j1DS9hev1oP9yBnfLIgPArj"
+    }
+   ]
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIJSgTFt6gzZVLBaHQr4lTIvqtcvJ2BPfWLp8TIY4oHU9a52etbLXdy2cAoUhuMyIspFFlnl3FGcPHuMzBGk8X6jXgdj2bfUAo6QC3fHLdYIY",
+   "source": "SeLoger",
+   "titre": "Appartement 78M2 , 1er étage, 3 chambres , parking...",
+   "prix": 183600,
+   "surface": 78.02,
+   "commune": "Franconville",
+   "cp": "95130",
+   "id": "a8af0fc256",
+   "premier_vu": "2026-12-17T19:17:13+00:00",
+   "vu": "2026-12-17"
+  },
   {
    "url": "https://www.bienici.com/annonce/ag923485-567778394",
    "source": "Bien'ici",
@@ -9743,7 +9905,13 @@
    "cp": "95320",
    "id": "d08ab71a7e",
    "premier_vu": "2026-11-29T23:24:02+00:00",
-   "vu": "2026-12-17"
+   "vu": "2026-12-17",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923789-567826061"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/gedeon-34287904",
@@ -9881,11 +10049,15 @@
    "cp": "95300",
    "id": "a16953bbda",
    "premier_vu": "2026-11-29T13:22:12+00:00",
-   "vu": "2026-12-07",
+   "vu": "2026-12-17",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFvSlX-ZzwBsSErPDG3v698iCYjebhzH5dM2s1BFArQWlAylZIUjsvVDHITHtwFewNYk3OTm2HGtw5W8v_0fWaTezvGlkJ9lifInXxbgWaN5M0I"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIBMnmV_izSlOAYU9kQP8JnSLXHTgfpgjnL8UCcgVyD-iLJD7rvXwJOpohrQYeLPKNigVE4418LLxJMR4tApTOuMd-bShp32zGZehckY5l8Al1"
     }
    ]
   },
@@ -18752,6 +18924,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHjQYx-iq_joS2KQdoRK1WwhV3BsCr6TS73Y-O3uaUri4bpYj29Nqsf3j8_kSREdi_5FQlZdjpvJ2fa1pcWnx_Mz6XGqHcTL9hPPfJkr3F0chZ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHpP5YP9juVnWYdxVDws_VFSelGdjzQ__m541M5d2idMFMbfsafP1o0FqzUlYlRBtfRrGlOH4t_-K_CPlHGKV7TvxymYEx1kQPFkHSvGvOkJTf"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIF5zZcak6CKpb1XVPlTfYXLTWwzJqsYkokbRkJbpZYJ3W9EAo0ktCLm6SGzxV1ODfAidOq1Wc8W-LWx5jpdBEfHz5jlcJh4Mb6555658tdw47"
     }
    ]
   },
@@ -19788,6 +19968,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHbzFGEFpeSqDEuMG9-T4aiOEs6fo7d5VRot6yHKQZsqo_JhWUDQZLaX3a717fYHOit61EBlU2TXZwVoWBtTLOukBtxPcRe19mgXldPRxtYelO"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIBMnmXoUaHWjjasTvfXS4JfOChizrnx0YB9l6XIYACl4YFjmVb7vVyJhjrGk7ejk04kYdhpPvnBrkG3tdniRXVMShr7mt4oqniNiTqwtNFUUB"
     }
    ]
   },
@@ -42500,6 +42684,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFkHI2RCjwI0IVB3uwMGGesPzmvgv-PwR23LeSIPW1QeN8sazRH8GtdmxsHt7hhRzB-O84-u2tVoHqhWIvmKSCLgI3PBULRPMaF3eoSfQj8kYDm"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHpP5YRaS3H-GwhjL3IRvQYMTH_pFBc7mapadgYyCdnoAATjQjSjZShNrLReEzDAuU1EqufGl35EggxSA389Al8_7OMFrJTO5wcfYKRxtnOjxK"
     }
    ]
   },
