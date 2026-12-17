@@ -1,6 +1,54 @@
 {
- "maj": "2026-12-17T01:16:08+00:00",
+ "maj": "2026-12-17T07:22:37+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ifsp6a-5518489",
+   "source": "Bien'ici",
+   "titre": "Appartement deux pièces avec jardin - 10mn' GARE",
+   "prix": 190000,
+   "surface": 40.17,
+   "commune": "Sannois",
+   "cp": "95110",
+   "id": "71d078da35",
+   "premier_vu": "2026-12-17T07:22:37+00:00",
+   "vu": "2026-12-17",
+   "autres": [
+    {
+     "source": "Leboncoin",
+     "url": "https://www.leboncoin.fr/vi/3330842152.htm"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2181782",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 4 pièces",
+   "prix": 158000,
+   "surface": 66.01,
+   "commune": "Garges-lès-Gonesse",
+   "cp": "95140",
+   "id": "40eefbf100",
+   "premier_vu": "2026-12-17T07:22:37+00:00",
+   "vu": "2026-12-17"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/century-21-202_811_677854",
+   "source": "Bien'ici",
+   "titre": "Appartement 2 pièces",
+   "prix": 199000,
+   "surface": 42.24,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "fc28fcbb07",
+   "premier_vu": "2026-12-17T07:22:37+00:00",
+   "vu": "2026-12-17",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGGiLWhINmklJI0MdTwbWUGxwHBofCHv3tehP6Gsaa-IdZWSYepQ-c_FXAbdthJTmE9s_3p1MinsKOd8bOgN_HHIQjoqiALsMf0GLe8ysYIHlRK"
+    }
+   ]
+  },
   {
    "url": "https://www.bienici.com/annonce/netty-company53474tds-appt-9834",
    "source": "Bien'ici",
@@ -9818,6 +9866,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGB_qPZTg6Kr7kpBWJh-dR04cPES9GFIccAt2RUGfapLyYp2T6gchrkuZ_E29V040bL2684ExVfBMk9F_SRXyrt9U4SW5BK7hQxofG2CaIz4TxH"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGGh-DE0WRPcSgGXDqhV8j6PJ5-rFTjU2IWGvZnls1cV1MLAi1wDI3i1dfcDge20oUH6RQb-dV5-MrqpaFXCIEs2M3lSGDZDUiwYP0BpXiK3KYE"
     }
    ]
   },
@@ -10689,7 +10741,7 @@
    "cp": "95310",
    "id": "5c923ed11a",
    "premier_vu": "2026-11-27T10:47:11+00:00",
-   "vu": "2026-12-10",
+   "vu": "2026-12-17",
    "autres": [
     {
      "source": "Leboncoin",
@@ -10698,6 +10750,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFzOhRmXIYCw1N8-c2gDR4yp2rpqVksj38hCeUpkeDw4WwYT7YgVuFXkgKv3btu-7rL0C_H3WQ-tgGhrOmr0IZp9vuNFWQaM93zPqdh952tv5s"
+    },
+    {
+     "source": "Leboncoin",
+     "url": "https://www.leboncoin.fr/vi/3330905034.htm"
     }
    ]
   },
