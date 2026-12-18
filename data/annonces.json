@@ -1,6 +1,54 @@
 {
- "maj": "2026-12-18T19:15:55+00:00",
+ "maj": "2026-12-18T22:51:25+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/safti-1-1738229",
+   "source": "Bien'ici",
+   "titre": "Résidence sécurisée de 2023. Proche gare. Jardin.",
+   "prix": 279000,
+   "surface": 59.0,
+   "commune": "Montmagny",
+   "cp": "95360",
+   "id": "37a196eda9",
+   "premier_vu": "2026-12-18T22:51:25+00:00",
+   "vu": "2026-12-18"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2182674",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 146000,
+   "surface": 54.4,
+   "commune": "Eaubonne",
+   "cp": "95600",
+   "id": "c0018e4d18",
+   "premier_vu": "2026-12-18T22:51:25+00:00",
+   "vu": "2026-12-18"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2182198",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 149000,
+   "surface": 71.0,
+   "commune": "Villiers-le-Bel",
+   "cp": "95400",
+   "id": "4f89b13494",
+   "premier_vu": "2026-12-18T22:51:25+00:00",
+   "vu": "2026-12-18"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGKprR6dHugoMdCMth9nfZTzK_f9mwkhl_UZjSo3h5jlOf-pwMgTLSZ6chqUsE1562VftfIolAnWgSKooifF7O2Ap3WJGLbyZCk-J5yqezS6k9R",
+   "source": "SeLoger",
+   "titre": "Appartement 2 pièces — Baillet-en-France",
+   "prix": 203000,
+   "surface": 41.0,
+   "commune": "Baillet-en-France",
+   "cp": "95560",
+   "id": "317ae93d77",
+   "premier_vu": "2026-12-18T22:51:25+00:00",
+   "vu": "2026-12-18"
+  },
   {
    "url": "https://www.bienici.com/annonce/ag060811-568070117",
    "source": "Bien'ici",
@@ -2684,6 +2732,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ifsp6a-5510256"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/adapt-immo-3011446019"
     }
    ]
   },
@@ -11430,6 +11482,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGJvAwFY0wI5O9MhITVE2wXdagH9Zm7IbIMTNY-HvTExs4vEHGrAJNsb2DFR_vXt9ENRsG5jPGUKiVijDsaDHF1SteqJhQjt8IUPlU0ZlrTvROGdA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGK0im8FokWrViDG8dgrAlCTZuRRjdtSC-rI1P0_AkpXoaVRLCalqsjYrU09YImrCEH6NqA5MuSolBOH85WBEtufCMc8MMfRoNz7ApYjr28pGkVaQ"
     }
    ]
   },
@@ -19530,6 +19586,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGKESZDSRNn_iYrTqVrxu5ahaSuu2ICMAjshCQi7-jYpz0077kxOtSSNwHdPuF3aLjx7lkjrWJ3ch0acQ5zgDX9HoWk-YFaBJUe3AJzG8_KXhjS"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGK0im8EDkyDJT26wyTHxm93O0YV5tRc4wIWnqPoQoCzoEFilNtefNbCd6LLE8F9hijavffrNOeOf_zqeXXU_hFTDUlB34qe1WyZ7rXShHUWpx2yQ"
     }
    ]
   },
@@ -24588,6 +24648,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFycv81lM9RT5KIdoHl196QzXvOkPsr-1SAYSBWg6UAb62luQXmSl8_PFwkJxxK2Ham-vv3f0irJnAS5vZWrYk5eJNqGr-ofYpaOYmi4sZ_g18z"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGK2NQFnBrre_KUnPO3_eVh2tOl-UBsCABK_Z9PeRZlFkFiVwm07y516EM9kiTH1d3TF5BAuVKAreAOkBq9rmX7KWBhkEW5NMGch_dDD7JomIod"
     }
    ]
   },
@@ -36520,6 +36584,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFW6OjjljEsU6gpoMkOAG5-sjxWOJbmizmXl3rqiG7_qeNeXgwpUeDqHOIcI7T0LX84eAlKFZpYmK3OxqtX7LQxbZ2uFxdgjFIXhRF62TkN0oDWhQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGK1ASlztS8-oHbD63ZOwU-ZZuUusU9lKht-H1zMip0XPsqH10j-S88Aqq5JQusKOUf0SWdVE01zOKv7D7mgpC2nYUO5VVPh8ip0ZWMbwxeesSg"
     }
    ]
   },
@@ -43957,7 +44025,13 @@
    "cp": "95110",
    "id": "b539a4d87f",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-09"
+   "vu": "2026-12-18",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/iad-france-2178107"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/hektor-IMMODEUX2020-608",
