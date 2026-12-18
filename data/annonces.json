@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T01:55:12+00:00",
+ "maj": "2026-12-18T07:42:08+00:00",
  "annonces": [
   {
    "url": "https://www.bienici.com/annonce/century-21-202_3891_17840",
@@ -382,6 +382,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIQAugpJgbWjjZs0KnndU8FyLqvkBQjbuooYvTfIMD1qdzyoqPJ3pUDzZsPtKY9-9J7Qu9GbkgXRP3Qh9fc_9F9Tt7ZVFs9XBhKRkGtLUrZ_-X7w"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIaHlQ6M5qNEJJa5K5oz16MFKrJlMHUaoUL-chuuD4rpdtl2SHprHiHIolowqY6grYVe59xbukv7yB31bH0ZOpC5z9XrVFprDZoCbT8GkQeltY"
     }
    ]
   },
@@ -4641,7 +4645,7 @@
    "titre": "Seulement sur PAP Vente appartement · Deuil-la-Barre (95170) 159.000 € 2 pièces ",
    "id": "6c302c7f27",
    "premier_vu": "2026-12-08T10:59:15+00:00",
-   "vu": "2026-12-11"
+   "vu": "2026-12-18"
   },
   {
    "prix": 189900,
@@ -4653,7 +4657,7 @@
    "titre": "Seulement sur PAP Vente appartement · Ézanville (95460) 189.900 € 2 pièces · 52 ",
    "id": "dd4de997dd",
    "premier_vu": "2026-12-08T10:59:15+00:00",
-   "vu": "2026-12-11"
+   "vu": "2026-12-18"
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF0P9b73mjb40CRpeXZ4mPIpx4wlKikygibmPpNwjn3sh4qG6HYzIHqilzxbHva-yGZATotQAH1QnJ4mUkvdA8zujtAUulJr8muLRB7ZUxUyD0",
@@ -13535,11 +13539,15 @@
    "cp": "95310",
    "id": "8d748efa9a",
    "premier_vu": "2026-11-22T20:01:34+00:00",
-   "vu": "2026-12-17",
+   "vu": "2026-12-18",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNjksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFU7xMZqFBwqeqC7lK34-DCnDLcqBhlsLbOHElnO1t2jKeLj7bfmdX6NOCPVG6MsmYm4iCnf60UZZ17jw8q0SyAYQ5Hv_ODEtyvSYZkhCx8HNtD"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIXzm13ILiioPRhi8Cevi-JRyTBDQakxiR4yc6D8_JruFhmOhSFISxI4wf_pAQsCGLDgey5v3e2NAFHfs0Pa3OkDdJAm1zkcKGco14o5qNqaH8"
     }
    ]
   },
@@ -17649,7 +17657,7 @@
    "titre": "Sannois (95110) Vente appartement 2 pièces 42 m² 198.000 € Voir l'annonce",
    "id": "b53d6f3e76",
    "premier_vu": "2026-11-17T18:38:52+00:00",
-   "vu": "2026-12-17",
+   "vu": "2026-12-18",
    "autres": [
     {
      "source": "Bien'ici",
@@ -18848,6 +18856,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIF5zZcak6CKpb1XVPlTfYXLTWwzJqsYkokbRkJbpZYJ3W9EAo0ktCLm6SGzxV1ODfAidOq1Wc8W-LWx5jpdBEfHz5jlcJh4Mb6555658tdw47"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIQ2jTVvgi_3-XFzX8jv4tGC81b9pTgMqlzGB2T6V-iPzx5E8CMdkQqbQZTx3Dk6AhJIpBfEQh0SVbb77_5gGolXQvimZTZtV3H52xygocXFwj"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIQ2jTXNiBmXyGp7e6Yy3I7fPHvDghPy_7ceFGH8u-IGR7YndMEdRRgDxHPCXbRkklhK-MOceOymumaUn8hC12NP8qZydsVBjpENkNDZw4o8H6"
     }
    ]
   },
