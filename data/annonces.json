@@ -1,6 +1,132 @@
 {
- "maj": "2026-12-19T13:32:50+00:00",
+ "maj": "2026-12-19T17:51:45+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag340369-568305461",
+   "source": "Bien'ici",
+   "titre": "Appartement à vendre 3 pièces BEAUMONT SUR OISE (95)",
+   "prix": 140000,
+   "surface": 32.0,
+   "commune": "Beaumont-sur-Oise",
+   "cp": "95260",
+   "id": "102dee9a4c",
+   "premier_vu": "2026-12-19T17:51:45+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/immo-facile-61860308",
+   "source": "Bien'ici",
+   "titre": "Appartement Saint Ouen L Aumone 4 pièce(s) 75 m2",
+   "prix": 159500,
+   "surface": 75.34,
+   "commune": "Saint-Ouen-l'Aumône",
+   "cp": "95310",
+   "id": "0ce8b72298",
+   "premier_vu": "2026-12-19T17:51:45+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/era-2-61888094",
+   "source": "Bien'ici",
+   "titre": "Appartement Sannois 4 pièce(s) 73.5 m2",
+   "prix": 175000,
+   "surface": 73.5,
+   "commune": "Sannois",
+   "cp": "95110",
+   "id": "5507067899",
+   "premier_vu": "2026-12-19T17:51:45+00:00",
+   "vu": "2026-12-19",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/era-2-61890201"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bienici.com/annonce/hektor-dupontimmobilierPONTOISE-940",
+   "source": "Bien'ici",
+   "titre": "QUAIS d'OISE/CENTRE-VILLE BEL APPARTEMENT 4 PIECES avec VUE",
+   "prix": 260000,
+   "surface": 79.0,
+   "commune": "Saint-Ouen-l'Aumône",
+   "cp": "95310",
+   "id": "0719e209dc",
+   "premier_vu": "2026-12-19T17:51:45+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "prix": 169000,
+   "surface": 63.0,
+   "commune": null,
+   "cp": null,
+   "url": "https://www.pap.fr/annonces/-r466601278",
+   "source": "PAP",
+   "titre": "Moins cher sur PAP Vente appartement · Pontoise (95) 169.000 € 3 pièces · 63 m² ",
+   "id": "976165b784",
+   "premier_vu": "2026-12-19T17:51:45+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLwlrhS3qfc4L94B6M2T8wFU8EZRNy9ZV2mjaMHdmp_Vyz_w_RTk5djpAo2U5y661LflerpKxvD0VXpHoLvJq9JihreWBdw9kUeWLUXK3JDxs",
+   "source": "SeLoger",
+   "titre": "Appartement à vendre Osny",
+   "prix": 169900,
+   "surface": 51.0,
+   "commune": "Osny",
+   "cp": "95520",
+   "id": "deb17ed619",
+   "premier_vu": "2026-12-19T17:51:45+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "prix": 135000,
+   "surface": 60.0,
+   "commune": "Sarcelles",
+   "cp": "95200",
+   "url": "https://www.pap.fr/annonces/-r444900034",
+   "source": "PAP",
+   "titre": "Vente appartement · Sarcelles (95200) 135.000 € 3 pièces · 60 m² Voir l'annonce",
+   "id": "982021338a",
+   "premier_vu": "2026-12-19T17:51:45+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLz67HRvyUtQLs8kW8lJ3quT4N0A7xD7aQ8bivjSDtRTUALd7HdhgAaXMc4GSG9hyKllRBh4BAvMCoWXWhOBThAQZqPu-tmq1F7Qgaslaftphn",
+   "source": "SeLoger",
+   "titre": "PONTOISE - PARKING - CAVE",
+   "prix": 147000,
+   "surface": 52.77,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "3fa8e02a80",
+   "premier_vu": "2026-12-19T17:51:45+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGL31g5P_u5jKnYdozzWgqdK8Q52_nbWYNlygHbMSTW-51rvb24NjmfMa5HvMO5ZHSSLuV0go5y5z0PM10-hDLuqsrpu0H-iCGbN_ykQZ9CKMR6",
+   "source": "SeLoger",
+   "titre": "FRANCONVILLE - 1' GARE - 2 pièces 39 m²",
+   "prix": 179900,
+   "surface": 38.69,
+   "commune": "Franconville",
+   "cp": "95130",
+   "id": "567fbc5a17",
+   "premier_vu": "2026-12-19T17:51:45+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGL4gF9-TfiyCHhPU2J4ctz5pGlRacXPW2bWkHNIjQLWm8BeIKDGtNVugUDPMfOophZUI1p4luVWEt0UF4XKngCIuqS3OP8yywBN2MLvuGzRQ",
+   "source": "SeLoger",
+   "titre": "appartement",
+   "prix": 174900,
+   "surface": 59.1,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "77b1189cd3",
+   "premier_vu": "2026-12-19T17:51:45+00:00",
+   "vu": "2026-12-19"
+  },
   {
    "url": "https://www.bienici.com/annonce/ag923485-568235615",
    "source": "Bien'ici",
@@ -4777,7 +4903,7 @@
    "titre": "Moins cher sur PAP Vente appartement · Sarcelles (95200) 147.000 € 3 pièces · 66",
    "id": "4d9b7f9e57",
    "premier_vu": "2026-12-09T16:58:57+00:00",
-   "vu": "2026-12-12"
+   "vu": "2026-12-19"
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF24yN-90Hizi01O7erRMV7yaigHSwt0pmVMyLnzZ2JBvz2vMPt4YDnEBXEJLtsHsYbtksE3Ut7Aq0WwIH8A9-hZTHhOTt-LD0gPUDY78qdBKw",
@@ -13468,6 +13594,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFYqcEvxEzLg7geRAAugmwQhWLQUqSvedzKAdBg3quRNayOa26MYOd8CiLH97W8ugtU52ywTAJKMfTk0LXzPdlUGlCbNAywy6MxnL3zvRYuhaiy"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGL1MU1g4RyXE5_BZ2bE3XWrW_2pQ14xCErNsYfdX5vE3o4-UQCbB8o9r0oO4nZ4B6Wn2A8fIWD4XfBdM2kGK8Q7XCZ28TGIm89WXblj-Cr07fF"
     }
    ]
   },
@@ -32846,6 +32976,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFYKnfKAYdF3ORO3H3Bqnme9Wu8xvr18QKFeXA7xs2reNMFk6VAQKvhVcYIzNvM6w5RJEhU3jYDo6TdZ3GdOxeGm4a8Q40RdjwDxYf6x4MhQdtP"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLt918HCkZrFHbXjKP6An7lDOk5V3_SCIicWUqZKEMYUXB4l-piWYTDOZFds5jET86Ge1HrV-J57ekOHQJlVhYK99zn5wei8pPM_B63yN2gD2W"
     }
    ]
   },
@@ -48630,6 +48764,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFqtgIJiP_0jKCtkBafovbRYcgpRb0OIbjxfYML4NlaIeumPuzHy_jIMJUE3g7LN_dXME6vuUJl76gZh5NGBsqE69JICCdnIClYJJ191flbPBAuyw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLsLLq-WbpaYqd9357djJWGTsDDP_ueRqx3e-AZS84m4OAOmXIeh_-2B4N3DHw33kBpZvirXxfZcgsQDLhI2op7z2GWLIskyz7d0FvJHzMYMOn"
     }
    ]
   },
