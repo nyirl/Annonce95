@@ -1,6 +1,108 @@
 {
- "maj": "2026-12-19T09:24:36+00:00",
+ "maj": "2026-12-19T13:32:50+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-568235615",
+   "source": "Bien'ici",
+   "titre": "Devenez propriétaire : 4 pièces neuf de 91 m² à Puiseux-en-France",
+   "prix": 413600,
+   "surface": 91.0,
+   "commune": "Puiseux-en-France",
+   "cp": "95380",
+   "id": "179659e6b5",
+   "premier_vu": "2026-12-19T13:32:50+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-568221629",
+   "source": "Bien'ici",
+   "titre": "4 pièces neuf de 80 m² avec terrasse à Bezons",
+   "prix": 359000,
+   "surface": 79.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "463ab2dac4",
+   "premier_vu": "2026-12-19T13:32:50+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2182408",
+   "source": "Bien'ici",
+   "titre": "Vente Studio 1 pièce",
+   "prix": 109999,
+   "surface": 27.11,
+   "commune": "Montmagny",
+   "cp": "95360",
+   "id": "ded3f09255",
+   "premier_vu": "2026-12-19T13:32:50+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-1919777",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 4 pièces",
+   "prix": 249000,
+   "surface": 91.22,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "5cde1c318d",
+   "premier_vu": "2026-12-19T13:32:50+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/hektor-FERALISSIMMO2020-6950",
+   "source": "Bien'ici",
+   "titre": "Lumineux F3 à 8 min à pied du RER A !",
+   "prix": 174900,
+   "surface": 71.55,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "1d84cbf99f",
+   "premier_vu": "2026-12-19T13:32:50+00:00",
+   "vu": "2026-12-19",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGK576w7HPXuKeRgrw-NvoKWkS0c5Lc1ABIqR_9pcuEhtSI78OEpS3zMhRdcsZlEFwmd0x2u9LCHQ0dxXWkw9RfPw2g_o6lXmjyYwmtVNEcIKk"
+    }
+   ]
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLRUQANDCrXssYazKAZ6hL6YwOKvNGC7ALK4A_755GnB67aoKv70Bq6Z7_FFz2bAfR1KWTDMDNszp_QUheLhUQXai5uKMu9phkSWMpaOm6OYWs",
+   "source": "SeLoger",
+   "titre": "Appartement Cergy Grand Centre",
+   "prix": 185000,
+   "surface": 67.0,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "ca5546dd21",
+   "premier_vu": "2026-12-19T13:32:50+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLrU8WhigdHOz1xICf0xZwjzjR08ebYDvGZ-EYJrPCjQHGCYj6GJuTRMuIm0tjG0-F7BjDopnRy9O8wt9fAWMTrPBqis8a4qzChwE3u0M2gPHt",
+   "source": "SeLoger",
+   "titre": "Appt T3 rénové à neuf",
+   "prix": 149350,
+   "surface": 67.2,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "e14452bc0b",
+   "premier_vu": "2026-12-19T13:32:50+00:00",
+   "vu": "2026-12-19"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLs6xNPu8ZrWFw9KNIodyd7gy2gc1ssDke3rOemT3RJ8ziMxaczts9LQ2RYTw_yCvYCZ3XxkNHEa2w5FPy6z__4Ry2LHRx6gGW9vm5qAefAg",
+   "source": "SeLoger",
+   "titre": "2 PIÈCES de 41m² + BALCON + PARKING - SAINT-LEU-LA...",
+   "prix": 182304,
+   "surface": 41.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "062b44712d",
+   "premier_vu": "2026-12-19T13:32:50+00:00",
+   "vu": "2026-12-19"
+  },
   {
    "url": "https://www.bienici.com/annonce/nestenn-1-99939773293",
    "source": "Bien'ici",
@@ -557,11 +659,15 @@
    "cp": "95880",
    "id": "52d2b60b94",
    "premier_vu": "2026-12-18T09:49:33+00:00",
-   "vu": "2026-12-18",
+   "vu": "2026-12-19",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-567948920"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-568220087"
     }
    ]
   },
@@ -11328,6 +11434,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGK0im8FokWrViDG8dgrAlCTZuRRjdtSC-rI1P0_AkpXoaVRLCalqsjYrU09YImrCEH6NqA5MuSolBOH85WBEtufCMc8MMfRoNz7ApYjr28pGkVaQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLaHSkxViEBGRsD9I0F38YQdP5DfRPPgJm5y4UmbjUk3I-oHzjKIkg60zMFNI9_jxULfFb_yPX6fzad6eFljPcqH2x9cI_-Sv7u9EP5jXzHXwt"
     }
    ]
   },
@@ -31134,6 +31244,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFyhHjJ2Oz5nS-Td-nmzdBcmqcBs5KZqhy8LMYP01RJhEW56s7R4uIFbMEE0k16hTv4RX4ufqmM9YCp5TcbduMCPrx2oM7lhaLLa6I2MY3WumjV"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLaGNNc7iiaMLQ6-_l1gDu3_tqWIqDUqh92qQ93qPfheyyk2x3UYgVSLUt9HKLfEiDOJJnH8RMm8GupQQff28Yy8yrVq7Ul524eIG3vaLsTcfalg"
     }
    ]
   },
@@ -41542,6 +41656,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFXbmEarX5pAy1wssYiJj6GWD69R8oOElpe-80JXVPBUKkm2hIUxK0FtMej40uw8Hh-TVInfPPa1gQBZLT3MzXUjke0CQKHP-Vd6uWErTunCToTWg"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLaGNNebr9MgeAWyJp1S-jyPOHTL4PfpIhvyPcg_aHSbuFUp2XsU-GBSd_SpytOsZr9um-t69PyNQX6xFOI0yrnC96eHDOoqVZxY9pWMFAexI0cg"
     }
    ]
   },
