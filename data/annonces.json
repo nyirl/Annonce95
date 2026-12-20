@@ -1,6 +1,30 @@
 {
- "maj": "2026-12-20T19:34:00+00:00",
+ "maj": "2026-12-20T22:46:29+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/safti-1-1736836",
+   "source": "Bien'ici",
+   "titre": "GARGES-LÈS-GONESSE • T4 DE 77 M² À FORT POTENTIEL !",
+   "prix": 179900,
+   "surface": 77.0,
+   "commune": "Garges-lès-Gonesse",
+   "cp": "95140",
+   "id": "c969a39d1b",
+   "premier_vu": "2026-12-20T22:46:29+00:00",
+   "vu": "2026-12-20"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGNGqGOVLrJXJt2yOMMrQyLr3tbNA4y93Ol8ZmQpY-XWaBczJHjFXMcfmnsVKC5r1jC8bZalQtlkc_4eMlbv8cHIjsSQoXtCUZ6Aoiu73oxBarW",
+   "source": "SeLoger",
+   "titre": "Nouveau F2 PONTOISE",
+   "prix": 188000,
+   "surface": 43.27,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "ec1e68aa03",
+   "premier_vu": "2026-12-20T22:46:29+00:00",
+   "vu": "2026-12-20"
+  },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2183390",
    "source": "Bien'ici",
@@ -11830,6 +11854,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGM8ni1kPBRGbXKKW39g5aLza74FFNzOGr4-e32Se_hje5C9Tq2zwR6u8lDoHqdQ_ZLWTKC5lM-A3o4txlz5dCnaRBv1GZTjhbDxLASCJJBfLTXXg"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGNR26TAqFwxs6utxEvAWlXjn8ybpRsnsQhEO2dmyP_rKjgffq5YaaqVVTuGTSyVbTNv7r0ynh2DaI4dksmBqVuxsB64bHGIogOFkTa2DRU67QH"
     }
    ]
   },
