@@ -1,6 +1,90 @@
 {
- "maj": "2026-12-20T09:32:45+00:00",
+ "maj": "2026-12-20T15:31:22+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-568456877",
+   "source": "Bien'ici",
+   "titre": "4 pièces neuf de 99 m² à Cormeilles-en-Parisis, frais de notaire réduits",
+   "prix": 634000,
+   "surface": 99.0,
+   "commune": "Cormeilles-en-Parisis",
+   "cp": "95240",
+   "id": "b96b596633",
+   "premier_vu": "2026-12-20T15:31:22+00:00",
+   "vu": "2026-12-20"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-568446068",
+   "source": "Bien'ici",
+   "titre": "Devenez propriétaire : 4 pièces neuf de 87 m² avec balcon à Argenteuil",
+   "prix": 359000,
+   "surface": 86.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "fe840c4cf6",
+   "premier_vu": "2026-12-20T15:31:22+00:00",
+   "vu": "2026-12-20"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-568443938",
+   "source": "Bien'ici",
+   "titre": "Devenez propriétaire : 5 pièces neuf de 99 m² avec terrasse à Saint-Leu-la-Forêt",
+   "prix": 393000,
+   "surface": 98.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "id": "8a9636d0f2",
+   "premier_vu": "2026-12-20T15:31:22+00:00",
+   "vu": "2026-12-20"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-568439207",
+   "source": "Bien'ici",
+   "titre": "4 pièces neuf de 77 m² à Bezons",
+   "prix": 360000,
+   "surface": 77.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "2bc616d20f",
+   "premier_vu": "2026-12-20T15:31:22+00:00",
+   "vu": "2026-12-20"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGM6NUvAXhuFLwIFfbS0nBPC62HrYQ2P6JAV6IpTmbaON_GOIeINZLJJz7HCfXXxsTt9doQl7L8tWJ9ERCyBLlVtesDy1lpBCFTISzzAiEvbCgm",
+   "source": "SeLoger",
+   "titre": "CERGY – LE PONCEAU | 2 pièces avec terrasse de 11 ...",
+   "prix": 165000,
+   "surface": 56.0,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "20363a3e5d",
+   "premier_vu": "2026-12-20T15:31:22+00:00",
+   "vu": "2026-12-20"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGNAEMnW74qdNZdKb3TmH4MlgfEtfOv7ndQiuwiNI0wr0BIr3cywzDgHbqSj9jJGRwuYdhDFlVTne4rveWVkDmtcAtqNuIIW7GtiByCak2uZPkadw",
+   "source": "SeLoger",
+   "titre": "Appartement À Vendre",
+   "prix": 195000,
+   "surface": 66.99,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "b8724329f8",
+   "premier_vu": "2026-12-20T15:31:22+00:00",
+   "vu": "2026-12-20"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGNAEMnYSKcpavOKo8ilLG1AriE2k6yIHcv4heOG0rwD5DAthpiiV9WLK2Lzt1UBx3zOSrpAfAysBvIAXofuGj4E-oScTCMTIjeRBR0Nl3oD1s20Q",
+   "source": "SeLoger",
+   "titre": "Appartement À Vendre",
+   "prix": 199990,
+   "surface": 57.8,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "2bdccebfe7",
+   "premier_vu": "2026-12-20T15:31:22+00:00",
+   "vu": "2026-12-20"
+  },
   {
    "url": "https://www.bienici.com/annonce/netty-company35835gew-appt-1993",
    "source": "Bien'ici",
@@ -647,7 +731,13 @@
    "cp": "95110",
    "id": "6ff3ee3ff1",
    "premier_vu": "2026-12-18T19:15:55+00:00",
-   "vu": "2026-12-19"
+   "vu": "2026-12-20",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-568437209"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ifsp6a-5485025",
@@ -1719,7 +1809,13 @@
    "cp": "95870",
    "id": "e05318c700",
    "premier_vu": "2026-12-16T19:45:36+00:00",
-   "vu": "2026-12-17"
+   "vu": "2026-12-20",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-568441856"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag923485-567560036",
@@ -1913,7 +2009,7 @@
    "cp": "95380",
    "id": "a61602a2bf",
    "premier_vu": "2026-12-16T14:34:45+00:00",
-   "vu": "2026-12-18",
+   "vu": "2026-12-20",
    "autres": [
     {
      "source": "Bien'ici",
@@ -1922,6 +2018,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-567957692"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-568444535"
     }
    ]
   },
@@ -1952,6 +2052,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGMBsSqdj7M3CIHDyMr8sHftT8JZGgpN5J6d_sBxmQBTgSD3OsDTsFYUQsC_VmxRksbF5ITMG6nL42s-ZxhTPTVLnIB51rkIu8cdNKHivNtq2IQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGM98jtJsmQS992iHLpsbPQ8Yo8sGLfyOoMgXdd9IGSNHeUG9aTr7UohZ2focBXb60oXP24eQ02JHmbh1rf7IND7zq9_9Tr5rwPRCkMBzt3B09G"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGNCMtA-HLZ_mCqXk1s9MAIQu76RqgvAOK-PYOCVPq7gfoxax6k-Rn7EU4JLc6GRY5Jgjj4Lv4G-kqy4GNW3l6_GemAhg4fbRE2Vs7Imsca_CLx"
     }
    ]
   },
@@ -11660,6 +11768,22 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGMCNPP6pqvgL_l8yISOJmZOsrOxebtUw6HYTHBOYjTkKUZTiIbDweZdI1LUJNF76qypC2wriaN7nGr-x0lOQKoYZad-5uo1nnIhDVQg3q_Wg7R"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGMV_ztRz699x0MM0BUOJOdhYv1oWhOHyvrLzf-tuAv9uJc2FMdMbwH_5ezy_F5XPowDyaPasCttLiiBnsIZ-oSA2nPJmKsMkLJtgwiw9TzDMKV"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGM3bQhvbEAV_9nBohdl_hSotuk8cg5yG0R_l1_uX70WjrdaHR6Ke6EFe9un8fDN4zAC6gmt-NuiBR2Km26YMWdveNKO7dVj3RS2qklw8Z1GXurOw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGM3bQhw3Rlsw_hnKzCqZx09ox3A5RCy-A5JtHCIimfqCbQksfcusw_hlNTBCNyWWbP-x4irFHkZQ4scVm3UdXoGh05SaoJaC-sQLOQtpbsYkn9kw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGM8ni1kPBRGbXKKW39g5aLza74FFNzOGr4-e32Se_hje5C9Tq2zwR6u8lDoHqdQ_ZLWTKC5lM-A3o4txlz5dCnaRBv1GZTjhbDxLASCJJBfLTXXg"
     }
    ]
   },
@@ -19476,6 +19600,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGMMtycNN3RZohtuH5Nqbjg6jVpIGN3uj3jev8j7NI101M5yUDl_YOYe7XTARS8JTWTMyKA68__WrzwVWmH_vbEtCny0dkutQkaKhsKLyyB7LVx"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGM8ni1ivwzSTsNwth_taJsm9P2IvCyMS2DJTPV2qDaTTum_3I2uSYGYIAmct-MsNuWZ4BF9VG0rxqbTPS8XcjbJu84DdTDnO-iXKFskElnwpKaSA"
     }
    ]
   },
@@ -20909,7 +21037,7 @@
    "cp": "95250",
    "id": "bc2564259c",
    "premier_vu": "2026-11-14T17:13:12+00:00",
-   "vu": "2026-12-19",
+   "vu": "2026-12-20",
    "autres": [
     {
      "source": "SeLoger",
@@ -21246,6 +21374,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGFI9u4M5TOeTBf-uoSjSFdzEiG_prj3Eah1f_JqSpIlE40W9lNv403N3D_b34HOLYoYeDPQaIscrhrfINyYD2i7AJHogimlW2OJTuXVnybO9sx"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGMzA1aJ95Uc8l5ZKskjYh0c8Z1McYdVrWj3yjYe3DRN2E-NY3Biqj8gc_NfKpT8Z6fi3Wb0PIkqpI86_N6uzFzHu06CHzWI30wgCti61ma7gDu"
     }
    ]
   },
@@ -42450,6 +42582,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFZzIBc4OTiFUW-RGDaAsMwrsnS_7dqQ9snXhn90eTBPxFLHfw4uuc8L-jwaC9-ZrozTO0HTC8RpUTVTdePRGv8XjhwU3erUb7W7E-4o2k7UsDWdg"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGMuLzxivZMX4FIHMh2j_L_NatXnZpE9QHsAH77Ce7jfxIDAN77pak9bWdfeQh6zzGvZQd77jFXExkwFoMxYdvZoOT2l6sX670Cfs36B9w7bwJd"
     }
    ]
   },
