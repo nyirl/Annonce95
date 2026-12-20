@@ -1,351 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Appartements à vendre dans le Val-d’Oise</title>
-<meta name="description" content="Annonces d’appartements à vendre dans le Val-d’Oise, filtrées par prix et surface.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b2d">
+<title>Annonce95 — Appartements à vendre dans le Val-d’Oise</title>
+<meta name="description" content="Recherche personnelle d'appartements à vendre dans le Val-d'Oise.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --fond: #eef2f1;
-    --surface: #ffffff;
-    --encre: #18262b;
-    --discret: #5b6b70;
-    --trait: #d3dcda;
-    --accent: #0f5c5c;
-    --accent-texte: #ffffff;
-    --nouveau: #f2b134;
-    --nouveau-texte: #3a2900;
-    --focus: #0b6bcb;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --fond: #11191b;
-      --surface: #192427;
-      --encre: #e7efed;
-      --discret: #9db0b3;
-      --trait: #2c3b3f;
-      --accent: #5fc3bd;
-      --accent-texte: #0b1a1b;
-      --nouveau: #f2b134;
-      --nouveau-texte: #2b1e00;
-      --focus: #7ab8ff;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { scroll-padding-top: 1rem; }
-  body {
-    margin: 0;
-    background: var(--fond);
-    color: var(--encre);
-    font: 400 1.0625rem/1.55 "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-  .page { max-width: 62rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
-
-  h1, .prix, .phrase {
-    font-family: "Bricolage Grotesque", "Source Sans 3", system-ui, sans-serif;
-  }
-  h1 { font-size: 1rem; font-weight: 500; margin: 0 0 1rem; color: var(--discret); letter-spacing: 0.01em; }
-
-  /* La phrase est le filtre */
-  .phrase {
-    font-size: clamp(1.6rem, 4.2vw, 2.6rem);
-    line-height: 1.7;
-    font-weight: 500;
-    margin: 0 0 1.5rem;
-    max-width: 22em;
-  }
-  .phrase label { display: inline; }
-  .phrase input {
-    font: inherit;
-    font-weight: 700;
-    width: 5.4em;
-    padding: 0 0.25em;
-    margin: 0 0.1em;
-    color: var(--accent);
-    background: transparent;
-    border: 0;
-    border-bottom: 3px solid var(--accent);
-    border-radius: 0;
-    text-align: center;
-    -moz-appearance: textfield;
-  }
-  .phrase input.court { width: 3.2em; }
-  .phrase input::-webkit-outer-spin-button,
-  .phrase input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-  .phrase input::placeholder { color: var(--discret); font-weight: 500; opacity: 0.7; }
-
-  .barre {
-    display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center;
-    padding: 0.9rem 0; border-top: 1px solid var(--trait); border-bottom: 1px solid var(--trait);
-    margin-bottom: 1.5rem; color: var(--discret);
-  }
-  .barre strong { color: var(--encre); font-weight: 600; }
-  .barre .espace { flex: 1; }
-  select, .bouton {
-    font: inherit; color: var(--encre); background: var(--surface);
-    border: 1px solid var(--trait); border-radius: 6px; padding: 0.35rem 0.6rem;
-  }
-  .bouton { cursor: pointer; }
-  .bouton:hover { border-color: var(--accent); }
-  .case { display: inline-flex; gap: 0.4rem; align-items: center; cursor: pointer; }
-  .case input { width: 1.05rem; height: 1.05rem; accent-color: var(--accent); }
-
-  ul.liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
-  .annonce {
-    display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 1.25rem; align-items: center;
-    background: var(--surface); border: 1px solid var(--trait); border-radius: 10px;
-    padding: 1rem 1.25rem;
-  }
-  .annonce.nouveau { border-left: 6px solid var(--nouveau); }
-  .prix { font-size: 1.6rem; font-weight: 700; line-height: 1.2; }
-  .details { color: var(--discret); }
-  .details b { color: var(--encre); font-weight: 600; }
-  .titre { grid-column: 1; margin: 0; font-size: 0.98rem; color: var(--discret);
-    overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .actions { grid-column: 2; grid-row: 1 / span 3; display: flex; flex-direction: column; gap: 0.4rem; align-items: flex-end; }
-  .voir {
-    display: inline-block; background: var(--accent); color: var(--accent-texte);
-    text-decoration: none; font-weight: 600; padding: 0.55rem 1rem; border-radius: 8px; white-space: nowrap;
-  }
-  .voir:hover { filter: brightness(1.1); }
-  .aussi { font-size: 0.9rem; color: var(--discret); }
-  .aussi a { color: var(--discret); }
-  .badge {
-    display: inline-block; background: var(--nouveau); color: var(--nouveau-texte);
-    font-weight: 600; font-size: 0.85rem; padding: 0.05rem 0.55rem; border-radius: 99px; margin-left: 0.5rem;
-    vertical-align: 0.2em;
-  }
-  .suite { text-align: center; padding: 0.75rem 0; }
-  .bouton.plus { font-weight: 600; padding: 0.7rem 1.4rem; }
-  .vide { padding: 2.5rem 1rem; text-align: center; color: var(--discret); }
-  .vide strong { display: block; color: var(--encre); font-size: 1.15rem; margin-bottom: 0.3rem; }
-  footer { margin-top: 2.5rem; color: var(--discret); font-size: 0.92rem; }
-  footer a { color: inherit; }
-
-  @media (max-width: 36rem) {
-    .annonce { grid-template-columns: 1fr; }
-    .actions { grid-column: 1; grid-row: auto; flex-direction: row; justify-content: space-between; align-items: center; margin-top: 0.4rem; }
-    .titre { white-space: normal; }
-  }
-</style>
-</head>
-<body>
-<main class="page">
-  <h1>Appartements à vendre dans le Val-d’Oise</h1>
-
-  <p class="phrase">
-    Je cherche entre
-    <label><input id="prixMin" type="number" inputmode="numeric" min="0" step="5000" placeholder="0" aria-label="Prix minimum en euros"></label>
-    et
-    <label><input id="prixMax" type="number" inputmode="numeric" min="0" step="5000" placeholder="∞" aria-label="Prix maximum en euros"></label>
-    €, pour
-    <label><input id="surfMin" class="court" type="number" inputmode="numeric" min="0" step="5" placeholder="0" aria-label="Surface minimum en mètres carrés"></label>
-    à
-    <label><input id="surfMax" class="court" type="number" inputmode="numeric" min="0" step="5" placeholder="∞" aria-label="Surface maximum en mètres carrés"></label>
-    m².
-  </p>
-
-  <div class="barre">
-    <span id="compteur" aria-live="polite"></span>
-    <span class="espace"></span>
-    <label class="case"><input type="checkbox" id="seulNouveau"> Nouveautés seulement</label>
-    <label>Trier par
-      <select id="tri">
-        <option value="recent">les plus récentes</option>
-        <option value="prix">prix croissant</option>
-        <option value="m2">prix au m² croissant</option>
-        <option value="surface">surface décroissante</option>
-      </select>
-    </label>
-    <button class="bouton" id="partager" type="button">Copier le lien de cette recherche</button>
-  </div>
-
-  <ul class="liste" id="liste"></ul>
-
-  <footer>
-    <span id="maj"></span>
-    Les annonces appartiennent à leurs sites d’origine : chaque lien y renvoie.
-  </footer>
-</main>
-
+:root{--bg:#f4f6fa;--panel:#fff;--ink:#17243a;--muted:#718096;--line:#e4e9f1;--navy:#101b2d;--teal:#13a89e;--teal2:#e3f7f4;--gold:#fff2cf;--shadow:0 12px 35px #162b4610}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "DM Sans",system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.shell{min-height:100vh;display:grid;grid-template-columns:245px 1fr}.side{background:var(--navy);color:#eaf1fa;padding:28px 18px;display:flex;flex-direction:column;gap:28px}.brand{display:flex;align-items:center;gap:11px;padding:0 10px}.brandmark{width:38px;height:38px;border-radius:12px;background:var(--teal);display:grid;place-items:center;font-weight:800;color:#062b2b}.brand strong{font-size:19px;letter-spacing:-.5px}.brand small{display:block;color:#9eacc1;font-size:11px}.nav{display:grid;gap:7px}.nav button{border:0;background:transparent;color:#aab8ca;text-align:left;padding:12px 13px;border-radius:10px;font-weight:600}.nav button.active,.nav button:hover{background:#ffffff14;color:#fff}.nav .ico{display:inline-block;width:25px}.sidefoot{margin-top:auto;color:#8797ad;font-size:12px;padding:0 10px}.main{padding:34px clamp(18px,4vw,54px);max-width:1500px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:26px}.eyebrow{color:var(--teal);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px}.top h1{font-size:clamp(25px,3vw,34px);line-height:1.15;letter-spacing:-1.2px;margin:5px 0}.sub{color:var(--muted);margin:0}.top-actions{display:flex;gap:9px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:10px;font-weight:700}.btn.primary{background:var(--teal);color:white;border-color:var(--teal)}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:22px 0}.stat{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:17px 19px;box-shadow:var(--shadow)}.stat span{color:var(--muted);font-size:12px;font-weight:600}.stat strong{display:block;font-size:25px;letter-spacing:-.7px;margin-top:3px}.filters{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:var(--shadow);margin-bottom:20px}.filter-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px}.filter-head strong{font-size:14px}.filtergrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.field label{display:block;color:var(--muted);font-size:11px;font-weight:700;margin:0 0 5px 2px}.field input,.field select{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 11px;background:#fbfcfe;color:var(--ink);min-width:0}.results-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:23px 0 12px}.results-head h2{font-size:18px;margin:0}.results-head span{font-size:13px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:var(--shadow);min-width:0}.cardtop{display:flex;justify-content:space-between;gap:12px}.price{font-size:25px;font-weight:800;letter-spacing:-.8px}.pill{display:inline-flex;align-items:center;border-radius:99px;background:#edf1f7;color:#526176;padding:4px 9px;font-size:11px;font-weight:700}.pill.new{background:var(--gold);color:#805600}.title{font-size:14px;font-weight:700;margin:11px 0 7px;line-height:1.4}.place{color:var(--muted);font-size:13px}.metrics{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0}.metric{background:#f4f7fa;border-radius:8px;padding:6px 9px;font-size:12px;font-weight:700}.cardfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:13px;margin-top:12px}.source{font-size:12px;color:var(--muted)}.cardactions{display:flex;gap:8px;align-items:center}.fav{border:1px solid var(--line);background:white;border-radius:9px;width:36px;height:36px;font-size:18px;color:#8290a4}.fav.on{color:#e05c78;background:#fff2f5}.open{background:var(--navy);color:white;text-decoration:none;padding:9px 13px;border-radius:9px;font-size:12px;font-weight:700}.empty{grid-column:1/-1;text-align:center;padding:55px 15px;background:#fff;border:1px dashed #cbd4e1;border-radius:15px;color:var(--muted)}.empty strong{display:block;color:var(--ink);font-size:17px;margin-bottom:5px}.notice{font-size:12px;color:var(--muted);margin-top:20px}.mobilebar{display:none}
+@media(max-width:1050px){.filtergrid{grid-template-columns:repeat(3,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.shell{display:block}.side{padding:13px 16px;flex-direction:row;align-items:center;justify-content:space-between;gap:10px}.brand{padding:0}.brandmark{width:34px;height:34px}.nav{display:flex;gap:3px}.nav button{padding:9px 10px;font-size:12px}.nav .ico{display:none}.sidefoot{display:none}.main{padding:23px 14px}.top{align-items:flex-start;flex-direction:column}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:21px}.filtergrid{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr}.results-head{align-items:flex-start;flex-direction:column}}
+@media(max-width:390px){.nav button{font-size:11px;padding:8px 7px}.stats{grid-template-columns:repeat(2,1fr)}}
+</style></head>
+<body><div class="shell">
+<aside class="side">
+<div class="brand"><div class="brandmark">95</div><div><strong>Annonce95</strong><small>Votre recherche immobilière</small></div></div>
+<nav class="nav" aria-label="Navigation">
+<button class="active" data-view="all"><span class="ico">⌂</span> Annonces</button>
+<button data-view="new"><span class="ico">✦</span> Nouveautés</button>
+<button data-view="fav"><span class="ico">♡</span> Favoris</button>
+</nav><div class="sidefoot">Recherche personnelle · Val-d’Oise</div>
+</aside>
+<main class="main">
+<header class="top"><div><div class="eyebrow">Votre tableau de recherche</div><h1>Trouvez votre prochain appartement.</h1><p class="sub">Toutes vos annonces du Val-d’Oise réunies au même endroit.</p></div><div class="top-actions"><button class="btn" id="shareBtn">↗ Partager la recherche</button><button class="btn primary" id="reloadBtn">⟳ Actualiser</button></div></header>
+<section class="stats">
+<div class="stat"><span>Annonces affichées</span><strong id="statTotal">—</strong></div>
+<div class="stat"><span>Nouveautés</span><strong id="statNew">—</strong></div>
+<div class="stat"><span>Favoris</span><strong id="statFav">—</strong></div>
+<div class="stat"><span>Dernière collecte</span><strong id="statUpdate">—</strong></div>
+</section>
+<section class="filters">
+<div class="filter-head"><strong>Affiner les résultats</strong><button class="btn" id="resetBtn">Réinitialiser</button></div>
+<div class="filtergrid">
+<div class="field"><label for="city">Commune</label><select id="city"><option value="">Toutes les communes</option></select></div>
+<div class="field"><label for="minPrice">Budget minimum (€)</label><input id="minPrice" type="number" min="0" placeholder="Sans minimum"></div>
+<div class="field"><label for="maxPrice">Budget maximum (€)</label><input id="maxPrice" type="number" min="0" placeholder="Ex. 250000"></div>
+<div class="field"><label for="minArea">Surface minimum (m²)</label><input id="minArea" type="number" min="0" placeholder="Ex. 40"></div>
+<div class="field"><label for="maxArea">Surface maximum (m²)</label><input id="maxArea" type="number" min="0" placeholder="Sans maximum"></div>
+<div class="field"><label for="sort">Trier par</label><select id="sort"><option value="date">Plus récentes</option><option value="priceAsc">Prix croissant</option><option value="priceDesc">Prix décroissant</option><option value="sqm">Prix au m²</option><option value="area">Surface décroissante</option></select></div>
+</div></section>
+<div class="results-head"><h2 id="viewTitle">Toutes les annonces</h2><span id="resultCount">Chargement…</span></div>
+<section class="cards" id="cards" aria-live="polite"><div class="empty">Chargement des annonces…</div></section>
+<p class="notice" id="updateNote">Les annonces sont issues des collectes automatiques. Vérifiez les informations sur le site d’origine.</p>
+</main></div>
 <script>
-(function () {
-  const $ = (id) => document.getElementById(id);
-  const euro = new Intl.NumberFormat("fr-FR");
-  const champs = { prixMin: "pmin", prixMax: "pmax", surfMin: "smin", surfMax: "smax" };
-  const CLE_VISITE = "annonces95:derniereVisite";
-
-  let annonces = [];
-  const PAGE = 50;
-  let affichees = PAGE;
-  const visitePrecedente = Number(localStorage.getItem(CLE_VISITE) || 0);
-
-  // --- Critères : URL d’abord, sinon mémoire du navigateur
-  function lireCriteres() {
-    const params = new URLSearchParams(location.search);
-    const sauvegarde = JSON.parse(localStorage.getItem("annonces95:criteres") || "{}");
-    for (const [id, cle] of Object.entries(champs)) {
-      $(id).value = params.has(cle) ? params.get(cle) : (params.toString() ? "" : (sauvegarde[cle] || ""));
-    }
-    if (params.get("tri")) $("tri").value = params.get("tri");
-    $("seulNouveau").checked = params.get("nouv") === "1";
-  }
-  function ecrireCriteres() {
-    const params = new URLSearchParams();
-    const sauvegarde = {};
-    for (const [id, cle] of Object.entries(champs)) {
-      const v = $(id).value;
-      if (v) { params.set(cle, v); sauvegarde[cle] = v; }
-    }
-    if ($("tri").value !== "recent") params.set("tri", $("tri").value);
-    if ($("seulNouveau").checked) params.set("nouv", "1");
-    localStorage.setItem("annonces95:criteres", JSON.stringify(sauvegarde));
-    const q = params.toString();
-    history.replaceState(null, "", q ? "?" + q : location.pathname);
-  }
-
-  const num = (id) => { const v = parseFloat($(id).value); return isNaN(v) ? null : v; };
-
-  function filtrer() {
-    const pmin = num("prixMin"), pmax = num("prixMax"), smin = num("surfMin"), smax = num("surfMax");
-    const seulNouv = $("seulNouveau").checked;
-    let res = annonces.filter((a) =>
-      (pmin === null || a.prix >= pmin) && (pmax === null || a.prix <= pmax) &&
-      (smin === null || a.surface >= smin) && (smax === null || a.surface <= smax) &&
-      (!seulNouv || Date.parse(a.premier_vu) > visitePrecedente)
-    );
-    const tri = $("tri").value;
-    const m2 = (a) => a.prix / a.surface;
-    if (tri === "prix") res.sort((a, b) => a.prix - b.prix);
-    else if (tri === "m2") res.sort((a, b) => m2(a) - m2(b));
-    else if (tri === "surface") res.sort((a, b) => b.surface - a.surface);
-    else res.sort((a, b) => Date.parse(b.premier_vu) - Date.parse(a.premier_vu));
-    return res;
-  }
-
-  function ilYa(iso) {
-    const h = (Date.now() - Date.parse(iso)) / 36e5;
-    if (h < 1) return "il y a moins d’une heure";
-    if (h < 24) return "il y a " + Math.floor(h) + " h";
-    const j = Math.floor(h / 24);
-    return "il y a " + j + (j > 1 ? " jours" : " jour");
-  }
-
-  function creer(tag, props, ...enfants) {
-    const el = document.createElement(tag);
-    Object.assign(el, props || {});
-    for (const e of enfants) el.append(e);
-    return el;
-  }
-
-  function afficher(raz) {
-    if (raz !== false) affichees = PAGE;
-    ecrireCriteres();
-    const res = filtrer();
-    const nb = res.length;
-    $("compteur").replaceChildren(
-      creer("strong", {}, String(nb)),
-      " annonce" + (nb > 1 ? "s" : "")
-    );
-    const liste = $("liste");
-    liste.replaceChildren();
-    if (!nb) {
-      liste.append(creer("li", { className: "vide" },
-        creer("strong", {}, annonces.length ? "Aucune annonce ne correspond." : "Aucune annonce pour l’instant."),
-        annonces.length ? "Élargissez la fourchette de prix ou de surface." : "Les premières annonces apparaîtront dès la prochaine collecte."));
-      return;
-    }
-    for (const a of res.slice(0, affichees)) {
-      const nouveau = Date.parse(a.premier_vu) > visitePrecedente;
-      const lieu = a.commune ? a.commune + (a.cp ? " (" + a.cp + ")" : "") : (a.cp || "Val-d’Oise");
-      const prixM2 = Math.round(a.prix / a.surface);
-      const prix = creer("div", { className: "prix" }, euro.format(a.prix) + " €");
-      if (nouveau) prix.append(creer("span", { className: "badge" }, "Nouveau"));
-      const details = creer("div", { className: "details" });
-      details.append(creer("b", {}, String(a.surface).replace(".", ",") + " m²"),
-        " · " + euro.format(prixM2) + " €/m² · " + lieu);
-      const actions = creer("div", { className: "actions" },
-        creer("a", { className: "voir", href: a.url, target: "_blank", rel: "noopener noreferrer" }, "Voir sur " + a.source));
-      if (a.autres && a.autres.length) {
-        const aussi = creer("div", { className: "aussi" }, "Aussi sur ");
-        a.autres.forEach((o, i) => {
-          if (i) aussi.append(", ");
-          aussi.append(creer("a", { href: o.url, target: "_blank", rel: "noopener noreferrer" }, o.source));
-        });
-        actions.append(aussi);
-      }
-      liste.append(creer("li", { className: "annonce" + (nouveau ? " nouveau" : "") },
-        prix, details,
-        creer("p", { className: "titre", title: a.titre }, a.titre + " — " + ilYa(a.premier_vu)),
-        actions));
-    }
-    if (nb > affichees) {
-      const reste = nb - affichees;
-      const bouton = creer("button", { className: "bouton plus", type: "button" },
-        "Afficher " + Math.min(PAGE, reste) + " annonces de plus (" + euro.format(reste) + " restantes)");
-      bouton.addEventListener("click", () => { affichees += PAGE; afficher(false); });
-      liste.append(creer("li", { className: "suite" }, bouton));
-    }
-  }
-
-  // --- Chargement : annonces du cloud (Bien'ici, PAP) + annonces du domicile (Leboncoin, SeLoger)
-  async function lire(url) {
-    try {
-      const rep = await fetch(url + "?t=" + Date.now(), { cache: "no-store" });
-      return rep.ok ? await rep.json() : { annonces: [], maj: null };
-    } catch (e) { return null; }
-  }
-  function signature(a) { return a.cp ? [a.prix, Math.round(a.surface), a.cp].join("|") : null; }
-  function fusionner(toutes) {
-    const parUrl = new Map(), parSig = new Map(), res = [];
-    for (const a of toutes) {
-      if (parUrl.has(a.url)) continue;
-      const sig = signature(a);
-      const doublon = sig && parSig.get(sig);
-      if (doublon) {
-        doublon.autres = (doublon.autres || []).concat([{ source: a.source, url: a.url }], a.autres || []);
-        parUrl.set(a.url, doublon);
-        continue;
-      }
-      const copie = Object.assign({}, a);
-      res.push(copie);
-      parUrl.set(a.url, copie);
-      if (sig) parSig.set(sig, copie);
-    }
-    return res;
-  }
-  async function charger() {
-    lireCriteres();
-    const [cloud, domicile] = await Promise.all([lire("data/annonces.json"), lire("data/annonces_domicile.json")]);
-    if (cloud === null && domicile === null) {
-      $("liste").replaceChildren(creer("li", { className: "vide" },
-        creer("strong", {}, "Impossible de charger les annonces."),
-        "Rechargez la page dans quelques instants."));
-      return;
-    }
-    const sources = [cloud, domicile].filter(Boolean);
-    annonces = fusionner(sources.flatMap((x) => x.annonces || []));
-    const maj = sources.map((x) => x.maj).filter(Boolean).sort().pop();
-    if (maj) $("maj").textContent = "Dernière mise à jour : " + new Date(maj).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" }) + ". ";
-    afficher();
-    localStorage.setItem(CLE_VISITE, String(Date.now()));
-  }
-
-  for (const id of [...Object.keys(champs), "tri", "seulNouveau"]) {
-    $(id).addEventListener("input", () => afficher());
-  }
-  $("partager").addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(location.href); $("partager").textContent = "Lien copié"; }
-    catch { $("partager").textContent = "Copiez l’adresse du navigateur"; }
-    setTimeout(() => ($("partager").textContent = "Copier le lien de cette recherche"), 2000);
-  });
-  charger();
-})();
-</script>
-</body>
-</html>
+const $=id=>document.getElementById(id);
+let annonces=[], view="all", favs=new Set(JSON.parse(localStorage.getItem("annonce95-favs")||"[]"));
+const money=n=>Number.isFinite(+n)?new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(+n):"Prix non indiqué";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function getKey(a){return a.id||a.url||[a.source,a.titre,a.commune,a.prix,a.surface].join("|")}
+function unique(items){const seen=new Set();return items.filter(a=>{const k=getKey(a);if(seen.has(k))return false;seen.add(k);return true})}
+async function load(){
+  const [a,b]=await Promise.all([
+    fetch("data/annonces.json?ts="+Date.now()).then(r=>r.ok?r.json():{annonces:[]}).catch(()=>({annonces:[]})),
+    fetch("data/annonces_domicile.json?ts="+Date.now()).then(r=>r.ok?r.json():{annonces:[]}).catch(()=>({annonces:[]}))
+  ]);
+  annonces=unique([...(a.annonces||[]),...(b.annonces||[])]);
+  const cities=[...new Set(annonces.map(x=>x.commune).filter(Boolean))].sort((x,y)=>x.localeCompare(y,"fr"));
+  const old=$("city").value;$("city").innerHTML='<option value="">Toutes les communes</option>'+cities.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("");$("city").value=cities.includes(old)?old:"";
+  $("statNew").textContent=annonces.filter(isNew).length;
+  $("statFav").textContent=favs.size;
+  const dates=[a.maj,b.maj].filter(Boolean).map(d=>new Date(d)).filter(d=>!isNaN(d));
+  $("statUpdate").textContent=dates.length?new Intl.DateTimeFormat("fr-FR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).format(new Date(Math.max(...dates))):"—";
+  $("updateNote").textContent=`${annonces.length} annonces chargées · Données mises à jour automatiquement. Vérifiez toujours les détails sur le site d’origine.`;
+  render();
+}
+function isNew(a){const d=new Date(a.premier_vu||a.vu||0);return !isNaN(d)&&Date.now()-d.getTime()<48*3600*1000}
+function filtered(){
+ let arr=annonces.filter(a=>{
+  const p=Number(a.prix)||0,s=Number(a.surface)||0;
+  return (!$("city").value||a.commune===$("city").value)&&(!$("minPrice").value||p>=+$("minPrice").value)&&(!$("maxPrice").value||p<=+$("maxPrice").value)&&(!$("minArea").value||s>=+$("minArea").value)&&(!$("maxArea").value||s<=+$("maxArea").value)&&(view!=="new"||isNew(a))&&(view!=="fav"||favs.has(getKey(a)));
+ });
+ const sort=$("sort").value;
+ arr.sort((a,b)=>sort==="priceAsc"?(a.prix||Infinity)-(b.prix||Infinity):sort==="priceDesc"?(b.prix||0)-(a.prix||0):sort==="sqm"?((a.prix||Infinity)/(a.surface||1))-((b.prix||Infinity)/(b.surface||1)):sort==="area"?(b.surface||0)-(a.surface||0):new Date(b.premier_vu||b.vu||0)-new Date(a.premier_vu||a.vu||0));
+ return arr;
+}
+function render(){
+ const arr=filtered();$("statTotal").textContent=arr.length;$("resultCount").textContent=`${arr.length} résultat${arr.length>1?"s":""}`;
+ $("viewTitle").textContent=view==="new"?"Les nouveautés":view==="fav"?"Vos favoris":"Toutes les annonces";
+ $("cards").innerHTML=arr.length?arr.map(a=>{
+ const key=esc(getKey(a)),sqm=a.prix&&a.surface?money(a.prix/a.surface)+"/m²":"";
+ const url=/^https?:\/\//i.test(a.url||"")?a.url:"#";
+ return `<article class="card"><div class="cardtop"><div class="price">${money(a.prix)}</div>${isNew(a)?'<span class="pill new">✦ Nouveau</span>':''}</div>
+ <div class="title">${esc(a.titre||"Appartement à vendre")}</div><div class="place">⌖ ${esc(a.commune||"Commune non précisée")}${a.cp?" · "+esc(a.cp):""}</div>
+ <div class="metrics">${a.surface?`<span class="metric">${esc(a.surface)} m²</span>`:""}${sqm?`<span class="metric">${sqm}</span>`:""}${a.pieces?`<span class="metric">${esc(a.pieces)} pièces</span>`:""}</div>
+ <div class="cardfoot"><span class="source">${esc(a.source||"Source inconnue")}</span><div class="cardactions"><button class="fav ${favs.has(getKey(a))?"on":""}" data-fav="${key}" aria-label="Ajouter aux favoris">${favs.has(getKey(a))?"♥":"♡"}</button><a class="open" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Voir l’annonce ↗</a></div></div></article>`;
+ }).join(""):'<div class="empty"><strong>Aucune annonce trouvée</strong>Modifiez vos filtres ou changez de rubrique.</div>';
+}
+document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.view;document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x===b));render()}));
+["city","minPrice","maxPrice","minArea","maxArea","sort"].forEach(id=>$(id).addEventListener("input",render));
+$("cards").addEventListener("click",e=>{const b=e.target.closest("[data-fav]");if(!b)return;const k=b.dataset.fav;favs.has(k)?favs.delete(k):favs.add(k);localStorage.setItem("annonce95-favs",JSON.stringify([...favs]));$("statFav").textContent=favs.size;render()});
+$("resetBtn").addEventListener("click",()=>{["city","minPrice","maxPrice","minArea","maxArea"].forEach(id=>$(id).value="");$("sort").value="date";render()});
+$("reloadBtn").addEventListener("click",()=>load());
+$("shareBtn").addEventListener("click",async()=>{const u=new URL(location.href);["city","minPrice","maxPrice","minArea","maxArea","sort"].forEach(id=>{if($(id).value)u.searchParams.set(id,$(id).value);else u.searchParams.delete(id)});try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(u.href);$("shareBtn").textContent="✓ Lien copié";}else{prompt("Copiez ce lien :",u.href)}}catch{prompt("Copiez ce lien :",u.href)}});
+function readParams(){const p=new URLSearchParams(location.search);["city","minPrice","maxPrice","minArea","maxArea","sort"].forEach(id=>{if(p.has(id))$(id).value=p.get(id)})}
+readParams();load();
+</script></body></html>
