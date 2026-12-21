@@ -1,6 +1,210 @@
 {
- "maj": "2026-12-21T10:51:59+00:00",
+ "maj": "2026-12-21T18:10:31+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/immo-facile-61892885",
+   "source": "Bien'ici",
+   "titre": "Appartement 3 pièces lumineux et calme",
+   "prix": 129000,
+   "surface": 45.0,
+   "commune": "Persan",
+   "cp": "95340",
+   "id": "060372224f",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/immo-facile-61878878",
+   "source": "Bien'ici",
+   "titre": "Appartement Bruyeres Sur Oise 2 pièce(s) 42.17 m2",
+   "prix": 140400,
+   "surface": 42.17,
+   "commune": "Bruyères-sur-Oise",
+   "cp": "95820",
+   "id": "163fbabb8c",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/mgc-250129926",
+   "source": "Bien'ici",
+   "titre": "La Caravelle",
+   "prix": 155000,
+   "surface": 28.0,
+   "commune": "Cormeilles-en-Parisis",
+   "cp": "95240",
+   "id": "329677534a",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag756981-568628552",
+   "source": "Bien'ici",
+   "titre": "BEAU 2 PIÈCES – BALCON – EXPOSITION SUD-EST",
+   "prix": 238000,
+   "surface": 42.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "3aab6b358a",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag756981-568627901",
+   "source": "Bien'ici",
+   "titre": "BEAU 3 PIÈCES – BALCON – EXPOSITION SUD",
+   "prix": 292000,
+   "surface": 56.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "27c529759c",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag756981-568625756",
+   "source": "Bien'ici",
+   "titre": "BEAU 4 PIÈCES – 3 CHAMBRES – BALCON – EXPOSITION SUD-EST",
+   "prix": 353000,
+   "surface": 72.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "316aee6764",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag743447-568614713",
+   "source": "Bien'ici",
+   "titre": "Appartement 4 pièces",
+   "prix": 267000,
+   "surface": 80.0,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "d624048eab",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag756981-568566809",
+   "source": "Bien'ici",
+   "titre": "SUPERBE 2 PIÈCES – GARE À PROXIMITÉ IMMÉDIATE – BEAU BALCON",
+   "prix": 226900,
+   "surface": 44.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "de051422f1",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag756981-568567568",
+   "source": "Bien'ici",
+   "titre": "BEAU 2 PIÈCES – GARE À PROXIMITÉ IMMÉDIATE – CHAMBRE 14 M² – BALCON",
+   "prix": 227900,
+   "surface": 40.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "08b59c0137",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag756981-568520042",
+   "source": "Bien'ici",
+   "titre": "SUPERBE 3 PIÈCES – GARE À PROXIMITÉ IMMÉDIATE – 2 BELLES CHAMBRES – BALCON",
+   "prix": 299900,
+   "surface": 63.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "a093e16cbe",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag756981-568519247",
+   "source": "Bien'ici",
+   "titre": "SUPERBE 3 PIÈCES – GARE À PROXIMITÉ IMMÉDIATE – BEAU SÉJOUR D'ENVIRON 30 M² – BALCON",
+   "prix": 344900,
+   "surface": 69.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "9bd2f4c097",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag756981-568519133",
+   "source": "Bien'ici",
+   "titre": "SUPERBE 4 PIÈCES – GARE À PROXIMITÉ IMMÉDIATE – GRAND BALCON D'ENVIRON 13 M²",
+   "prix": 363900,
+   "surface": 83.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "6199135880",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag756981-568518788",
+   "source": "Bien'ici",
+   "titre": "SUPERBE 4 PIÈCES – GARE À PROXIMITÉ IMMÉDIATE – 2 TERRASSES D'ENVIRON 11 ET 13 M²",
+   "prix": 379900,
+   "surface": 85.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "c0240b1757",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag756981-568515086",
+   "source": "Bien'ici",
+   "titre": "SUPERBE 5 PIÈCES – GARE À PROXIMITÉ IMMÉDIATE – DERNIER ÉTAGE – MAGNIFIQUE TERRASSE D'ENVIRON 61 M²",
+   "prix": 429900,
+   "surface": 100.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "c602e3e180",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGOQBM_-BLdccZXuRUWZofzygblteig5GOjbCFYzRZYBLiNemumO0tyFqL3vmMq_j9zR2w314zPidMnVWcooWH_fwcRcUcr2t2D039WYPrmjIlA",
+   "source": "SeLoger",
+   "titre": "Appartement à vendre Franconville",
+   "prix": 168000,
+   "surface": 51.49,
+   "commune": "Franconville",
+   "cp": "95130",
+   "id": "f1924a6166",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGOUAjodHw3ujmN-S2I2Wj_rWX2I9ts7j_5qjGVv5vP92nhRaRz0X-FCi6qKLyc1bHD7HaUngB1lmUzsvP8nzZJyTY86ZPntwcorMBRd8-K5IVY",
+   "source": "SeLoger",
+   "titre": "Herblay : Beau 2P lumineux 40m² + parking",
+   "prix": 190000,
+   "surface": 40.0,
+   "commune": "Herblay-sur-Seine",
+   "cp": "95220",
+   "id": "5d5b248d60",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGONqtbuk_XpW0RBtYuX8fJ3u3s_F8xgksh3EcJPzmc6LgkZ8lrdXOJnjjI5sYBQ1b05IY_wxeLtqjI6kkfYa9cwOJHzZHi62S3Qe4AFq4gVQ",
+   "source": "SeLoger",
+   "titre": "APPARTEMENT 2 PIÈCES - HERBLAY",
+   "prix": 179000,
+   "surface": 45.21,
+   "commune": "Herblay-sur-Seine",
+   "cp": "95220",
+   "id": "53094fac3f",
+   "premier_vu": "2026-12-21T18:10:31+00:00",
+   "vu": "2026-12-21"
+  },
   {
    "url": "https://www.bienici.com/annonce/ag952031-568578269",
    "source": "Bien'ici",
@@ -4599,7 +4803,7 @@
    "titre": "Seulement sur PAP Vente appartement · Domont (95330) 180.000 € 3 pièces · 68 m² ",
    "id": "e6e856fd07",
    "premier_vu": "2026-12-11T19:49:27+00:00",
-   "vu": "2026-12-14"
+   "vu": "2026-12-21"
   },
   {
    "url": "https://www.bienici.com/annonce/ag757613-566344379",
@@ -11938,6 +12142,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGN1qw8rpjIZakf3roi4TK2QbqTiV7elMfRyNvtCBwEzC7hRSQ3LsVGFuj_MjqiNDhTFlihTsfjOmtIZzgU5KeZssHeXmwtiCLv0SjbFJHdv8-H"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGN8veoJ7OuX1lsm6lK5-nRknzMNqVdlA5OZ5PxfXtltTLq0en9Z1-FcfY_Cou8Khz6_OS6qUF_KiXXap5I0CdD5aGM31lFzmqTeWNd7hg-DSUl"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGN_iLT8RpP7D2u3DQj0PvCN5zq_zgCabeg7GM7HlWqeCkSYFzEPYTRYHBi5O6g-rDFzmj3UQxTKy61B49BzKp_xUdrPmQyF_TRy_cyIT2_tWTU"
     }
    ]
   },
@@ -14333,7 +14545,13 @@
    "cp": "95340",
    "id": "b0e390402d",
    "premier_vu": "2026-11-23T22:42:43+00:00",
-   "vu": "2026-12-21"
+   "vu": "2026-12-21",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61891822"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2166545",
@@ -19718,6 +19936,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGM8ni1ivwzSTsNwth_taJsm9P2IvCyMS2DJTPV2qDaTTum_3I2uSYGYIAmct-MsNuWZ4BF9VG0rxqbTPS8XcjbJu84DdTDnO-iXKFskElnwpKaSA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGOcy7ehqF0-H0M2l_JEg_rEiXSfllFMnUkOURJkrQoIIJugFEMh85aS_Skq8ROXwQVEb1NM_BxxwhOqk2fR3bPWHmXQDcpDx7WIWrttI4Gr8NK"
     }
    ]
   },
@@ -19901,7 +20123,7 @@
    "cp": "95120",
    "id": "9afcb2cfdb",
    "premier_vu": "2026-11-15T20:45:21+00:00",
-   "vu": "2026-12-13",
+   "vu": "2026-12-21",
    "autres": [
     {
      "source": "PAP",
@@ -27774,6 +27996,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFcnYXETcEhCU9IJMj4NYpINPj3MAiGi5ycvlAT6k6D1hOjhnEslF59-tnNmm-CvJDJexRFCCFm0xXUl5ot4qFCYzdypdkt6yX-2bKh8Dg6S3rBCQ"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGOJW3yoF1RH0QXetHaeJvbkNfUMVzc0O4c3WWJiLIv-xZ1LLH6hR1HfJU5ErPxWbT4VC0R-sFxjDg49DQkpzLrRQ83hCeeTN4BGYcXODIZ_SB8"
     }
    ]
   },
@@ -42164,6 +42390,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFc60Y1RVU4FtOElFemkypGokV5ONkkqq7BWxUXtCgysYzYn-sCPBHo2orEP0y8L8S9X90AC9wt8m2XkqYzBcJVXU1MY3MJicvgHS1FdftYNzkB"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGOYIuOnKG1QaIMCj_vMbN9wNeDhH9w9d-qbfU0lSYmedbt3gPZpOkB-ndmwY-LMrtd_v4OGzj-UcYSjQajbRNnjdhLQEUF1HVvG9q2NkrNnrYH"
     }
    ]
   },
