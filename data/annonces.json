@@ -1,6 +1,78 @@
 {
- "maj": "2026-12-22T00:44:17+00:00",
+ "maj": "2026-12-22T07:16:16+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614257",
+   "source": "Bien'ici",
+   "titre": "A 8 MINUTES DU TRAM T2-2 PIECES 43m² avec balcon",
+   "prix": 175000,
+   "surface": 43.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "004d3a2da6",
+   "premier_vu": "2026-12-22T07:16:16+00:00",
+   "vu": "2026-12-22"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614252",
+   "source": "Bien'ici",
+   "titre": "Argenteuil – 3 pièces neuf avec bureau et loggia de 4 m²",
+   "prix": 195000,
+   "surface": 51.0,
+   "commune": "Argenteuil",
+   "cp": "95100",
+   "id": "89fd458503",
+   "premier_vu": "2026-12-22T07:16:16+00:00",
+   "vu": "2026-12-22"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-568767821",
+   "source": "Bien'ici",
+   "titre": "4 pièces neuf de 77 m² avec balcon : 0 € de frais d'agence",
+   "prix": 400000,
+   "surface": 76.0,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "d3d0ffe583",
+   "premier_vu": "2026-12-22T07:16:16+00:00",
+   "vu": "2026-12-22"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-568768469",
+   "source": "Bien'ici",
+   "titre": "5 pièces neuf de 102 m² avec terrasse à Enghien-les-Bains, frais de notaire réduits",
+   "prix": 652000,
+   "surface": 102.0,
+   "commune": "Enghien-les-Bains",
+   "cp": "95880",
+   "id": "cfdff90906",
+   "premier_vu": "2026-12-22T07:16:16+00:00",
+   "vu": "2026-12-22"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/century-21-202_590_27433",
+   "source": "Bien'ici",
+   "titre": "Appartement 2 pièces",
+   "prix": 120000,
+   "surface": 33.88,
+   "commune": "Cormeilles-en-Parisis",
+   "cp": "95240",
+   "id": "5da8d73da1",
+   "premier_vu": "2026-12-22T07:16:16+00:00",
+   "vu": "2026-12-22"
+  },
+  {
+   "prix": 165500,
+   "surface": 54.0,
+   "commune": "Eaubonne",
+   "cp": "95600",
+   "url": "https://www.pap.fr/annonces/-r465000696",
+   "source": "PAP",
+   "titre": "Moins cher sur PAP Vente appartement · Eaubonne (95600) 165.500 € 3 pièces · 54 ",
+   "id": "455736787e",
+   "premier_vu": "2026-12-22T07:16:16+00:00",
+   "vu": "2026-12-22"
+  },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2178911",
    "source": "Bien'ici",
@@ -1755,7 +1827,7 @@
    "cp": "95100",
    "id": "3eca267d6e",
    "premier_vu": "2026-12-17T22:53:15+00:00",
-   "vu": "2026-12-21"
+   "vu": "2026-12-22"
   },
   {
    "url": "https://www.bienici.com/annonce/safti-1-1753945",
@@ -2749,7 +2821,13 @@
    "cp": "95240",
    "id": "4b47d49e5d",
    "premier_vu": "2026-12-16T09:51:51+00:00",
-   "vu": "2026-12-21"
+   "vu": "2026-12-22",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614224"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag773658-567456908",
@@ -4760,6 +4838,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611348"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614238"
     }
    ]
   },
@@ -5350,6 +5432,14 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611350"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614236"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614237"
     }
    ]
   },
@@ -5764,6 +5854,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611596"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619886"
     }
    ]
   },
@@ -5777,7 +5871,7 @@
    "cp": "95160",
    "id": "287d2fcc01",
    "premier_vu": "2026-12-09T16:58:57+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -5786,6 +5880,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611595"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619887"
     }
    ]
   },
@@ -6333,7 +6431,7 @@
    "cp": "95380",
    "id": "92636e76f5",
    "premier_vu": "2026-12-08T14:39:02+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -6342,6 +6440,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611597"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619885"
     }
    ]
   },
@@ -6424,6 +6526,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611629"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619853"
     }
    ]
   },
@@ -6463,7 +6569,7 @@
    "cp": "95360",
    "id": "b28b4411b6",
    "premier_vu": "2026-12-08T10:59:15+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -6472,6 +6578,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611320"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614231"
     }
    ]
   },
@@ -9132,6 +9242,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611430"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619922"
     }
    ]
   },
@@ -9186,6 +9300,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611433"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619925"
     }
    ]
   },
@@ -9276,6 +9394,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGEYZkZrw1_52cpa0-Vzyu282VWar-uKO9hSaI9lrwuYUpTW-tsY1TYH22rgG396yhLMg6rd_4tGq75ifnSkAoOHVOEOy8fPldY_pOU1it3BO5UVA"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619924"
     }
    ]
   },
@@ -9462,6 +9584,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611435"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619927"
     }
    ]
   },
@@ -9516,6 +9642,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611434"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619926"
     }
    ]
   },
@@ -9541,7 +9671,7 @@
    "cp": "95220",
    "id": "d5358d370f",
    "premier_vu": "2026-12-03T02:37:50+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -9582,6 +9712,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611428"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619920"
     }
    ]
   },
@@ -9649,7 +9783,7 @@
    "cp": "95230",
    "id": "9b15ae60bb",
    "premier_vu": "2026-12-03T02:37:50+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -9658,6 +9792,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611321"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614223"
     }
    ]
   },
@@ -10206,6 +10344,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611436"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619928"
     }
    ]
   },
@@ -11023,7 +11165,7 @@
    "cp": "95300",
    "id": "a16953bbda",
    "premier_vu": "2026-11-29T13:22:12+00:00",
-   "vu": "2026-12-20",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "SeLoger",
@@ -11032,6 +11174,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIBMnmV_izSlOAYU9kQP8JnSLXHTgfpgjnL8UCcgVyD-iLJD7rvXwJOpohrQYeLPKNigVE4418LLxJMR4tApTOuMd-bShp32zGZehckY5l8Al1"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGPNgxN0wUiPu8q1PZX9TAH7z5y6kYj9Dnn20yvue1BhroTVXzFdAIW6D3oLwdBv7vpTN65B56vV7k6stTEE7t0paiEzZUyMDp_VpxcFz2efmNh"
     }
    ]
   },
@@ -12220,6 +12366,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611617"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619865"
     }
    ]
   },
@@ -14136,6 +14286,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611340"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614253"
     }
    ]
   },
@@ -14166,6 +14320,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611331"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614239"
     }
    ]
   },
@@ -14209,7 +14367,7 @@
    "cp": "95130",
    "id": "5bfc1183a6",
    "premier_vu": "2026-11-24T07:59:12+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -14226,6 +14384,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611325"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614229"
     }
    ]
   },
@@ -14732,6 +14894,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611418"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619910"
     }
    ]
   },
@@ -14814,6 +14980,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611417"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619909"
     }
    ]
   },
@@ -14896,6 +15066,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611406"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619898"
     }
    ]
   },
@@ -15116,6 +15290,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611429"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619921"
     }
    ]
   },
@@ -15202,6 +15380,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611416"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619908"
     }
    ]
   },
@@ -15288,6 +15470,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611412"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619904"
     }
    ]
   },
@@ -15374,6 +15560,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611403"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619895"
     }
    ]
   },
@@ -15387,7 +15577,7 @@
    "cp": "95300",
    "id": "db8ae22787",
    "premier_vu": "2026-11-21T08:03:28+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -15408,6 +15598,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611326"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614230"
     }
    ]
   },
@@ -15826,6 +16020,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGEZCMeYos9dcxQ8mdAqKnRCn0OSPFJHKmQ8oCtk_QQtcr_YM_pzGudxQHD0ROOotgAp2t-OxVR1V6KjsKntwIoYo9S0V7xawQRPAycC56kaDNm"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619923"
     }
    ]
   },
@@ -15912,6 +16110,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611413"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619905"
     }
    ]
   },
@@ -15998,6 +16200,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611410"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619902"
     }
    ]
   },
@@ -16084,6 +16290,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611408"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619900"
     }
    ]
   },
@@ -16170,6 +16380,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611404"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619896"
     }
    ]
   },
@@ -16256,6 +16470,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611401"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619893"
     }
    ]
   },
@@ -16269,7 +16487,7 @@
    "cp": "95250",
    "id": "33ddcff260",
    "premier_vu": "2026-11-20T08:15:59+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -16342,6 +16560,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611402"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619894"
     }
    ]
   },
@@ -16355,7 +16577,7 @@
    "cp": "95800",
    "id": "b124bde66f",
    "premier_vu": "2026-11-20T08:15:59+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -16424,6 +16646,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611423"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619915"
     }
    ]
   },
@@ -16944,6 +17170,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611409"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619901"
     }
    ]
   },
@@ -17034,6 +17264,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611405"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619897"
     }
    ]
   },
@@ -17131,7 +17365,7 @@
    "cp": "95120",
    "id": "2c5ce46b34",
    "premier_vu": "2026-11-19T08:20:20+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -17208,6 +17442,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977611398"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNCHDI281474977619890"
     }
    ]
   },
@@ -23444,6 +23682,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGEYZkZtTAfds9PrHCzs5d6Z7PUqvMUUWJTeaM57gyuB1_1BPl8nzM1H5fIQBmRSqmcbesyhxD_If7ne6ApxVtspDLSHjcd8wAev7-hxm0C_xl3Vg"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614256"
     }
    ]
   },
@@ -23494,6 +23736,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611342"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614255"
     }
    ]
   },
@@ -23544,6 +23790,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611338"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614249"
     }
    ]
   },
@@ -25520,6 +25770,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611337"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614248"
     }
    ]
   },
@@ -25628,6 +25882,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611352"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614240"
     }
    ]
   },
@@ -28144,6 +28402,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611344"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614260"
     }
    ]
   },
@@ -34698,6 +34960,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGEQ2VHe3GQ-zMoDi_5Bb5Lr69n1svMGaiK58mk7ShiRZYKq2Qf_lFDOXbtgs464_6qLh454VVehjcBTo8T0ljtoNaczIBSrIA-0WKGot2GRd2D"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619854"
     }
    ]
   },
@@ -34886,6 +35152,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGES-PDM-gbLqiv99q8oF-_d4uUUiImo_6rMxjrdVpJW0ygnnY20CavgDYfH6oC6_SXObtv_DrrXewtLC1Ydv6s3fVt0aBt0ggivsgsrREXpJgS"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619855"
     }
    ]
   },
@@ -35154,6 +35424,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611626"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619856"
     }
    ]
   },
@@ -35200,6 +35474,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611625"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619857"
     }
    ]
   },
@@ -35646,6 +35924,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGEYUQsUqRFcPE-N2NmmZ3RvwEsWpqJuDATXA5kRE-uU6X5EBu88DAON-3klNSRUdB-F86K5AyQN4nBui29pa552nfkcyCOLiO2RSNRYpCvUJYG"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619858"
     }
    ]
   },
@@ -35692,6 +35974,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611623"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619859"
     }
    ]
   },
@@ -35746,6 +36032,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611634"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619848"
     }
    ]
   },
@@ -35808,6 +36098,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611339"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614251"
     }
    ]
   },
@@ -46550,6 +46844,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611622"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619860"
     }
    ]
   },
@@ -46774,6 +47072,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611621"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619861"
     }
    ]
   },
@@ -47072,6 +47374,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611633"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619849"
     }
    ]
   },
@@ -47310,6 +47616,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611620"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619862"
     }
    ]
   },
@@ -47472,6 +47782,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611618"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619864"
     }
    ]
   },
@@ -47840,6 +48154,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611616"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619866"
     }
    ]
   },
@@ -47890,6 +48208,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611615"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619867"
     }
    ]
   },
@@ -48060,6 +48382,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611613"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619869"
     }
    ]
   },
@@ -48110,6 +48436,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611614"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619868"
     }
    ]
   },
@@ -48426,6 +48756,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611612"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619870"
     }
    ]
   },
@@ -54863,7 +55197,13 @@
    "cp": "95130",
    "id": "20a8ec8f44",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21"
+   "vu": "2026-12-22",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/iad-france-2184159"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2069637",
@@ -55572,6 +55912,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611611"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619871"
     }
    ]
   },
@@ -55622,6 +55966,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611610"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619872"
     }
    ]
   },
@@ -55730,6 +56078,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611609"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619873"
     }
    ]
   },
@@ -55780,6 +56132,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611608"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619874"
     }
    ]
   },
@@ -55960,6 +56316,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611607"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619875"
     }
    ]
   },
@@ -56493,7 +56853,7 @@
    "cp": "95870",
    "id": "d439697f85",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -56542,6 +56902,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611329"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614234"
     }
    ]
   },
@@ -56709,7 +57073,7 @@
    "cp": "95330",
    "id": "60d5385d9c",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -56746,6 +57110,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611606"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619876"
     }
    ]
   },
@@ -60038,6 +60406,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61880475"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61893676"
     }
    ]
   },
@@ -60120,6 +60492,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61880481"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61893680"
     }
    ]
   },
@@ -60517,7 +60893,7 @@
    "cp": "95100",
    "id": "14edafaefe",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -60554,6 +60930,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611605"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619877"
     }
    ]
   },
@@ -60567,7 +60947,7 @@
    "cp": "95880",
    "id": "5fc3e70922",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -60612,6 +60992,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611324"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614228"
     }
    ]
   },
@@ -60667,7 +61051,7 @@
    "cp": "95120",
    "id": "7ddecde5e1",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -60704,6 +61088,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611604"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619878"
     }
    ]
   },
@@ -60751,7 +61139,7 @@
    "cp": "95880",
    "id": "7e2d9c0120",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -60788,6 +61176,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611631"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619851"
     }
    ]
   },
@@ -60993,7 +61385,7 @@
    "cp": "95170",
    "id": "6955614a69",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -61030,6 +61422,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611603"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619879"
     }
    ]
   },
@@ -63487,7 +63883,7 @@
    "cp": "95000",
    "id": "edeb9efbba",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -63524,6 +63920,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611602"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619880"
     }
    ]
   },
@@ -63537,7 +63937,7 @@
    "cp": "95880",
    "id": "e413461e22",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -63578,6 +63978,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611601"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619881"
     }
    ]
   },
@@ -63645,7 +64049,7 @@
    "cp": "95120",
    "id": "182180689d",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -63682,6 +64086,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611600"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619882"
     }
    ]
   },
@@ -63695,7 +64103,7 @@
    "cp": "95880",
    "id": "eedfc7d0ad",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -63732,6 +64140,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611599"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619883"
     }
    ]
   },
@@ -63745,7 +64157,7 @@
    "cp": "95240",
    "id": "08ea7e6b16",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -63790,6 +64202,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977611598"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNQUPO281474977619884"
     }
    ]
   },
@@ -64821,7 +65237,7 @@
    "cp": "95240",
    "id": "db1da43ea8",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-22",
    "autres": [
     {
      "source": "Bien'ici",
@@ -64862,6 +65278,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977611353"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/mgc-BPEBNFRPI281474977614222"
     }
    ]
   },
