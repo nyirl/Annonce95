@@ -1,6 +1,30 @@
 {
- "maj": "2026-12-25T15:08:49+00:00",
+ "maj": "2026-12-25T20:36:21+00:00",
  "annonces": [
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGUggKvI-QESsX-fzq-0cP7_aiK-LdssARxTaFySYvglS1GCvBbfpj2hOq7Tbf5fWmLSYwBfNmb6Gb-wFP88WepeYo_J_TvK7Vz62FXYAcqkvJt",
+   "source": "SeLoger",
+   "titre": "Charmant F4 lumineux au dernier étage ! Proche gar...",
+   "prix": 140000,
+   "surface": 68.0,
+   "commune": "Montigny-lès-Cormeilles",
+   "cp": "95370",
+   "id": "190fb5123d",
+   "premier_vu": "2026-12-25T20:36:21+00:00",
+   "vu": "2026-12-25"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGUuWa92KGcregXG6wfJb2vdBLAR2dhn-1mdHnOHG4trQZjxGV_viG6CzzuSOkVelyDBGEo9Yjg77pNAisYK7ZuikC0O4aMK9gF01cBkPV3rI6_",
+   "source": "SeLoger",
+   "titre": "Appartement Franconville 2 pièce(s) 47 m2",
+   "prix": 165000,
+   "surface": 47.0,
+   "commune": "Franconville",
+   "cp": "95130",
+   "id": "aabda22ea7",
+   "premier_vu": "2026-12-25T20:36:21+00:00",
+   "vu": "2026-12-25"
+  },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGULYZFXpyzRy8SmtiR5xNEHOCSrHLJ0HN3ySmaLUjxw5d59kdWrzhIZOZ6ztMUoXdMs3fbgR1FsHz5Gto_1ZmouCw2IF5P2TmYv5Io8gDKjB1Y",
    "source": "SeLoger",
@@ -5274,6 +5298,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-569310287"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-569534156"
     }
    ]
   },
@@ -12560,6 +12588,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmo--28ar2YQtKX8Mm2UKcev4jNGIt0sIQ8a0GzQiJA7xetWzP64khQDHscEQBGGPm5CdtYFBh66bh8CjLYj3DSIsZ9X59dd0VNvy1iBcnNGlr"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGUuXQVi4fCb_5E851arwg55I1m5dlA9hJSnfjI3dhUE0mVdZ09Hdf1Bk6zoP6SaAa2mPrHUcS0rOKr6HufMs38TiJrkVP-2OpLBdHuy-sQX-XB"
     }
    ]
   },
@@ -27378,6 +27410,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmo--04Ivaxp76VBv7-OL6sk5W2Cq8hIBgy6kyVffsVkiju_NNhTwJ-9BJ1DmPI2dY7PK02ong5ckkqiSM_bqk8Fx6_tsBiNVZTfi2OoqmnN6w"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGUwmphUyMzRl8xXcgg9Tc2AZ3hfntZHRlzMBFiKWda7qH_wK462VZ9A4MGE9wPZwNZkC5oQWAQ_zrxBYF0ORqwWmXP7lUwBUt_RB5h0hvj1gqU"
     }
    ]
   },
@@ -34789,7 +34825,13 @@
    "cp": "95130",
    "id": "550adffa50",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-25",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGUizp_Ziecl0KuLFnhatl78pM7AtKx2dTfqbT8xcD9SD9ZIOp92bK-JbrWguwKh3aNqWQeJWn-pGSu3EchJUNj4Y7qTOUVZ0fLQuWI5Pu4l_9N"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2139610",
@@ -34892,6 +34934,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGP6EVYZ4fLehsJwtJTUyypkHMmfdFj-u1jJLbBUelDvVxxLNyoOmP6tbdpwG6qdOlZyWCTiq9ALlUOpllGU9LvXdtw_oLEnwxqVKMURaFI3m2X"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGUklywNSTChom20f0_yjaPfTd7SoRJuHmT1e-GdkDYOBdIAf4x3fm6ffU20K1O4TRrI4Q12dlNrkvnvKhBKeyzyDqx0j_TWoFGkU0VSny9Ra3h"
     }
    ]
   },
@@ -41218,6 +41264,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFmo--2649sytzkBbc5qglttb9MQHa_1DoWah0Nk186FgD9qYJySGMaZg_FxcML0AdYCm2Oq5bfL3CStF3v5X84r_g7uy0RcztsQhnKXr209Taw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGUvft2caTNeVq_XHCrfCKJLjH0E_ojFpO3VjTw9AmZegaxPZfQXJyzRBuoilUDbBXzxqNBAoLhYsTRpYrxCJaAiHoK6on_ANX5tsdKGNztSzHr"
     }
    ]
   },
