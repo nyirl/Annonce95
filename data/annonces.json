@@ -1,6 +1,30 @@
 {
- "maj": "2026-12-26T18:36:53+00:00",
+ "maj": "2026-12-26T22:24:11+00:00",
  "annonces": [
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGV9bMa-dLmmkSDYweVMC04OX0ZVCdNL-V_1vOCDbOeubNMYCEcySaJPu7S5uewVuP5XGAR67JfgokXBvU3auFrqrEEo3wKrE3A5MoOvx_3US1HpA",
+   "source": "SeLoger",
+   "titre": "PONTOISE - Appartement 3 pces, 63,54 m² - Dernier ...",
+   "prix": 190000,
+   "surface": 63.54,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "988840a5f9",
+   "premier_vu": "2026-12-26T22:24:11+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGV-qAwq6VTzucSh3uAngni7OlcYXV0OxoqTgJQWVsGUDZRBtNpiW_e8og5_WHuSejhf3C4GUHOnwFIG-nrfdSssRDQdkJBmonmWKg0XdPwim4",
+   "source": "SeLoger",
+   "titre": "Appartement À Vendre",
+   "prix": 178500,
+   "surface": 45.27,
+   "commune": "Taverny",
+   "cp": "95150",
+   "id": "cf2051f057",
+   "premier_vu": "2026-12-26T22:24:11+00:00",
+   "vu": "2026-12-26"
+  },
   {
    "url": "https://www.bienici.com/annonce/laforet-immo-facile-4174618",
    "source": "Bien'ici",
@@ -12431,11 +12455,15 @@
    "cp": "95130",
    "id": "64421f2ee4",
    "premier_vu": "2026-12-02T06:30:06+00:00",
-   "vu": "2026-12-20",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGHMl-BCubOCIqOI843Z2f491fIqlrXDElFCnHzEu4-kv6p1GsnJ5FmyEIy5apBuuos--7btj01AM1Jh6gByXoD5-Ap--BURVxn5i_yq6yN6qHk"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGV15pR5vg4xRkhTYoQf-r8pP3uwfUTLtOHMEQHwR2x3nuTWF4IM_SNEfzPPCVqXD6eOh6VE-m9SbciSFgRh5yGJneTgBKSMEB-fJUpqSYy9LhIfg"
     }
    ]
   },
@@ -14336,6 +14364,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGV6qKfZBWZeTJqqr9AFjhNe_UNSJWHVffpF8sDeHn0-EA86QtJv0nnsQT4bvld4HSxw-E6Q7bATRceBYi4J7_ifDLtRBj_w-VyENPFRCxUKGr_"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGV91Lc2dMaaWhEHM4h5Xa22bwoQy1d-p-lO5DCOUKDlux39BLBVrTkvEha_fwcq0-qIQEMPpGKuhu3C-PeLAaCHTP_-xN81W9S8rqKXBdsoyWZ"
     }
    ]
   },
@@ -23563,7 +23595,7 @@
    "cp": "95250",
    "id": "194f824491",
    "premier_vu": "2026-11-14T17:13:12+00:00",
-   "vu": "2026-12-20",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "SeLoger",
@@ -23632,6 +23664,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGIPbAnlg2kIpzUpydre27xwgLJDoZsEaT6Im2eTNByhUvgyMYnx4oLsW6He6kEMFRauEWBOzGZzZwnirtNvEsaeU5njYz4gblLGWtvx71Jd0-o"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGV9bMa85rQI-OcY6X9Nut_VyJ6VsPFQup1BjKWFXciEy8Pnz9merDp8EXyMuc_JvB26KAfq_d7fozHSOBXv5qnQfDUnRUh58y-e_Yl4j6KYLW69g"
     }
    ]
   },
@@ -26840,6 +26876,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFo0gG1prqsMqxpRow7SaUYE8Arq4YtndL2IwfrZIZ_kc7l_QJLojQvCWrdU1urBSp4dWun6G8VWSiRwyOFkgFqBc6U8cSdLiQDPdLMvi_6bmTS"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGV_LaHY5Nq6tbTgWU-Ir5xlTsi2A8TdIrYntJN3pAGY1eiJeovwH_-gHrPSVuOmicDwX_OjXrKT9HBhQLJHIXZjjf0_0lSyoMtkkI8yQUqSPGc"
     }
    ]
   },
