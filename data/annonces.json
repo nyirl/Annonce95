@@ -1,6 +1,150 @@
 {
- "maj": "2026-12-26T00:32:42+00:00",
+ "maj": "2026-12-26T06:35:48+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-569594567",
+   "source": "Bien'ici",
+   "titre": "T2 - Louvres",
+   "prix": 184000,
+   "surface": 42.0,
+   "commune": "Louvres",
+   "cp": "95380",
+   "id": "04fa3da3cc",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-569594108",
+   "source": "Bien'ici",
+   "titre": "T2 - Eaubonne",
+   "prix": 220000,
+   "surface": 43.0,
+   "commune": "Eaubonne",
+   "cp": "95600",
+   "id": "b2c8497d37",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-569596655",
+   "source": "Bien'ici",
+   "titre": "T3 - Bezons",
+   "prix": 236000,
+   "surface": 58.0,
+   "commune": "Bezons",
+   "cp": "95870",
+   "id": "cfb4fafa65",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-569594123",
+   "source": "Bien'ici",
+   "titre": "T3 - Eaubonne",
+   "prix": 318000,
+   "surface": 65.0,
+   "commune": "Eaubonne",
+   "cp": "95600",
+   "id": "714316bba8",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-568983149",
+   "source": "Bien'ici",
+   "titre": "T3 - La Frette-sur-Seine",
+   "prix": 331000,
+   "surface": 66.0,
+   "commune": "La Frette-sur-Seine",
+   "cp": "95530",
+   "id": "cd73ec11c7",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-568984385",
+   "source": "Bien'ici",
+   "titre": "T4 - Ermont",
+   "prix": 333000,
+   "surface": 76.0,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "47a788a810",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-568985564",
+   "source": "Bien'ici",
+   "titre": "T2 - Enghien-les-Bains",
+   "prix": 374000,
+   "surface": 51.0,
+   "commune": "Enghien-les-Bains",
+   "cp": "95880",
+   "id": "f05aa26a2f",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/century-21-202_592_27702",
+   "source": "Bien'ici",
+   "titre": "Appartement 2 pièces",
+   "prix": 162000,
+   "surface": 40.3,
+   "commune": "Sannois",
+   "cp": "95110",
+   "id": "57fdb449da",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/century-21-202_2168_680593",
+   "source": "Bien'ici",
+   "titre": "Appartement 1 pièces",
+   "prix": 180500,
+   "surface": 37.21,
+   "commune": "L'Isle-Adam",
+   "cp": "95290",
+   "id": "255a0c44cc",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGU5CEBRZhlzodQ1GzpjRpi3kmmerUZvyBrjP_1UGgeKitfChEoLso7iqhQ65Th4g39flGPUd-IA9yHBA9lAyO7PBsNXKR8DEUYjQewy8u2IRTm",
+   "source": "SeLoger",
+   "titre": "SAINT-OUEN-L'AUMÔNE – BEAU 3 PIÈCES EN DUPLEX AVEC...",
+   "prix": 185000,
+   "surface": 61.7,
+   "commune": "Saint-Ouen-l'Aumône",
+   "cp": "95310",
+   "id": "529a7b0cad",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "prix": 199900,
+   "surface": 77.0,
+   "commune": null,
+   "cp": null,
+   "url": "https://www.pap.fr/annonces/-r465901755",
+   "source": "PAP",
+   "titre": "Seulement sur PAP Vente appartement · Cergy (95) 199.900 € 3 pièces · 77 m² Voir",
+   "id": "f2c368bf76",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGU_5XioeuyVI5KtUoUL_zizoAVTW-90tLAl--fcAwjG8oo2ImRhHqhya13hwS309ijbHivkigNdGOKkYq9YaVaeC7zVqeI0FgmvykReHnwprlL",
+   "source": "SeLoger",
+   "titre": "APPARTEMENT 2 PIÈCES - FRANCONVILLE",
+   "prix": 179000,
+   "surface": 38.69,
+   "commune": "Franconville",
+   "cp": "95130",
+   "id": "040e4b26af",
+   "premier_vu": "2026-12-26T06:35:48+00:00",
+   "vu": "2026-12-26"
+  },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGUggKvI-QESsX-fzq-0cP7_aiK-LdssARxTaFySYvglS1GCvBbfpj2hOq7Tbf5fWmLSYwBfNmb6Gb-wFP88WepeYo_J_TvK7Vz62FXYAcqkvJt",
    "source": "SeLoger",
@@ -785,7 +929,7 @@
    "cp": "95000",
    "id": "0df13b3ed6",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-569064935",
@@ -797,7 +941,7 @@
    "cp": "95000",
    "id": "daa1d20787",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-550944008",
@@ -809,7 +953,7 @@
    "cp": "95200",
    "id": "0bdb947eb2",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-530625221",
@@ -821,7 +965,7 @@
    "cp": "95110",
    "id": "dfa9571241",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-556123655",
@@ -833,7 +977,7 @@
    "cp": "95160",
    "id": "13096d6d6e",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-568051154",
@@ -845,7 +989,7 @@
    "cp": "95100",
    "id": "643d74d569",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-556748903",
@@ -857,7 +1001,7 @@
    "cp": "95100",
    "id": "0e98b66fc2",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-536502326",
@@ -869,7 +1013,7 @@
    "cp": "95600",
    "id": "62362f07a3",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-525536885",
@@ -881,7 +1025,7 @@
    "cp": "95110",
    "id": "6f49b4a44d",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-520811354",
@@ -893,7 +1037,7 @@
    "cp": "95130",
    "id": "eea218dd50",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-568043348",
@@ -905,7 +1049,7 @@
    "cp": "95310",
    "id": "53f65b20cf",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-541091936",
@@ -917,7 +1061,7 @@
    "cp": "95870",
    "id": "3f6e4dd06c",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-552747878",
@@ -929,7 +1073,7 @@
    "cp": "95170",
    "id": "a7c9e22124",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag942352-549861797",
@@ -941,7 +1085,7 @@
    "cp": "95880",
    "id": "1cacc7205d",
    "premier_vu": "2026-12-24T20:26:47+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGTquAgCEIaOJ4IqVEFw565NAbuidpjjs14ZKd5pRjThTyXcL4NEk5le3OGrOx3jgWuWl2vJyzYirEatIDFRiKGgv0qcAmADyb1TH65nw5rCAVy",
@@ -965,7 +1109,7 @@
    "cp": "95290",
    "id": "4cd8636346",
    "premier_vu": "2026-12-24T14:45:44+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/netty-company54396zsr-appt-47826",
@@ -977,7 +1121,7 @@
    "cp": "95550",
    "id": "0e15c13899",
    "premier_vu": "2026-12-24T14:45:44+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/netty-company53814uli-appt-12789",
@@ -989,7 +1133,7 @@
    "cp": "95210",
    "id": "89f7e4f27d",
    "premier_vu": "2026-12-24T14:45:44+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2184734",
@@ -1001,7 +1145,7 @@
    "cp": "95870",
    "id": "afb15dfd82",
    "premier_vu": "2026-12-24T14:45:44+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGTOtpu6LeEZdBhX2-o3s16UB69-5os4U7qQD_YZP0vnu2pajtowB-TMa6FIP2zoBXk6K54u8LrfYLZAimO3JYPmAg7JlI6_3GAJfA3C_nTB7RC",
@@ -1109,7 +1253,7 @@
    "cp": "95380",
    "id": "945c7d84a9",
    "premier_vu": "2026-12-24T10:39:18+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/immo-facile-61852541",
@@ -1121,7 +1265,7 @@
    "cp": "95260",
    "id": "3f33d4bbe9",
    "premier_vu": "2026-12-24T10:39:18+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/immo-facile-61405074",
@@ -1133,7 +1277,7 @@
    "cp": "95270",
    "id": "a99a55e544",
    "premier_vu": "2026-12-24T10:39:18+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT1152-2655",
@@ -1169,7 +1313,7 @@
    "cp": "95270",
    "id": "056eda17e9",
    "premier_vu": "2026-12-24T10:39:18+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/immo-facile-61818968",
@@ -1181,7 +1325,7 @@
    "cp": "95350",
    "id": "ad194a046f",
    "premier_vu": "2026-12-24T10:39:18+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/immo-facile-60968018",
@@ -1193,7 +1337,7 @@
    "cp": "95270",
    "id": "76fc0b01df",
    "premier_vu": "2026-12-24T10:39:18+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-1987407",
@@ -1277,7 +1421,7 @@
    "cp": "95200",
    "id": "8dffc350cf",
    "premier_vu": "2026-12-24T06:59:32+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGSssrMDW-wo83wxJFSH54Iw_W2Dw9oNqeYMNJ8bHfLnrhzOeLBoUwvcYCIKMYlUz7l-tFmv32a4QY572HAsJsfTA4Cr6PcQbQwDHBpMNgoRMpL",
@@ -1343,7 +1487,7 @@
    "cp": "95480",
    "id": "1ec498b0e5",
    "premier_vu": "2026-12-24T00:45:43+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2184621",
@@ -1355,7 +1499,7 @@
    "cp": "95380",
    "id": "2f9ef3cc2d",
    "premier_vu": "2026-12-24T00:45:43+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag595428-569175569",
@@ -1367,7 +1511,7 @@
    "cp": "95400",
    "id": "af573b0247",
    "premier_vu": "2026-12-23T20:25:37+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/laforet-immo-facile-53079085",
@@ -1397,7 +1541,7 @@
    "cp": "95880",
    "id": "45afb03706",
    "premier_vu": "2026-12-23T20:25:37+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/apimo-87751470",
@@ -1409,7 +1553,7 @@
    "cp": "95310",
    "id": "9a59814fc9",
    "premier_vu": "2026-12-23T20:25:37+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/apimo-87751058",
@@ -1439,7 +1583,7 @@
    "cp": "95100",
    "id": "3254603e7f",
    "premier_vu": "2026-12-23T20:25:37+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/mgc-BPEBNCYAL281474977620290",
@@ -1451,7 +1595,7 @@
    "cp": "95280",
    "id": "c0c930c5d2",
    "premier_vu": "2026-12-23T20:25:37+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/mgc-BPEBNCYAL281474977620292",
@@ -1463,7 +1607,7 @@
    "cp": "95100",
    "id": "4b2d6e3cc2",
    "premier_vu": "2026-12-23T20:25:37+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/era-2-61900319",
@@ -2925,7 +3069,13 @@
    "cp": "95360",
    "id": "6e0e6c696f",
    "premier_vu": "2026-12-21T08:20:43+00:00",
-   "vu": "2026-12-23"
+   "vu": "2026-12-26",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-569594438"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag773658-567448388",
@@ -6375,7 +6525,13 @@
    "cp": "95870",
    "id": "0c46ccfee0",
    "premier_vu": "2026-12-14T06:29:33+00:00",
-   "vu": "2026-12-15"
+   "vu": "2026-12-26",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-568987889"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag773658-566627780",
@@ -6921,7 +7077,13 @@
    "cp": "95320",
    "id": "843c5d9ca2",
    "premier_vu": "2026-12-12T10:34:52+00:00",
-   "vu": "2026-12-15"
+   "vu": "2026-12-26",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-568984658"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag773658-565916993",
@@ -7415,7 +7577,7 @@
    "cp": "95360",
    "id": "83e8b61625",
    "premier_vu": "2026-12-11T19:49:27+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -9915,7 +10077,7 @@
    "cp": "95380",
    "id": "78cd801cf2",
    "premier_vu": "2026-12-05T12:14:01+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -9933,7 +10095,7 @@
    "cp": "95190",
    "id": "2403b6f105",
    "premier_vu": "2026-12-05T12:14:01+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -10161,7 +10323,7 @@
    "cp": "95370",
    "id": "3009d81492",
    "premier_vu": "2026-12-04T22:44:14+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -10771,7 +10933,7 @@
    "titre": "Seulement sur PAP Vente appartement · Eaubonne (95600) 185.000 € 2 pièces · 50 m",
    "id": "58dba4169d",
    "premier_vu": "2026-12-04T04:31:54+00:00",
-   "vu": "2026-12-17"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzksInQiOjYwMzAsInMiOjUxfQAzAAAAAAFsjrlcQuUMUhbsgugyUEVXMygchywXbxQhxpu8I5JbbheSSgZQ22Wh9X1vZiQdzAoUWXlpVtRJsfQnKWqX2lHrCGFMB3uzmrdAjgk5cC8a4qvG",
@@ -11053,7 +11215,7 @@
    "cp": "95120",
    "id": "164ecd54b8",
    "premier_vu": "2026-12-03T02:37:50+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -11119,7 +11281,7 @@
    "cp": "95100",
    "id": "4a32c6e5a5",
    "premier_vu": "2026-12-03T02:37:50+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -11185,7 +11347,7 @@
    "cp": "95540",
    "id": "c18ef9f626",
    "premier_vu": "2026-12-03T02:37:50+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -11419,7 +11581,7 @@
    "cp": "95000",
    "id": "eb4087f996",
    "premier_vu": "2026-12-03T02:37:50+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -11485,7 +11647,7 @@
    "cp": "95150",
    "id": "9c047f48e7",
    "premier_vu": "2026-12-03T02:37:50+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -11551,7 +11713,7 @@
    "cp": "95220",
    "id": "d5358d370f",
    "premier_vu": "2026-12-03T02:37:50+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -12073,7 +12235,7 @@
    "cp": "95160",
    "id": "34867962b2",
    "premier_vu": "2026-12-01T08:52:52+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -15673,7 +15835,7 @@
    "cp": "95300",
    "id": "6af1352f04",
    "premier_vu": "2026-11-24T07:59:12+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -16139,7 +16301,7 @@
    "cp": "95190",
    "id": "7cd5ca4d67",
    "premier_vu": "2026-11-22T07:49:14+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -16233,7 +16395,7 @@
    "cp": "95210",
    "id": "9ef398fd6b",
    "premier_vu": "2026-11-22T07:49:14+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -16323,7 +16485,7 @@
    "cp": "95190",
    "id": "1a6118ee15",
    "premier_vu": "2026-11-22T07:49:14+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -16555,7 +16717,7 @@
    "cp": "95380",
    "id": "89e194ae96",
    "premier_vu": "2026-11-21T08:03:28+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -16649,7 +16811,7 @@
    "cp": "95100",
    "id": "adc8c60437",
    "premier_vu": "2026-11-21T08:03:28+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -16747,7 +16909,7 @@
    "cp": "95380",
    "id": "ea53b33953",
    "premier_vu": "2026-11-21T08:03:28+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -16845,7 +17007,7 @@
    "cp": "95380",
    "id": "ad56751022",
    "premier_vu": "2026-11-21T08:03:28+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -17249,7 +17411,7 @@
    "cp": "95250",
    "id": "56950f36f1",
    "premier_vu": "2026-11-20T08:15:59+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "SeLoger",
@@ -17407,7 +17569,7 @@
    "cp": "95120",
    "id": "3863b8f696",
    "premier_vu": "2026-11-20T08:15:59+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -17505,7 +17667,7 @@
    "cp": "95280",
    "id": "4c32542567",
    "premier_vu": "2026-11-20T08:15:59+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -17599,7 +17761,7 @@
    "cp": "95800",
    "id": "6f6a494b30",
    "premier_vu": "2026-11-20T08:15:59+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -17697,7 +17859,7 @@
    "cp": "95250",
    "id": "5989bad84d",
    "premier_vu": "2026-11-20T08:15:59+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -17795,7 +17957,7 @@
    "cp": "95280",
    "id": "dc60f0f518",
    "premier_vu": "2026-11-20T08:15:59+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -17893,7 +18055,7 @@
    "cp": "95250",
    "id": "33ddcff260",
    "premier_vu": "2026-11-20T08:15:59+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -17991,7 +18153,7 @@
    "cp": "95800",
    "id": "b124bde66f",
    "premier_vu": "2026-11-20T08:15:59+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -18503,7 +18665,7 @@
    "cp": "95480",
    "id": "bc64a6b777",
    "premier_vu": "2026-11-19T08:20:20+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -18605,7 +18767,7 @@
    "cp": "95120",
    "id": "4d5656357f",
    "premier_vu": "2026-11-19T08:20:20+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -18787,7 +18949,7 @@
    "cp": "95120",
    "id": "2c5ce46b34",
    "premier_vu": "2026-11-19T08:20:20+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -23551,7 +23713,7 @@
    "cp": "95870",
    "id": "89ee93a420",
    "premier_vu": "2026-11-14T10:38:55+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -23603,7 +23765,7 @@
    "cp": "95250",
    "id": "638beb8570",
    "premier_vu": "2026-11-14T10:38:55+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -23629,7 +23791,7 @@
    "cp": "95480",
    "id": "6a3c7f3676",
    "premier_vu": "2026-11-14T10:38:55+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -26151,7 +26313,7 @@
    "cp": "95260",
    "id": "d80307369e",
    "premier_vu": "2026-11-08T01:28:57+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -36011,7 +36173,7 @@
    "cp": "95120",
    "id": "9d0346806c",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -36053,7 +36215,7 @@
    "cp": "95380",
    "id": "7129f80947",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -36091,7 +36253,7 @@
    "cp": "95250",
    "id": "7328110403",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -36741,7 +36903,7 @@
    "cp": "95320",
    "id": "d55c1fcb3e",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -36787,7 +36949,7 @@
    "cp": "95190",
    "id": "9a71f80ccc",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -40891,7 +41053,7 @@
    "cp": "95400",
    "id": "00698e775c",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-26"
   },
   {
    "url": "https://www.bienici.com/annonce/ag340369-544686656",
@@ -48749,7 +48911,7 @@
    "cp": "95300",
    "id": "4a0c997d26",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -55967,7 +56129,7 @@
    "cp": "95240",
    "id": "286084929b",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -56055,7 +56217,7 @@
    "cp": "95320",
    "id": "f03b890e22",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -56209,7 +56371,7 @@
    "cp": "95120",
    "id": "8831ce57f5",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -56305,7 +56467,7 @@
    "cp": "95280",
    "id": "4dd81ac80f",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -56781,7 +56943,7 @@
    "cp": "95300",
    "id": "1ec2bb2fd4",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -57163,7 +57325,7 @@
    "cp": "95100",
    "id": "00bcf4a299",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -59973,7 +60135,7 @@
    "cp": "95210",
    "id": "29619bd798",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -60063,7 +60225,7 @@
    "cp": "95230",
    "id": "debc0146e6",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -60741,7 +60903,7 @@
    "cp": "95120",
    "id": "ab1de2f2e4",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -60957,7 +61119,7 @@
    "cp": "95240",
    "id": "59a7b47fcf",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -64211,7 +64373,7 @@
    "cp": "95870",
    "id": "375b3dd7a3",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
