@@ -1,6 +1,78 @@
 {
- "maj": "2026-12-26T13:40:51+00:00",
+ "maj": "2026-12-26T18:36:53+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/laforet-immo-facile-4174618",
+   "source": "Bien'ici",
+   "titre": "PUISEUX-EN-FRANCE - Appartement deux chambres avec jardin et parking",
+   "prix": 208000,
+   "surface": 76.82,
+   "commune": "Puiseux-en-France",
+   "cp": "95380",
+   "id": "cddb6993ad",
+   "premier_vu": "2026-12-26T18:36:53+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVoTNxh5w5t-Rp1idv3UZOZCz4BlNGeEtkSK01oi8sedvTuGPiVC0Hdr9_naHnBo7YjDb49HwTqN9jS6IU7hspmjGlqd_-m0DxjZJ0EYfoBN0z_g",
+   "source": "SeLoger",
+   "titre": "Appartement FRANCONVILLE - 2 pièce(s) - 47 m2",
+   "prix": 185000,
+   "surface": 46.6,
+   "commune": "Franconville",
+   "cp": "95130",
+   "id": "28a1f18bd5",
+   "premier_vu": "2026-12-26T18:36:53+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVwh5zQFZfbrK0fPCCbt8_c8A5VyKp7ueTu7ihKcM7PblyJsAOgTuf5D6DWx9JfhgLXwdUu1T_XCU9YVlJNmpiqQOg5e7vB2BHL9gjd6kyu4ZQ",
+   "source": "SeLoger",
+   "titre": "Fini le loyer, TVA 5,5 % – T2 neuf 39 m² – Pontois...",
+   "prix": 198692,
+   "surface": 40.0,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "74104f4d08",
+   "premier_vu": "2026-12-26T18:36:53+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVy_2_Bfqnxa8Mr1xMQ39ey5_SieGSIkPlwqe9GVFpQdBZ268c4wq_MaVJZdyR2tHA48DLHW98TPC_Tfw7gN6nBwgmIk8l3Imc4iHKUB4O6PUROQ",
+   "source": "SeLoger",
+   "titre": "T2 de 48 m² avec balcon et parking – Résidence Le ...",
+   "prix": 200000,
+   "surface": 48.0,
+   "commune": "Osny",
+   "cp": "95520",
+   "id": "2f45a62ab5",
+   "premier_vu": "2026-12-26T18:36:53+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVy_2_CyoPdhGn6Yc0EHru4U1tR5pY3fSr8PVglcKd5X-jcURWxbOBJlLskMcbvWWSUN_iYTV8yQ5lj3Qy8ZaU5q8HwOLVseA6KJ9qJehl3pb9rw",
+   "source": "SeLoger",
+   "titre": "Beau F2",
+   "prix": 185000,
+   "surface": 48.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "f667ef7441",
+   "premier_vu": "2026-12-26T18:36:53+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVz7BgaW_FkFPYQrjUXUznemRUGppZvrBiZlwTML8HjxYQvyYhRsjKNd96lfbG_vbyQHIyxNU8hEelQtUlznnZfeT-a8tOYcApBuBdQhSCDxj4",
+   "source": "SeLoger",
+   "titre": "Appartement à vendre Le Plessis-Bouchard",
+   "prix": 179000,
+   "surface": 56.61,
+   "commune": "Le Plessis-Bouchard",
+   "cp": "95130",
+   "id": "ac88e6994e",
+   "premier_vu": "2026-12-26T18:36:53+00:00",
+   "vu": "2026-12-26"
+  },
   {
    "prix": 150000,
    "surface": 38.0,
@@ -12342,6 +12414,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGKuDquFtIZwt6XUXX4-JyNpSMelwkNExmX1a97FE0PCCsBT5eRKuDJhi602ftOKvwcD6yfN_O_s_XLSyoZervgYlizUe-K4R4ltZBOS61VpFfa"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVoTNxdLBu9Jl4LJ2p813heEcn1n6l-2QZTcFpPkPnEC1G57UctVaDIL2zUFftiObNOFDwU29kuD3joo7aZxJDQB3fTLhSaXDVwWuY0c1grAegag"
     }
    ]
   },
@@ -14256,6 +14332,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGViFced_ZnaHsY0P8JOwoSkTMUc-UUR7PwtMFq2kwHfHls9K3487x4Pwlo0zCKpoEho9VVjED0BuCQ30Ws-3iNe7o5S1Isa3we7mLJsvwCbUmW"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGV6qKfZBWZeTJqqr9AFjhNe_UNSJWHVffpF8sDeHn0-EA86QtJv0nnsQT4bvld4HSxw-E6Q7bATRceBYi4J7_ifDLtRBj_w-VyENPFRCxUKGr_"
     }
    ]
   },
@@ -15202,6 +15282,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGNGOjdRYug8Z-jPycCyjjiuiLH13GTNrDnDPPlF363GblKW8_89zBNun66I-Ak4ustW1Vvmu5XNcctP6pZT25smBHSvFGVdd86YVqGEAykvH4RpA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVtnfjbdIWCyxPz8Lpj5N7op0lY5d88WQxlnpyLcjO1MHjgy3lfKczJb1afB6YstFXoLjCEkvL3eJZpoFOR6KrRfSOWyjFeCB1W2IBvIc_lvXy"
     }
    ]
   },
@@ -33974,6 +34058,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFn-Ht2H_MoXzwAdnrbySuiq1JtzjvbERm0L4orTwvOGP4FmB2CPR3VnMV-K0btLtluIDvPSMwbDqVdNwMhkSygidopCvAwqTOEZbLPTJJCLru9"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVsUdelncVOuiIt9JHhxGFsOjnT_sPXI3McfBV2eOWs70kuK-DL_7_F6pzhhyHy-MnNMyguVs11_a1coVlyRVcAoslSLbLQpzTx8gvD2fQXt2o"
     }
    ]
   },
@@ -38186,6 +38274,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwNzcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFostSP1eFHuizLfZv65rhKWnq9RE-Ao3XXYw355ZgsAxNzzjnIBohltXOBgzCNZb2PBgSHKy0EgDd_Z1KqRyiT4_46dD2DhMxCAC1h2od1BIG2"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGV6qKfaq4CZ2rRo-MOLTymowDN10NfmXEYIGY-lJCfx-gAooFaRi2UXoSEx8M4LjMeTstuX5UoLOl1HCWCB9EejwcUcazhkpH23gMMFDsssm8E"
     }
    ]
   },
