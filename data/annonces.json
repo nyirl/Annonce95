@@ -1,6 +1,42 @@
 {
- "maj": "2026-12-26T10:16:55+00:00",
+ "maj": "2026-12-26T13:40:51+00:00",
  "annonces": [
+  {
+   "prix": 150000,
+   "surface": 38.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "url": "https://www.pap.fr/annonces/-r463201388",
+   "source": "PAP",
+   "titre": "Seulement sur PAP Vente appartement · Deuil-la-Barre (95170) 150.000 € 2 pièces ",
+   "id": "b92480cdb4",
+   "premier_vu": "2026-12-26T13:40:51+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGU32OVfW_wXd0NYcouxBOzfgF23GnON3gOIfoXC-sAY5psxJKYOYe2y7ItiMcyRJW-Smz2E9LKBur0E48RTyhT9PC33DHDFOt7OBOyjCTCTjN8",
+   "source": "SeLoger",
+   "titre": "Appartement F3 à 2 pas de la gare de Cergy Saint C...",
+   "prix": 169900,
+   "surface": 66.71,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "0c36d06ce8",
+   "premier_vu": "2026-12-26T13:40:51+00:00",
+   "vu": "2026-12-26"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVm0zSenXr-6SKEq0AWNUf66GqmyCG3IZtVYCGC9p7vNLhEmLmn9D3zftviNCQQs8_byNVyPng5dBzPn59AfQoelRqV_c2p-XjXHn23HhVL4Vh",
+   "source": "SeLoger",
+   "titre": "Appartement 67 m2 - 2 chambres - parking couvert",
+   "prix": 189000,
+   "surface": 67.5,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "efd5300afd",
+   "premier_vu": "2026-12-26T13:40:51+00:00",
+   "vu": "2026-12-26"
+  },
   {
    "url": "https://www.bienici.com/annonce/adapt-immo-3011439705",
    "source": "Bien'ici",
@@ -3869,7 +3905,13 @@
    "cp": "95240",
    "id": "8107df01bf",
    "premier_vu": "2026-12-19T09:24:36+00:00",
-   "vu": "2026-12-19"
+   "vu": "2026-12-26",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-569636102"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag773658-568154021",
@@ -5115,7 +5157,7 @@
    "cp": "95160",
    "id": "b421aea08d",
    "premier_vu": "2026-12-16T19:45:36+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -5128,6 +5170,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-569491922"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-569643266"
     }
    ]
   },
@@ -5219,7 +5265,7 @@
    "cp": "95120",
    "id": "ae938e4a12",
    "premier_vu": "2026-12-16T19:45:36+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -5232,6 +5278,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-569489144"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-569642042"
     }
    ]
   },
@@ -5439,7 +5489,7 @@
    "cp": "95170",
    "id": "ab5f63fc76",
    "premier_vu": "2026-12-16T14:34:45+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-26",
    "autres": [
     {
      "source": "Bien'ici",
@@ -5456,6 +5506,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-569472821"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-569633252"
     }
    ]
   },
@@ -13572,6 +13626,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGTPAhLSbg3mFu-ncTaN2umOPv6xeiErpEjqHVC77KQrEiivLghJEgVaW0xlU76Ls_H6OKp6OM_RIVWRRo2DMaKB4Rl8np6_8jGQyLLayCyYA"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVjr9g697En25zSf0oCj_UfyGCWI3xkfLvj5BJLuZ6RoQtfCQ29ddq9N07O2gFo5B7qtv2mv1MsUnZenn5AkQVf9IJIJBrbsE7pyr9FSogDsyy"
     }
    ]
   },
@@ -14194,6 +14252,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGT4wTMO9m115i6MBOez7yWUe7TW_exwvLJhyKW7LRiONqQR9zR5bj_WiSmCgZYx5Xwo7u9ErSldbynfs5oYETv5wIib-A8w0qtsvJm87PdyTp-"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGViFced_ZnaHsY0P8JOwoSkTMUc-UUR7PwtMFq2kwHfHls9K3487x4Pwlo0zCKpoEho9VVjED0BuCQ30Ws-3iNe7o5S1Isa3we7mLJsvwCbUmW"
     }
    ]
   },
@@ -14824,6 +14886,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGTPAhLQrwZjZuoGKefvbRO16DbuMAIBbdH5oIQAPo39CI-hB8k95H5U_0yghnx8Kw4wNf0o3BvWuCy2SbQXTlcbRxnSUgCJ39rRh258sAF7g"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGViFceceWlfR5R-JdAEnwufYT3K8rRzsMgrMU8uW2IYGt_WMqnHE5PR8OlgyUz6ZmcILJ4a7ZE0pFWwOw8BNltwNMSYxPU1oXn68yc0BUPnC9H"
     }
    ]
   },
@@ -21660,6 +21726,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGSt1sLgz7pTFyU9W_4cOccOdYboHvNsVcdBk1q56mv5WpfP-8UAPWSd0yIW2YvvBZylJ0S4oR3PLdXHJwtmdWyKmjun_jAxAEB-oTvX-n8FRgx"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVm0zSdA6VhRfuBgWxvNOTJ3ODcddSuDWlSbTNOqC4bbej0SyNG__GJ0Wyjht6pwuK9ZqcX56lSArgIqdvYwrtftE1bdTlANOxksKFxKPfBjfU"
     }
    ]
   },
@@ -22080,6 +22150,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGTEYWTEaeEY6lAoa3M68pF71xtgSm-WQgRtQhvpqEOLwJzRkyQjnZR5PUgIS6LS0JhCNUEeiqoQU4a6yfBlCBPdF6qPGSJe5vCukceagLSuw"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVhI-k5MaKq5ZfMbske2FF5PIt701BxM1tFE8ieKzcWSOoVNmX0wvfUkaOR6-pNq7MUDWMs8D_B2qDGKJcNI-KjRX4r9gt2E6UGPcEeCby4w"
     }
    ]
   },
@@ -23338,6 +23412,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTksInQiOjYwMzAsInMiOjUxfQAzAAAAAAGRy9TfkcELOt2yQSB1KRMgK4j4jNLMct7W5MHs4HoAqvtbDoRTvnuWm_KGPFUQAu4up-hz3-1-YAzPkmoyWZOfrBsipOt7qIRnHYNsnJPA0gOR"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVkoBBQuvn0kKrMJ00dZyMGq59tvUxf117BAXK5L_lvZBsqgPy9MAPta1gJE2ZwpiAa-VWQZ41zZFiESrY3N6zl0w7Chrak5nANCFs2z8nSIt8"
     }
    ]
   },
