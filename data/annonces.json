@@ -1,6 +1,30 @@
 {
- "maj": "2026-12-27T15:24:43+00:00",
+ "maj": "2026-12-27T19:59:14+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2172007",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 327000,
+   "surface": 63.8,
+   "commune": "Sannois",
+   "cp": "95110",
+   "id": "557c2ae091",
+   "premier_vu": "2026-12-27T19:59:14+00:00",
+   "vu": "2026-12-27"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag133861-569817890",
+   "source": "Bien'ici",
+   "titre": "Appartement T4 de 58 m² à Franconville 95130, Square des Coteaux",
+   "prix": 145000,
+   "surface": 58.0,
+   "commune": "Franconville",
+   "cp": "95130",
+   "id": "eb5665f60c",
+   "premier_vu": "2026-12-27T19:59:14+00:00",
+   "vu": "2026-12-27"
+  },
   {
    "prix": 195000,
    "surface": 60.0,
@@ -49592,6 +49616,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwOTUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGLsLLq-WbpaYqd9357djJWGTsDDP_ueRqx3e-AZS84m4OAOmXIeh_-2B4N3DHw33kBpZvirXxfZcgsQDLhI2op7z2GWLIskyz7d0FvJHzMYMOn"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGWubHDMIPiiQLJheX4gpDghtGtKy6JOEYLkCF346M1408iqdfHYTK3DfkjgpWN4GEg-Voqqt2TgVTPUGBqd6d3yo796i0MYBp0zdjnkZ2u_1-B"
     }
    ]
   },
