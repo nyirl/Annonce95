@@ -1,6 +1,42 @@
 {
- "maj": "2026-12-27T19:59:14+00:00",
+ "maj": "2026-12-27T23:37:29+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2182414",
+   "source": "Bien'ici",
+   "titre": "Vente Studio 1 pièce",
+   "prix": 104500,
+   "surface": 20.0,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "ab7a0ad19d",
+   "premier_vu": "2026-12-27T23:37:29+00:00",
+   "vu": "2026-12-27"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGW1cO97J25dSFllvzzrtGHJSs5MCX-pdiBQY6KQVr3jJFYv3CxFovyl46RAZLUC_Tiy6CDbHnuwfbBXFnTrB7LvWaSlNDNZtJCb_IRHmDpDfM",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - T2...",
+   "prix": 161942,
+   "surface": 46.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "213f3fdc87",
+   "premier_vu": "2026-12-27T23:37:29+00:00",
+   "vu": "2026-12-27"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDMsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGW1vmotHmEaPVZq2LS6TdXdSj8hqAtaZETuSO7hITLZtCUhSd6z1huHUJ9hUC10TywVnEz3sAcfxAQ7Uhv1EgrXuz_QGk2K4q5CqJQEF3vGSvC",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - T2...",
+   "prix": 154200,
+   "surface": 44.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "4d3894ddb3",
+   "premier_vu": "2026-12-27T23:37:29+00:00",
+   "vu": "2026-12-27"
+  },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2172007",
    "source": "Bien'ici",
@@ -60476,6 +60512,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61902780"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61905290"
     }
    ]
   },
@@ -60566,6 +60606,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61902791"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61905294"
     }
    ]
   },
