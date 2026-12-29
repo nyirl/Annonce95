@@ -1,6 +1,126 @@
 {
- "maj": "2026-12-29T12:42:25+00:00",
+ "maj": "2026-12-29T20:36:20+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/adapt-immo-3011445997",
+   "source": "Bien'ici",
+   "titre": "Appartement",
+   "prix": 130300,
+   "surface": 66.0,
+   "commune": "Villiers-le-Bel",
+   "cp": "95400",
+   "id": "cfd42b7e85",
+   "premier_vu": "2026-12-29T20:36:20+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/immo-facile-61913491",
+   "source": "Bien'ici",
+   "titre": "Appartement 3 pièces à vendre - Dernier étage à Cergy",
+   "prix": 209000,
+   "surface": 66.0,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "a7308a190f",
+   "premier_vu": "2026-12-29T20:36:20+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2186173",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 2 pièces",
+   "prix": 162000,
+   "surface": 47.0,
+   "commune": "Persan",
+   "cp": "95340",
+   "id": "e2d68aac0a",
+   "premier_vu": "2026-12-29T20:36:20+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "prix": 158000,
+   "surface": 33.0,
+   "commune": "Saint-Leu-la-Forêt",
+   "cp": "95320",
+   "url": "https://www.pap.fr/annonces/-r465701009",
+   "source": "PAP",
+   "titre": "Seulement sur PAP Vente appartement · Saint-Leu-la-Forêt (95320) 158.000 € 2 piè",
+   "id": "3c64b0f8ba",
+   "premier_vu": "2026-12-29T20:36:20+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZS6Npkp0BQqUxRl3fcQfzJbd6D2yiGamx2CuESpEITUO8CL_zfOT_3wdmKSe6oIlKWfgzpHbHvORtdsJlzTtm7TrJI6s-VAYxQppEXLckQWdu",
+   "source": "SeLoger",
+   "titre": "Appartement 3 chambres proches commodités",
+   "prix": 179000,
+   "surface": 69.07,
+   "commune": "Montsoult",
+   "cp": "95560",
+   "id": "0cea0d0dee",
+   "premier_vu": "2026-12-29T20:36:20+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZWW9g184cD5MmWI97ips4sXtOobsiyfPq8KvKnNRaHumPz-g5gDDSvyy3Mjm-j8Aa2xpMxu8Z9U1z1coZ5RQtCLeo5dEw5Cw8lk6cbXPOqbtg",
+   "source": "SeLoger",
+   "titre": "L'Écrin de Méralie",
+   "prix": 167000,
+   "surface": 44.05,
+   "commune": "Méry-sur-Oise",
+   "cp": "95540",
+   "id": "9c52dba307",
+   "premier_vu": "2026-12-29T20:36:20+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZlZY5GiNJ9nsFSNveLfUcPXlg0_BaOJu9wc6ZIBpPX-QeV9W9eX1r4I1CHsVZkwvwIIOpXgZx4FSc3CF__ciOUmL0M7wL5hP9zUnRjQqr-bPU",
+   "source": "SeLoger",
+   "titre": "Appartement 3 pièces à vendre au dernier étage - L...",
+   "prix": 169900,
+   "surface": 56.93,
+   "commune": "Le Plessis-Bouchard",
+   "cp": "95130",
+   "id": "9fe8350420",
+   "premier_vu": "2026-12-29T20:36:20+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZlZZDsC-3mDwhAyH0wJRt9Krr_wtPoqh_O1QgQmCbzHwJIbsFfal1jnkiEdMcBdUCZpO62KNMYTZtXV8-h2NnJLBmqokWBc_Rv83CyGuN1fc1",
+   "source": "SeLoger",
+   "titre": "Appartement Cergy 3 pièce(s) 47.23 m2",
+   "prix": 158000,
+   "surface": 47.23,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "6e89f90f5b",
+   "premier_vu": "2026-12-29T20:36:20+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZkJMMMxzFU5yQmyUQALyGJvSwgjwVZFV-sS68IIN2PbF-wPYiQZD0cxt6l9LqAXHsuHQlrFalhapHyEJpLRZ9GS4zV78AHGLOkSrgypLBufOY",
+   "source": "SeLoger",
+   "titre": "Appartement 3 pièces de 61,51 m² avec balcon et pa...",
+   "prix": 199500,
+   "surface": 61.51,
+   "commune": "Saint-Ouen-l'Aumône",
+   "cp": "95310",
+   "id": "6a389433a4",
+   "premier_vu": "2026-12-29T20:36:20+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZ2_cA-EeDl_jDz9Uec4UfCQokrTeK-1D9YJBXGJWP6Dws-Q2SMtghI2DegWTS6UNTJHZJ7SpNAeMHl7SH-CG90iXnlE-Vlk6PNIWd8Y7D_A",
+   "source": "SeLoger",
+   "titre": "Appartement",
+   "prix": 175000,
+   "surface": 47.0,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "d0f7105f37",
+   "premier_vu": "2026-12-29T20:36:20+00:00",
+   "vu": "2026-12-29"
+  },
   {
    "url": "https://www.bienici.com/annonce/ag923485-570155690",
    "source": "Bien'ici",
@@ -653,7 +773,13 @@
    "cp": "95180",
    "id": "7f9cf74a8c",
    "premier_vu": "2026-12-28T11:50:34+00:00",
-   "vu": "2026-12-29"
+   "vu": "2026-12-29",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-570159107"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag773658-569879018",
@@ -2717,7 +2843,13 @@
    "cp": "95200",
    "id": "8dffc350cf",
    "premier_vu": "2026-12-24T06:59:32+00:00",
-   "vu": "2026-12-29"
+   "vu": "2026-12-29",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag754248-570204227"
+    }
+   ]
   },
   {
    "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGSssrMDW-wo83wxJFSH54Iw_W2Dw9oNqeYMNJ8bHfLnrhzOeLBoUwvcYCIKMYlUz7l-tFmv32a4QY572HAsJsfTA4Cr6PcQbQwDHBpMNgoRMpL",
@@ -5437,7 +5569,7 @@
    "cp": "95170",
    "id": "33fe37fba1",
    "premier_vu": "2026-12-18T19:15:55+00:00",
-   "vu": "2026-12-23",
+   "vu": "2026-12-29",
    "autres": [
     {
      "source": "Bien'ici",
@@ -5446,6 +5578,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-569017931"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-570166133"
     }
    ]
   },
@@ -15298,6 +15434,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGYktogSJUYM18VOnOJcKzk78GFqani6wenx21DaGVsaoh9jxSy19YQ0i3F8e-hdC8X2Zcm9rBwYJA_GAS8NPB-RWhzuWo0AEW88BZNmNssgpoS"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZzCXvaSEmQ3eedYPsTgdwwQtOABZmmTWYG4cxKa6nTgBcGwdQYAmalHV8oDcqCGXCvKS6gip6IfGlQfsIdpMHjlNe-pQLACFkKyOYbl35JJ3bng"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZ05VmaIiJHDm2Q1nvGZFRE5UkSDTCRrnbuLIzNiewVlEL596AnFXEybJxNXdJCNfij2S8frHuK0-n2rW3b-jaGYXUmn28e8biaE2HYCo-tf9n"
     }
    ]
   },
@@ -20296,6 +20440,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61843386"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61913606"
     }
    ]
   },
@@ -24370,6 +24518,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDIsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGVkoBBQuvn0kKrMJ00dZyMGq59tvUxf117BAXK5L_lvZBsqgPy9MAPta1gJE2ZwpiAa-VWQZ41zZFiESrY3N6zl0w7Chrak5nANCFs2z8nSIt8"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZBF9HsB1JnRIPdjqWUPv1FZlcXYLIWaXlM3u2NioBf4QtWaA-1OOsCX-_wEayLJODxaYQHolWWiuQka1FCwxxNpYDqWbFGGvW5HRk2CGQeR7W"
     }
    ]
   },
@@ -36440,6 +36592,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODAsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFvaCRvAdayJ2xy8e3wpfKBGvuw8UlJbeTb4Iuq0ZxgJzHONsZGPf8yJy9ttsrbmxJW0P9F2tcVGEPqsFq-zUogIQ0PJNvTQt5oBogLdREW1-px"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZzCXvY4AmVfAR3d9qsYxV9wRGIo9sXVx7zPTzvTGDflVGo5ie_8MuJ1IA6vQYfIyv32AEq5yH3q90lZaCap58uaY9_sBpvUZ0IKNrGSWYoUSK9w"
     }
    ]
   },
@@ -65116,6 +65272,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61877448"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61913800"
     }
    ]
   },
