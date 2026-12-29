@@ -1,6 +1,102 @@
 {
- "maj": "2026-12-29T11:17:20+00:00",
+ "maj": "2026-12-29T12:42:25+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag923485-570155690",
+   "source": "Bien'ici",
+   "titre": "Goussainville : 4 pièces neuf de 74 m² avec terrasse",
+   "prix": 335000,
+   "surface": 73.0,
+   "commune": "Goussainville",
+   "cp": "95190",
+   "id": "1c04bafe54",
+   "premier_vu": "2026-12-29T12:42:25+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2185936",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 2 pièces",
+   "prix": 215000,
+   "surface": 41.0,
+   "commune": "Saint-Gratien",
+   "cp": "95210",
+   "id": "15ab382103",
+   "premier_vu": "2026-12-29T12:42:25+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGY6o-LjB7yYS4glCVgsGH5zQFlvN7RM1WFkG-8mvUv6t9poxq3YIe1o88SOOKiaraY5FfETyqye1MQ1OpPhDgv52Qh5NeBU1U-zrs5M8rHMFLx",
+   "source": "SeLoger",
+   "titre": "Retour de lot ! Appartement neuf 3 pièces de 65,7 ...",
+   "prix": 199470,
+   "surface": 65.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "37d8cb43df",
+   "premier_vu": "2026-12-29T12:42:25+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGY7BpTcrnLJSKAAvDTLwvWbklyF7v9g1RJeNmJzuTcucO_nqw-4Gt-ftk3R51KObI4euLdXhM4i78goxJA9EEVaOi4NSufgXmAwKm9Mz40zw",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - Ap...",
+   "prix": 167720,
+   "surface": 45.0,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "2f8656dd00",
+   "premier_vu": "2026-12-29T12:42:25+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGY5gK6QcYK_r22aLXay7Lo04kCz2ICkurkqHToJNab3EbLNY0o9AgL2puDGLdCk1cKlSSak4XV23Vm5r1drj-j_UQdNRd1Ma4iH96Qbk4JtEJ3",
+   "source": "SeLoger",
+   "titre": "Retour de lot ! Appartement neuf 3 pièces de 65,3 ...",
+   "prix": 199590,
+   "surface": 65.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "c2a2e7912b",
+   "premier_vu": "2026-12-29T12:42:25+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGY5gK6R1-bCVdYIPo8_iTdZUwvqMETvN9Y83g0QnsdzoP7jKbOKks9wjh9BWOKBYb-AfLiSLqIQNpddaTvAuqNRrjXnIq8dBgr1_G4JX6gt7qy",
+   "source": "SeLoger",
+   "titre": "Retour de lot ! Appartement neuf 3 pièces de 65,7 ...",
+   "prix": 199490,
+   "surface": 65.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "6073247c53",
+   "premier_vu": "2026-12-29T12:42:25+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGY7arUJM_in0cm_4Gll5E-KMtTjjyKEDXtuU8KpqfhkBujf5q8JwupJAVCPo1XLgaGmGvrxx7knOaa5-pfCt3OhL084rpNEoLbL2CTI1JJOw",
+   "source": "SeLoger",
+   "titre": "Derniers appartements neufs dans le programme - Ap...",
+   "prix": 167500,
+   "surface": 45.0,
+   "commune": "Pontoise",
+   "cp": "95300",
+   "id": "18bf56fa57",
+   "premier_vu": "2026-12-29T12:42:25+00:00",
+   "vu": "2026-12-29"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGY5g_rmQfEvSRs7j2U7HPGL-hCGsaS6JeQ3EvKqW9TbUZyQmaSV5tfn7MHlH7u2R1hXtgV-f1jkhyMQvCQRKw71BGro6wnvaR7AKCIo5zPnl2T",
+   "source": "SeLoger",
+   "titre": "Retour de lot ! Appartement neuf 3 pièces de 65,3 ...",
+   "prix": 199780,
+   "surface": 65.0,
+   "commune": "Beauchamp",
+   "cp": "95250",
+   "id": "e8e8efc686",
+   "premier_vu": "2026-12-29T12:42:25+00:00",
+   "vu": "2026-12-29"
+  },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2185588",
    "source": "Bien'ici",
@@ -4195,11 +4291,15 @@
    "cp": "95870",
    "id": "e5aa6a4e8c",
    "premier_vu": "2026-12-21T10:51:59+00:00",
-   "vu": "2026-12-23",
+   "vu": "2026-12-29",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-568833431"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-570159575"
     }
    ]
   },
@@ -14524,6 +14624,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDQsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGXfraFCPpfJdnN_5kmJqeuSD9t9VNq0orDd4SfOqoAJPpPxKqd02DzeqqP_IbeXCJxNWgbtQPBBmH87t5-UvNZEfDyCln_FNxp2YTkl8diqlIb_A"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGY5gK6Oy29t3SGh7a9T75YESecOnnqnyrsrTRxyMFdm-cMIwsFIb53ghPhDYZlw0r0sspP3Ggburl7jdkhhjZdUrRHMfUIweREDlYZNJpY0_JV"
     }
    ]
   },
