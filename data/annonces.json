@@ -1,6 +1,138 @@
 {
- "maj": "2026-12-30T01:34:48+00:00",
+ "maj": "2026-12-30T08:35:31+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-570268538",
+   "source": "Bien'ici",
+   "titre": "T3 - Puiseux-en-France",
+   "prix": 228000,
+   "surface": 59.0,
+   "commune": "Puiseux-en-France",
+   "cp": "95380",
+   "id": "13ee1c044c",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-570267788",
+   "source": "Bien'ici",
+   "titre": "T2 - Domont",
+   "prix": 242000,
+   "surface": 47.0,
+   "commune": "Domont",
+   "cp": "95330",
+   "id": "078cbae5a7",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-570268493",
+   "source": "Bien'ici",
+   "titre": "T5 - Ermont",
+   "prix": 425000,
+   "surface": 91.0,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "7ccdfa230b",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-570265019",
+   "source": "Bien'ici",
+   "titre": "T2 - Arnouville",
+   "prix": 176000,
+   "surface": 42.0,
+   "commune": "Arnouville",
+   "cp": "95400",
+   "id": "c67837f39f",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-570262802",
+   "source": "Bien'ici",
+   "titre": "T4 - Gonesse",
+   "prix": 230000,
+   "surface": 80.0,
+   "commune": "Gonesse",
+   "cp": "95500",
+   "id": "552f1078b6",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag773658-570266483",
+   "source": "Bien'ici",
+   "titre": "T2 - Deuil-la-Barre",
+   "prix": 245000,
+   "surface": 41.0,
+   "commune": "Deuil-la-Barre",
+   "cp": "95170",
+   "id": "30893e56e0",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ag951353-570250106",
+   "source": "Bien'ici",
+   "titre": "Appartement de type 2 - 46m²",
+   "prix": 150000,
+   "surface": 46.0,
+   "commune": "Persan",
+   "cp": "95340",
+   "id": "ddd1ce1485",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGaBJ7cGQlCm4VelCGceALGPpn9mgJv3Y5PVoc6MlhLEjw9k0Bs9OLS8G8gn8tIyUl2RAsfTsgPBQlLZ7E-OhkB7SChk7OwLC2HkivWrWclrHqG",
+   "source": "SeLoger",
+   "titre": "Jouy-le-Moutier T2 de 43,5m² avec extérieur de 5m²...",
+   "prix": 184000,
+   "surface": 43.5,
+   "commune": "Jouy-le-Moutier",
+   "cp": "95280",
+   "id": "913fb783a4",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "prix": 182000,
+   "surface": 53.0,
+   "commune": "Vauréal",
+   "cp": "95490",
+   "url": "https://www.pap.fr/annonces/-r465800809",
+   "source": "PAP",
+   "titre": "Seulement sur PAP Vente appartement · Vauréal (95490) 182.000 € 3 pièces · 53 m²",
+   "id": "968dea43d6",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZ2-rNTY-cItK3ibHjvs7yzaKo01X_H7K2ZK6eq22m23jEDyd0QSVVvx_zXQ9Q_uSkDLCBQzE4hsmn2s5Ni_XKntAanIg9450YElcJ_FD35Q8",
+   "source": "SeLoger",
+   "titre": "SUPERBE STUDIO",
+   "prix": 159000,
+   "surface": 44.0,
+   "commune": "Pierrelaye",
+   "cp": "95480",
+   "id": "5b8ab0f3b0",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGaEP2oZZmb8m7cxeftcd0AH5ej5sHTkmIQzm2dqs5IXsHOrVeeiNcvQi02uqL6GtJkTIwdUkKnQkGMdciAD4bWybx2xoi-xxzs6UHcaphkD2pb",
+   "source": "SeLoger",
+   "titre": "2 pièces",
+   "prix": 148500,
+   "surface": 49.07,
+   "commune": "Cergy",
+   "cp": "95000",
+   "id": "039e951799",
+   "premier_vu": "2026-12-30T08:35:31+00:00",
+   "vu": "2026-12-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/century-21-202_811_677857",
    "source": "Bien'ici",
@@ -761,7 +893,13 @@
    "cp": "95240",
    "id": "5f88f792bf",
    "premier_vu": "2026-12-28T11:50:34+00:00",
-   "vu": "2026-12-29"
+   "vu": "2026-12-30",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-570264194"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag773658-569893535",
@@ -1511,11 +1649,15 @@
    "cp": "95530",
    "id": "cd73ec11c7",
    "premier_vu": "2026-12-26T06:35:48+00:00",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag773658-569887988"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-570263858"
     }
    ]
   },
@@ -3293,7 +3435,13 @@
    "cp": "95127",
    "id": "32ea3fca49",
    "premier_vu": "2026-12-23T06:58:41+00:00",
-   "vu": "2026-12-25"
+   "vu": "2026-12-30",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-570268478"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag773658-568984043",
@@ -4755,7 +4903,7 @@
    "cp": "95100",
    "id": "fe840c4cf6",
    "premier_vu": "2026-12-20T15:31:22+00:00",
-   "vu": "2026-12-23",
+   "vu": "2026-12-30",
    "autres": [
     {
      "source": "Bien'ici",
@@ -4764,6 +4912,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-569051159"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-570290432"
     }
    ]
   },
@@ -4777,7 +4929,7 @@
    "cp": "95320",
    "id": "8a9636d0f2",
    "premier_vu": "2026-12-20T15:31:22+00:00",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "autres": [
     {
      "source": "Bien'ici",
@@ -4786,6 +4938,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-569951969"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-570294290"
     }
    ]
   },
@@ -6777,7 +6933,7 @@
    "cp": "95870",
    "id": "e05318c700",
    "premier_vu": "2026-12-16T19:45:36+00:00",
-   "vu": "2026-12-25",
+   "vu": "2026-12-30",
    "autres": [
     {
      "source": "Bien'ici",
@@ -6798,6 +6954,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag923485-569488103"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag923485-570281660"
     }
    ]
   },
@@ -7177,7 +7337,13 @@
    "cp": "95880",
    "id": "52a011ec59",
    "premier_vu": "2026-12-16T09:51:51+00:00",
-   "vu": "2026-12-18"
+   "vu": "2026-12-30",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-570264737"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2180703",
@@ -10721,11 +10887,15 @@
    "cp": "95190",
    "id": "a5b8730f65",
    "premier_vu": "2026-12-07T10:29:45+00:00",
-   "vu": "2026-12-21",
+   "vu": "2026-12-30",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag773658-567457484"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-570263405"
     }
    ]
   },
@@ -16449,7 +16619,7 @@
    "cp": "95280",
    "id": "d1c9e9dbe1",
    "premier_vu": "2026-11-25T05:36:05+00:00",
-   "vu": "2026-12-27",
+   "vu": "2026-12-30",
    "autres": [
     {
      "source": "Bien'ici",
@@ -16462,6 +16632,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag773658-568983980"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-570270215"
     }
    ]
   },
@@ -26991,7 +27165,7 @@
    "cp": "95300",
    "id": "621c145588",
    "premier_vu": "2026-11-09T10:17:46+00:00",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "autres": [
     {
      "source": "SeLoger",
@@ -27024,6 +27198,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag773658-569887778"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag773658-570265208"
     }
    ]
   },
@@ -36107,11 +36285,15 @@
    "cp": "95370",
    "id": "8688879ca1",
    "premier_vu": "2026-11-04T18:35:18+00:00",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "autres": [
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFvSY7FAaGNK1xcBfy8vcmQhHN2NtKhNqHrGPFEnn0keYWuRlOCv3Ffz6itz5vq8efr8nTnd9bJVZVQ0SoLdMQYwx5OM-nA3D17qwYDvOgCJlux"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZ-v5luJLf6Eauoj3RhbCYdzOg6wke8a2Q9lo6kVRVpHtV9CCS2mWXedtrbvECueMRa2MuC7UtOHeKtKkvP3uKYIcZuaQ4s3FXm3tB-NFMB9LW"
     }
    ]
   },
