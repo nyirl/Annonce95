@@ -1,6 +1,66 @@
 {
- "maj": "2026-12-30T16:29:10+00:00",
+ "maj": "2026-12-30T22:26:35+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2080911",
+   "source": "Bien'ici",
+   "titre": "Vente Studio 1 pièce",
+   "prix": 69000,
+   "surface": 15.5,
+   "commune": "Beaumont-sur-Oise",
+   "cp": "95260",
+   "id": "d485afae0b",
+   "premier_vu": "2026-12-30T22:26:35+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-1918677",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 4 pièces",
+   "prix": 199000,
+   "surface": 84.0,
+   "commune": "Écouen",
+   "cp": "95440",
+   "id": "1adf0f4265",
+   "premier_vu": "2026-12-30T22:26:35+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/ifsp6a-5531252",
+   "source": "Bien'ici",
+   "titre": "3 PIECES AVEC JARDIN PRIVATIF - DEUX PAS DE LA GARE",
+   "prix": 276000,
+   "surface": 58.99,
+   "commune": "Sannois",
+   "cp": "95110",
+   "id": "298b28f221",
+   "premier_vu": "2026-12-30T22:26:35+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGa_FyUKVL_mNEtD74-TImw-78F_0mA83Mf88ujHrhBYpDWsIwUHidri6VUsSzUWlylBK1kwgmEqniwAUkQQeWUYOkknKK86yulH9vL4j-D1CEZ",
+   "source": "SeLoger",
+   "titre": "A vendre T2 MONTIGNY LES CORMEILLES",
+   "prix": 175000,
+   "surface": 42.2,
+   "commune": "Montigny-lès-Cormeilles",
+   "cp": "95370",
+   "id": "2c3b72eee5",
+   "premier_vu": "2026-12-30T22:26:35+00:00",
+   "vu": "2026-12-30"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGbEnlz2P19gKLpxqqJrsLESYjSba8JB9TTf8NC9g67XMZNc65fAh8yjYX4KxQIqC6ffnz26MSB2NYQtjE0Q4q9RiB0oYVehgVqq_TDmQCimwvG",
+   "source": "SeLoger",
+   "titre": "Appartement Saint Ouen L Aumone 3 pièce(s) 67 m2",
+   "prix": 179000,
+   "surface": 67.0,
+   "commune": "Saint-Ouen-l'Aumône",
+   "cp": "95310",
+   "id": "ec9eada5ca",
+   "premier_vu": "2026-12-30T22:26:35+00:00",
+   "vu": "2026-12-30"
+  },
   {
    "url": "https://www.bienici.com/annonce/la-residence-1-2429_44",
    "source": "Bien'ici",
@@ -5157,7 +5217,7 @@
    "titre": "Moins cher sur PAP Vente appartement · Franconville (95130) 148.000 € 3 pièces ·",
    "id": "a633dd7d48",
    "premier_vu": "2026-12-20T19:34:00+00:00",
-   "vu": "2026-12-23"
+   "vu": "2026-12-30"
   },
   {
    "url": "https://www.bienici.com/annonce/ag923485-568456877",
@@ -11461,7 +11521,13 @@
    "cp": "95150",
    "id": "240fc330dc",
    "premier_vu": "2026-12-05T21:28:00+00:00",
-   "vu": "2026-12-30"
+   "vu": "2026-12-30",
+   "autres": [
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGbHC_w4MLR9t48_ulcHuWsaJv-XIY2XrYiaZWno8nX2cNP7LY9HjFPf7F0axNPIWvfKwFY586rw0a6N83dfATU-PI-GQN4ebrp7RAPU7XtKHfU"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag757613-565190489",
@@ -11502,6 +11568,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/nestenn-1-99939676851"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGbS9FL6wip4jAapMsiiJVnVqXUt1srKLrYyop93DZwHI0VVgGSULaXDgNsBkCatalgf2BHonSsy4_Xyp2eK7SHF4ywV1yIDraNrxSaTi5ma9gC"
     }
    ]
   },
@@ -15696,6 +15766,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGactZnISttfZUZf0IXK-RWlntPKZh69Legx0tTxjj_Z2IeF1lE6R3xWdYP4T2Tlmw725aeqBToIR7lI_phLr-TKJ4aNPnJsifLI25NFlJiS8Wv"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGbEkyInvlDYiZF7uFJiRlz3RkS2OAZoCrfdpOoGbEhS0Veh3N8HDXhyk9FGoXj3QlXQcGG4L2JPaCj3gbgCguZMMJv9B3qiyqajWXFt9SFt7GO"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGbK-Xi3JNSpcX-fz7oKqQhyRQ6JG4sBny5sRoh5kQEcSnu3SyZdOvwxL1qA1egOWbwi_OrUEO43yro_tFPKQZ-pAAuKowleubwt1W8Mdc12SBq"
     }
    ]
   },
@@ -38294,6 +38372,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODEsInQiOjYwMzAsInMiOjUxfQAzAAAAAAFwymuodq1yPwB-pdUUXzllPKQo-x-RAdGnI3t6DQlv64h1jM4iNP9RuyK5Z4pnKS6_AVTbFeMeCYDge33_ZcG86pItKhnPyZL9kKHSW9GQxdE"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGbOMI6Im1jtQgYYoLdjbyU4hOJZ_ltMASs7KZ2qeuEgvbxjNZpq70fixGU6yaqAZsQlXewaZnIrNtxVoBFPi-5QkH94nnYG_aErsgYYojglgA"
     }
    ]
   },
