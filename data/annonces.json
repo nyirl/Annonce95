@@ -1,6 +1,18 @@
 {
- "maj": "2026-12-31T18:51:27+00:00",
+ "maj": "2026-12-31T23:58:07+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2186411",
+   "source": "Bien'ici",
+   "titre": "Vente Appartement 3 pièces",
+   "prix": 289000,
+   "surface": 60.0,
+   "commune": "Herblay",
+   "cp": "95220",
+   "id": "30bb001ccc",
+   "premier_vu": "2026-12-31T23:58:07+00:00",
+   "vu": "2026-12-31"
+  },
   {
    "url": "https://www.bienici.com/annonce/hektor-FERALISSIMMO2020-6981",
    "source": "Bien'ici",
@@ -15966,6 +15978,14 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGcJ802BAZSYUyJL41j16DTDEkb4CbN53HgL6m-saM7-KsgE_oIwd7oI04OssJsim514LRLii8RE3gt8e4hdoOCPizNdhSsPK8-UY7k6uoNBU_1"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGcz2Q16maLQ3MoIxoquiyHghUv0_6cDEM_4oN169Gbmwo92H35AZ0RrpoLLIMfBlpDlREfKbs8r2j_eXg8IMU6PlnYDbsRYnuLbtf_5OGq6O5h"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGcwpZBMOxiKVYrpQHFCwHIgW0ppQGd18Uhc24E-Ih0nu0-abvuUlKFI1iC7miydwNpRBZn2jbs6vwkp9f6G2NnudACysAQL68SW82M8xDG6PU3"
     }
    ]
   },
@@ -25122,6 +25142,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDUsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGZBF9HsB1JnRIPdjqWUPv1FZlcXYLIWaXlM3u2NioBf4QtWaA-1OOsCX-_wEayLJODxaYQHolWWiuQka1FCwxxNpYDqWbFGGvW5HRk2CGQeR7W"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDcsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGcz2Q18LsuMOys-d_bwFKFbBxNTx9JVdg9HRNWgpmas_AW0xEOHtA_YRUL4kcqaoa9V0jAHwnK1zcKer0uQtt9jRYHligbmTn9rj8NR2rQdV-a"
     }
    ]
   },
