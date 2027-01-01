@@ -1,6 +1,66 @@
 {
- "maj": "2027-01-01T14:41:53+00:00",
+ "maj": "2027-01-01T21:33:34+00:00",
  "annonces": [
+  {
+   "url": "https://www.bienici.com/annonce/iad-france-2186758",
+   "source": "Bien'ici",
+   "titre": "Vente Studio 1 pièce",
+   "prix": 150000,
+   "surface": 28.0,
+   "commune": "Ermont",
+   "cp": "95120",
+   "id": "ae54ac262b",
+   "premier_vu": "2027-01-01T21:33:34+00:00",
+   "vu": "2027-01-01"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/hektor-vovardimmobilier-2459",
+   "source": "Bien'ici",
+   "titre": "Appartement F3 en RDC dans petite copropriété fermée",
+   "prix": 199000,
+   "surface": 67.82,
+   "commune": "Saint-Brice-sous-Forêt",
+   "cp": "95350",
+   "id": "e257558365",
+   "premier_vu": "2027-01-01T21:33:34+00:00",
+   "vu": "2027-01-01"
+  },
+  {
+   "url": "https://www.bienici.com/annonce/century21-1-3777-17340",
+   "source": "Bien'ici",
+   "titre": "Appartement à vendre de 2 pièces de 32.6 m²",
+   "prix": 127000,
+   "surface": 32.52,
+   "commune": "Montmorency",
+   "cp": "95160",
+   "id": "608c35ccc6",
+   "premier_vu": "2027-01-01T21:33:34+00:00",
+   "vu": "2027-01-01"
+  },
+  {
+   "prix": 175900,
+   "surface": 43.0,
+   "commune": "Montigny-lès-Cormeilles",
+   "cp": "95370",
+   "url": "https://www.pap.fr/annonces/-r465400767",
+   "source": "PAP",
+   "titre": "Moins cher sur PAP Vente appartement · Montigny-lès-Cormeilles (95370) 175.900 €",
+   "id": "5cfd8616d4",
+   "premier_vu": "2027-01-01T21:33:34+00:00",
+   "vu": "2027-01-01"
+  },
+  {
+   "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGd5Va6DQjcQi0U4FZ8mCEr4FpAc_t_4xKCmkwcs24pP3YFchxU5yXPR3a4rDG6v7X8Us75q2PtOu8R2dPOmEc8A6kO9bsvs3rEh0IsQ8S-kng",
+   "source": "SeLoger",
+   "titre": "CERGY SAINT CHRISTOPHE F3 AVEC BALCON ET PARKING S...",
+   "prix": 169000,
+   "surface": 59.27,
+   "commune": "Cergy",
+   "cp": "95800",
+   "id": "8ac5a89353",
+   "premier_vu": "2027-01-01T21:33:34+00:00",
+   "vu": "2027-01-01"
+  },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2187021",
    "source": "Bien'ici",
@@ -4525,7 +4585,13 @@
    "cp": "95870",
    "id": "5ee028c479",
    "premier_vu": "2026-12-22T20:52:48+00:00",
-   "vu": "2026-12-23"
+   "vu": "2027-01-01",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570734533"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag756981-568854104",
@@ -4537,7 +4603,13 @@
    "cp": "95870",
    "id": "cd63b620d1",
    "premier_vu": "2026-12-22T20:52:48+00:00",
-   "vu": "2026-12-23"
+   "vu": "2027-01-01",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570734914"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/ag756981-568854137",
@@ -4549,7 +4621,13 @@
    "cp": "95870",
    "id": "fd012451a9",
    "premier_vu": "2026-12-22T20:52:48+00:00",
-   "vu": "2026-12-23"
+   "vu": "2027-01-01",
+   "autres": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570734875"
+    }
+   ]
   },
   {
    "url": "https://www.bienici.com/annonce/iad-france-2183448",
@@ -5017,11 +5095,15 @@
    "cp": "95870",
    "id": "6c57b40256",
    "premier_vu": "2026-12-22T00:44:17+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568854329"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570734467"
     }
    ]
   },
@@ -5107,11 +5189,15 @@
    "cp": "95870",
    "id": "3aab6b358a",
    "premier_vu": "2026-12-21T18:10:31+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568854287"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570734482"
     }
    ]
   },
@@ -5125,11 +5211,15 @@
    "cp": "95870",
    "id": "27c529759c",
    "premier_vu": "2026-12-21T18:10:31+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568854266"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570734518"
     }
    ]
   },
@@ -5143,11 +5233,15 @@
    "cp": "95870",
    "id": "316aee6764",
    "premier_vu": "2026-12-21T18:10:31+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568854191"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570734836"
     }
    ]
   },
@@ -5173,11 +5267,15 @@
    "cp": "95100",
    "id": "de051422f1",
    "premier_vu": "2026-12-21T18:10:31+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568852475"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570736000"
     }
    ]
   },
@@ -5191,11 +5289,15 @@
    "cp": "95100",
    "id": "08b59c0137",
    "premier_vu": "2026-12-21T18:10:31+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568852784"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570734578"
     }
    ]
   },
@@ -5209,11 +5311,15 @@
    "cp": "95100",
    "id": "a093e16cbe",
    "premier_vu": "2026-12-21T18:10:31+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568852274"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570736015"
     }
    ]
   },
@@ -5227,11 +5333,15 @@
    "cp": "95100",
    "id": "9bd2f4c097",
    "premier_vu": "2026-12-21T18:10:31+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568852127"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570736102"
     }
    ]
   },
@@ -5245,11 +5355,15 @@
    "cp": "95100",
    "id": "6199135880",
    "premier_vu": "2026-12-21T18:10:31+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568851974"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570736111"
     }
    ]
   },
@@ -5263,11 +5377,15 @@
    "cp": "95100",
    "id": "c0240b1757",
    "premier_vu": "2026-12-21T18:10:31+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568851866"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570736168"
     }
    ]
   },
@@ -5281,11 +5399,15 @@
    "cp": "95100",
    "id": "c602e3e180",
    "premier_vu": "2026-12-21T18:10:31+00:00",
-   "vu": "2026-12-23",
+   "vu": "2027-01-01",
    "autres": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag756981-568851755"
+    },
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/ag756981-570736201"
     }
    ]
   },
@@ -11368,6 +11490,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag753775-565597334"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGd4M1DcxrjqG_9C0o06ZUtJIOZUb3CmnvVrvsEqHK9aW91gVu1qDphnzk0tJW7pZeDy4xdgyuFQMFHxxD_IO24MNxobxLhk7EbZLuXVB9g6M4X"
     }
    ]
   },
@@ -11386,6 +11512,10 @@
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/iad-france-1968196"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGd4uWpd2TxunL7G-yYmhs7kKLXhM7QdPTFoZbzYQckBwyT7cuq7UQpv9ng5g2N3pP-eITO95XVbCJL__4t5SZSZq1dMoFDXG1ps6pXZ4ILrpvs"
     }
    ]
   },
@@ -35566,6 +35696,10 @@
     {
      "source": "SeLoger",
      "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUwODYsInQiOjYwMzAsInMiOjUxfQAzAAAAAAF6M23ZknzFguBoG8TS9CcwkPb9deuYTj5kkXpd4CpM0AgSskAdMM7gJcTr8rCJ9OZm2tL_Jz8djryRqi3oWVQG1FfSf4cTN4Q91rfrvkKxcGsl"
+    },
+    {
+     "source": "SeLoger",
+     "url": "https://click.by.seloger.com/?qs=ABp7ImQiOjUxMDgsInQiOjYwMzAsInMiOjUxfQAzAAAAAAGduQUaqa1fgg-IhP6e-tJ-KsnBbOEJYnMjnMg5_lfD9LogIeatYeCSH6SurUAICPTp0pfS-4nISMtzKXRTTpA7j39ZegB1lfDfcLueZbEjfCrN"
     }
    ]
   },
